@@ -1,0 +1,4655 @@
+{
+  "date": "2026-12-15",
+  "feeds": [
+    {
+      "company": "4c-associates",
+      "type": "teamtailor",
+      "slug": "4cassociates",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 12,
+      "jobs": []
+    },
+    {
+      "company": "accenture",
+      "type": "smartrecruiters",
+      "slug": "Accenture1",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "accenture",
+      "type": "workday",
+      "slug": "accenture/wd103/AccentureCareers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "accurx",
+      "type": "ashby",
+      "slug": "accurx",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 11,
+      "jobs": [
+        {
+          "title": "Executive Assistant - Chief Product Officer & Chief Technology Officer",
+          "location": "London (Shoreditch)",
+          "url": "https://jobs.ashbyhq.com/accurx/3b06e16f-a0ba-44e6-a134-5df78015d36b",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "acrisure",
+      "type": "workday",
+      "slug": "acrisure/wd1/Acrisure",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "adyen",
+      "type": "greenhouse",
+      "slug": "adyen",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 235,
+      "jobs": []
+    },
+    {
+      "company": "agilisys",
+      "type": "greenhouse",
+      "slug": "agilisys",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "aig",
+      "type": "workday",
+      "slug": "aig/wd1/aig",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "airbyte",
+      "type": "ashby",
+      "slug": "airbyte",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 12,
+      "jobs": []
+    },
+    {
+      "company": "aj-bell",
+      "type": "smartrecruiters",
+      "slug": "AJBell1",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 31,
+      "jobs": [
+        {
+          "title": "Assistant Company Secretary",
+          "location": "Manchester, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/AJBell1/744000153461112",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Investment Operations Analyst",
+          "location": "Manchester, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/AJBell1/744000163270489",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Digital Analytics Analyst",
+          "location": "London, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/AJBell1/744000163405960",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Software Development Degree Apprenticeship",
+          "location": "Manchester, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/AJBell1/744000165075561",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Investment Operations Specialist Apprenticeship",
+          "location": "Manchester, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/AJBell1/744000165075580",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Cyber Security Degree Apprenticeship",
+          "location": "Manchester, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/AJBell1/744000165075849",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "akuna-capital",
+      "type": "greenhouse",
+      "slug": "akunacapital",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 32,
+      "jobs": []
+    },
+    {
+      "company": "alation",
+      "type": "workday",
+      "slug": "alation/wd503/ExternalSite",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "alixpartners",
+      "type": "greenhouse",
+      "slug": "alixpartners",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 151,
+      "jobs": []
+    },
+    {
+      "company": "alloy",
+      "type": "greenhouse",
+      "slug": "alloy",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 30,
+      "jobs": []
+    },
+    {
+      "company": "alteryx",
+      "type": "workday",
+      "slug": "alteryx/wd108/AlteryxCareers",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": []
+    },
+    {
+      "company": "analysys-mason",
+      "type": "smartrecruiters",
+      "slug": "AnalysysMason1",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 46,
+      "jobs": [
+        {
+          "title": "Associate Consultant, September 2027 - Transformation",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/AnalysysMason1/744000167216924",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Associate Consultant, September 2027 – Transaction & Strategy",
+          "location": "Manchester, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/AnalysysMason1/744000167217759",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "aqa",
+      "type": "workday",
+      "slug": "aqa/wd3/AQA",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "arbor-education",
+      "type": "workable",
+      "slug": "arbor-education-3",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 16,
+      "jobs": []
+    },
+    {
+      "company": "artefact",
+      "type": "greenhouse",
+      "slug": "artefact",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 82,
+      "jobs": []
+    },
+    {
+      "company": "artisan",
+      "type": "ashby",
+      "slug": "artisan",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 4,
+      "jobs": []
+    },
+    {
+      "company": "asda",
+      "type": "workday",
+      "slug": "asda/wd103/AsdaJobs",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "asos",
+      "type": "smartrecruiters",
+      "slug": "ASOS",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 57,
+      "jobs": [
+        {
+          "title": "Assistant Merchandiser (ADWW)",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/ASOS/744000160672719",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Assistant Merchandiser (Topshop)",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/ASOS/744000160674269",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Ai Stylist (6 month FTC)",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/ASOS/744000163435548",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Sourcing Admin Assistant",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/ASOS/744000163739514",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Assistant Company Secretary",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/ASOS/744000165089372",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Knitwear Assistant Buyer – Test & React ADWW (12 Month FTC)",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/ASOS/744000165190529",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Entry Assistant Designer - Topshop",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/ASOS/744000166645329",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Beauty Assistant Buyer (12 Month FTC)",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/ASOS/744000166956459",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "atlan",
+      "type": "ashby",
+      "slug": "atlan",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 10,
+      "jobs": []
+    },
+    {
+      "company": "autogenai",
+      "type": "greenhouse",
+      "slug": "autogenai",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 0,
+      "jobs": []
+    },
+    {
+      "company": "aveva",
+      "type": "workday",
+      "slug": "aveva/wd3/AVEVA_careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "aviva",
+      "type": "workday",
+      "slug": "aviva/wd1/External",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "awe",
+      "type": "workday",
+      "slug": "awepeople/wd3/External_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "ayvens",
+      "type": "workday",
+      "slug": "ayvens/wd3/AyvensCareers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "b2c2",
+      "type": "greenhouse",
+      "slug": "b2c2",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "barclays",
+      "type": "workday",
+      "slug": "barclays/wd3/External_Career_Site_Barclays",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "barkers",
+      "type": "recruitee",
+      "slug": "barkerscommercialconsultancy",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 0,
+      "jobs": []
+    },
+    {
+      "company": "baringa",
+      "type": "greenhouse",
+      "slug": "baringa",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 96,
+      "jobs": []
+    },
+    {
+      "company": "barings",
+      "type": "workday",
+      "slug": "barings/wd1/Barings",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "basis-getbasis-ai",
+      "type": "ashby",
+      "slug": "basis-ai",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 47,
+      "jobs": []
+    },
+    {
+      "company": "bbva",
+      "type": "workday",
+      "slug": "bbva/wd3/BBVA",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "bearingpoint",
+      "type": "greenhouse",
+      "slug": "bearingpoint",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 14,
+      "jobs": []
+    },
+    {
+      "company": "binance",
+      "type": "greenhouse",
+      "slug": "binance",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 239,
+      "jobs": []
+    },
+    {
+      "company": "binance",
+      "type": "lever",
+      "slug": "binance",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 4,
+      "jobs": []
+    },
+    {
+      "company": "binance",
+      "type": "smartrecruiters",
+      "slug": "binance",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 4,
+      "jobs": []
+    },
+    {
+      "company": "birdie",
+      "type": "ashby",
+      "slug": "birdie",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "bishop-fleming",
+      "type": "workday",
+      "slug": "bishopfleming/wd3/BF",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "biztory",
+      "type": "workable",
+      "slug": "biztory",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 4,
+      "jobs": []
+    },
+    {
+      "company": "blackline",
+      "type": "workday",
+      "slug": "blackline/wd108/BlackLineCareers",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": []
+    },
+    {
+      "company": "blackrock",
+      "type": "workday",
+      "slug": "blackrock/wd1/BlackRock_Professional",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "blackstone",
+      "type": "smartrecruiters",
+      "slug": "Blackstone1",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "blackstone",
+      "type": "workday",
+      "slug": "blackstone/wd1/Blackstone_Campus_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "blackstone",
+      "type": "workday",
+      "slug": "blackstone/wd1/Blackstone_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "blenheim-chalcot",
+      "type": "greenhouse",
+      "slug": "blenheimchalcot",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 14,
+      "jobs": [
+        {
+          "title": "Graduate Customer Intelligence Executive",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8041407",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Graduate - Babyzone",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8172857",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Graduate Data Engineer",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207802",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Software Engineer",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207847",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Executive Assistant",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8264140",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Graduate Partnership Executive",
+          "location": "London, UK",
+          "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8358594",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "BC Graduate - Fospha",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8385233",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Fospha - Click Z Graduate Content and Audience Strategist",
+          "location": "London, UK",
+          "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8411409",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "blocktech",
+      "type": "ashby",
+      "slug": "blocktech",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 15,
+      "jobs": []
+    },
+    {
+      "company": "blueground",
+      "type": "workable",
+      "slug": "blueground",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "buffer",
+      "type": "ashby",
+      "slug": "buffer",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "campfire-meetcampfire-com",
+      "type": "ashby",
+      "slug": "campfire",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 42,
+      "jobs": []
+    },
+    {
+      "company": "canaccord-genuity",
+      "type": "workday",
+      "slug": "cgf/wd10/CG",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": []
+    },
+    {
+      "company": "canonical",
+      "type": "greenhouse",
+      "slug": "canonical",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 320,
+      "jobs": [
+        {
+          "title": "Graduate Sales Development Representative (UK)",
+          "location": "Office Based - London, UK",
+          "url": "https://job-boards.greenhouse.io/canonical/jobs/7661586",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Linux Desktop Support Associate (London UK office)",
+          "location": "Office Based - London, UK",
+          "url": "https://job-boards.greenhouse.io/canonical/jobs/8318602",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "capco",
+      "type": "greenhouse",
+      "slug": "capco",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 694,
+      "jobs": [
+        {
+          "title": "Business Analyst - Commercial and Specialty Insurance",
+          "location": "UK - London",
+          "url": "https://job-boards.greenhouse.io/capco/jobs/7758001",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Business Analyst, Capital Markets - Glasgow",
+          "location": "UK - Glasgow",
+          "url": "https://job-boards.greenhouse.io/capco/jobs/7916690",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "capgemini",
+      "type": "workable",
+      "slug": "capgemini-insurance",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 433,
+      "jobs": []
+    },
+    {
+      "company": "capita",
+      "type": "workday",
+      "slug": "capita/wd3/CapitaGlobal",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "capital-group",
+      "type": "workday",
+      "slug": "capgroup/wd1/capitalgroupcareers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "capital-one",
+      "type": "workday",
+      "slug": "capitalone/wd12/Capital_One",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": []
+    },
+    {
+      "company": "carnall-farrar",
+      "type": "workable",
+      "slug": "carnallfarrar",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 13,
+      "jobs": [
+        {
+          "title": "Associate Partner, Health Systems: Financial and Performance Improvement",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/55C52978BF",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "castleton-commodities-international",
+      "type": "workday",
+      "slug": "osv-cci/wd1/CCICareers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "causalens",
+      "type": "recruitee",
+      "slug": "causalens",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 1,
+      "jobs": []
+    },
+    {
+      "company": "celonis",
+      "type": "greenhouse",
+      "slug": "celonis",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 247,
+      "jobs": []
+    },
+    {
+      "company": "cera-care",
+      "type": "smartrecruiters",
+      "slug": "CeraCare",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": [
+        {
+          "title": "Care Assistant - Rotherham (HHC) [NJ]",
+          "location": "Rotherham, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000162345422",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Rotherham (HHC)",
+          "location": "Rotherham, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000162346059",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Care Assistant",
+          "location": "Leeds, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000162369355",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Manchester City [NJ]",
+          "location": "Manchester City, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163243035",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Dyce, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163293982",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Oldham, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163294713",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Inverurie, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163294851",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Care Assistant - Extra Care",
+          "location": "Bexhill, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163296391",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Care Assistant - Extra Care",
+          "location": "Blandford Forum, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163296431",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Extra Care",
+          "location": "Aldington, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163297549",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Newhaven [NJ]",
+          "location": "Newhaven, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163417519",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Morley, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163510260",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Uttoxeter, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163511194",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant Nights",
+          "location": "Penkridge, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163512860",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Derby, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513051",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Spalding, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513210",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Stoke, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513215",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Care Assistant",
+          "location": "Sleaford, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513319",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Chesterfield, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513449",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Swadlincote, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513454",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Care Assistant",
+          "location": "Perth, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513643",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Lichfield, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513675",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Whitburn, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163515009",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Leeds, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163515239",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Thetford [NJ]",
+          "location": "Thetford, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163881274",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Thetford",
+          "location": "Thetford, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163881559",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Lowestoft",
+          "location": "Lowestoft, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163882639",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Lowestoft [NJ]",
+          "location": "Lowestoft, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163883279",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Thurrock",
+          "location": "Thurrock, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163884069",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Saffron Walden",
+          "location": "Saffron Walden, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000163886269",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Chelmsford, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164280441",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Alfreton, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164281927",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Grays, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164281990",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant",
+          "location": "Middlesborough, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164282269",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Birkenhead, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164282609",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Doncaster, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164282859",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant",
+          "location": "Southend, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164282919",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Basildon, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164282979",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Extra Care - Peel Road",
+          "location": "Peel Road, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164310269",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant - Home Health Care Connected",
+          "location": "United Kingdom, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164325969",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Care Assistant",
+          "location": "Northfield, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164361934",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant - Essex",
+          "location": "Essex, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164366854",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Leeds",
+          "location": "Leeds, ENGLAND, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164367269",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Burton-on-Trent",
+          "location": "Burton upon Trent, ENGLAND, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164367299",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant - Lincolnshire",
+          "location": "Lincolnshire, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164367850",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant - Birkenhead",
+          "location": "Birkenhead, ENGLAND, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164368669",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant - Birmingham",
+          "location": "Birmingham, ENGLAND, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164368691",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Live-in Care Assistant - Staffordshire",
+          "location": "Staffordshire, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164368729",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant - Coventry",
+          "location": "Coventry, ENGLAND, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164368752",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant - Staffordshire",
+          "location": "Staffordshire, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164368789",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Mental Health - Manchester",
+          "location": "Manchester, ENGLAND, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164369149",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Kings Lynn [NJ]",
+          "location": "Kings Lynn, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164525005",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Thurrock, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164573995",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Care Assistant",
+          "location": "Lakenheath, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164575325",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Care Assistant",
+          "location": "Thetford, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164576549",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Care Assistant",
+          "location": "Newmarket, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164576759",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Lowesoft, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164576809",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Care Assistant",
+          "location": "Saffron Walden, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000164577059",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Clevedon, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165031935",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Portishead, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165032659",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant Mental Health",
+          "location": "Old Trafford, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165060030",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Reablement",
+          "location": "Croydon, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165063521",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Live-in Care Assistant",
+          "location": "Bristol, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165203935",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Live-in Care Assistant",
+          "location": "Leeds, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165203973",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Live-in Care Assistant",
+          "location": "London, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165204404",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Live-in Care Assistant",
+          "location": "Sunderland, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165204690",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Royal Tunbridge Wells, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165798567",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "East Grinstead, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165799770",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Crowborough, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165800259",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Female Complex Care Assistant",
+          "location": "Burton, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000165800449",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Waking Nights",
+          "location": "Tenterden, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000166001041",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Extra Care - Birmingham",
+          "location": "Birmingham, ENGLAND, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000166219170",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Extra Care - Rowanberries",
+          "location": "Rowanberries, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000166225269",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Aberdeen, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000166248139",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant - Extra Care - Mill View",
+          "location": "Mill View, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000166294859",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Care Assistant",
+          "location": "Eastbourne, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000166908101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Complex Care Assistant",
+          "location": "Whitley Bay, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000166910520",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "chainalysis",
+      "type": "ashby",
+      "slug": "chainalysis-careers",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 48,
+      "jobs": []
+    },
+    {
+      "company": "charles-river-associates",
+      "type": "greenhouse",
+      "slug": "charlesriverassociates",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 92,
+      "jobs": [
+        {
+          "title": "Executive Assistant",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/6744132",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Talent Acquisition Assistant/Talent Acquisition & Development",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/7629270",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "[2028 graduates] Intern (Antitrust & Competition Economics Practice) - Summer 2027",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186451",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "[2027 Bachelor's graduates] Analyst (European Competition practice)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186465",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "[2027 Master's graduates] Consulting Associate (European Competition practice)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186469",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "chatham-financial",
+      "type": "smartrecruiters",
+      "slug": "chathamfinancial",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 5,
+      "jobs": []
+    },
+    {
+      "company": "chatham-financial",
+      "type": "workday",
+      "slug": "chathamfinancial/wd501/ChathamFinancial",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "chaucer-group",
+      "type": "workday",
+      "slug": "chaucergroup/wd3/chaucer_group_careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "checkout-com",
+      "type": "ashby",
+      "slug": "checkout.com",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 155,
+      "jobs": [
+        {
+          "title": "Associate, Finance Analytics",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/checkout.com/2fcf82d7-7861-418e-bf88-1c1219eaea91",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Data Analyst, Operations Analytics",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/checkout.com/7c43b26c-6dad-479f-99aa-487e6c477ed0",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Real Estate Analyst",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/checkout.com/83118763-5ae9-4d1c-b364-a0983537400a",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Associate, Network Fee Management",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/checkout.com/ae0bd03f-1fcf-4b03-ad4f-98c95137caff",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Executive Assistant",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/checkout.com/c5958873-3e0a-421c-adf4-0030ca134ce8",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "chicago-trading-company",
+      "type": "greenhouse",
+      "slug": "chicagotradingcampus",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 4,
+      "jobs": []
+    },
+    {
+      "company": "chubb",
+      "type": "smartrecruiters",
+      "slug": "Chubb2",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "cibc",
+      "type": "workday",
+      "slug": "cibc/wd3/search",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "clear-street",
+      "type": "greenhouse",
+      "slug": "clearstreet",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 31,
+      "jobs": []
+    },
+    {
+      "company": "clearbank",
+      "type": "ashby",
+      "slug": "clearbank",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 8,
+      "jobs": [
+        {
+          "title": "Financial Control, Associate Accountant - 12 Month FTC",
+          "location": "London Office - Hybrid",
+          "url": "https://jobs.ashbyhq.com/clearbank/3f56399d-d086-4c7a-9a33-ecae95432ba7",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "clickhouse",
+      "type": "ashby",
+      "slug": "clickhouse",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 210,
+      "jobs": []
+    },
+    {
+      "company": "collibra",
+      "type": "greenhouse",
+      "slug": "collibra",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 21,
+      "jobs": []
+    },
+    {
+      "company": "colliers",
+      "type": "smartrecruiters",
+      "slug": "Colliers1",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": []
+    },
+    {
+      "company": "colliers",
+      "type": "workday",
+      "slug": "colliers/wd3/Colliers-External-Career-Site",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "complyadvantage",
+      "type": "greenhouse",
+      "slug": "complyadvantage",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 24,
+      "jobs": []
+    },
+    {
+      "company": "control-risks",
+      "type": "workable",
+      "slug": "control-risks-6",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 157,
+      "jobs": [
+        {
+          "title": "FP&A Analyst",
+          "location": "Cardiff, United Kingdom",
+          "url": "https://apply.workable.com/j/2A20E4D3C0",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Embedded Intelligence Analyst",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/383D07CBF2",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Embedded Intelligence Analyst",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/64F85E2255",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Regional Intelligence Analyst",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/7336547436",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Regional Intelligence Analyst",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/84D27B692C",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Analyst - Speculative applications for our embedded consulting talent pool",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/A92639DC12",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Embedded Event Security Analyst",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/D673985B20",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Intern-Control Risks ONE, GROC",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/DC39F9D8DF",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Associate Consultant, Digital Forensics and Incident Response",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/E83A987178",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Control Risks Summer 2027 Consulting Internship Programme - Applications Open",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/F459106615",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "cpp-investments",
+      "type": "workday",
+      "slug": "cppib/wd10/cppinvestments",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": [
+        {
+          "title": "Analyst, Trading",
+          "location": "London",
+          "url": "https://cppib.wd10.myworkdayjobs.com/cppinvestments/job/London/Analyst--Trading_JR00991",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "credal",
+      "type": "ashby",
+      "slug": "credal",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 6,
+      "jobs": []
+    },
+    {
+      "company": "crystal-intelligence",
+      "type": "teamtailor",
+      "slug": "crystalintelligence",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 11,
+      "jobs": []
+    },
+    {
+      "company": "cushman-and-wakefield",
+      "type": "workday",
+      "slug": "cw/wd1/External",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "datasnipper",
+      "type": "ashby",
+      "slug": "datasnipper",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 28,
+      "jobs": []
+    },
+    {
+      "company": "dc-advisory",
+      "type": "workable",
+      "slug": "dcadvisory",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 7,
+      "jobs": []
+    },
+    {
+      "company": "debenhams-group",
+      "type": "workable",
+      "slug": "debenhamsgroup",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 24,
+      "jobs": [
+        {
+          "title": "Assistant Merchandiser",
+          "location": "Manchester, United Kingdom",
+          "url": "https://apply.workable.com/j/0995090FA3",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Assistant Merchandiser",
+          "location": "Manchester, United Kingdom",
+          "url": "https://apply.workable.com/j/D0963708F4",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior HR Business Partner 6 Month FTC",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/E9ECBA1DF0",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "deliveroo",
+      "type": "ashby",
+      "slug": "deliveroo",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 11,
+      "jobs": [
+        {
+          "title": "Warehouse Associate - Cambridge",
+          "location": "Cambridge - Clifton Road (Hop)",
+          "url": "https://jobs.ashbyhq.com/deliveroo/05d227de-ffdc-4d44-bac1-be4be65f77e4",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Site Associate - Glasgow",
+          "location": "Glasgow - Scotland Street (Editions)",
+          "url": "https://jobs.ashbyhq.com/deliveroo/722cf9ec-5e82-4d6a-b0b0-09b1c6ea9213",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Site Associate - Acton",
+          "location": "London - Acton (Editions)",
+          "url": "https://jobs.ashbyhq.com/deliveroo/9b7b715d-31c9-4c93-8e96-c5cafcea834c",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Site Associate - Battersea York Rd",
+          "location": "London - Acton (Editions)",
+          "url": "https://jobs.ashbyhq.com/deliveroo/aef70f76-758a-4646-9c73-007057fb784e",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Site Associate - Editions Bermondsey",
+          "location": "London - Acton (Editions)",
+          "url": "https://jobs.ashbyhq.com/deliveroo/b897ddf4-e752-404d-b3c2-e3ba1ab7088f",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "deliveroo",
+      "type": "greenhouse",
+      "slug": "deliveroo",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 184,
+      "jobs": [
+        {
+          "title": "Software Engineer, New Grad",
+          "location": "London, United Kingdom - Deliveroo",
+          "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8202627",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Graduate Product Designer 2027 (London)",
+          "location": "London, United Kingdom - Deliveroo",
+          "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8331619",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Business Systems Analyst - Workday Time Tracking & Absence Management",
+          "location": "London, United Kingdom - Deliveroo",
+          "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8385262",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Restaurant Marketing Associate",
+          "location": "London, United Kingdom - Deliveroo",
+          "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8392929",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Software Engineering Summer Internship 2027 (London)",
+          "location": "London, United Kingdom - Deliveroo",
+          "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8398982",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Partner Marketing Associate, Restaurants",
+          "location": "London, United Kingdom - Deliveroo",
+          "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8420941",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Associate Counsel, Commercial",
+          "location": "Edinburgh, United Kingdom; Manchester, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8428947",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Associate, New Verticals Strategy & Operations",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8467759",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "deloitte-uk",
+      "type": "smartrecruiters",
+      "slug": "deloitte6",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": []
+    },
+    {
+      "company": "deutsche-bank",
+      "type": "workday",
+      "slug": "db/wd3/DBWebsite",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "dexters",
+      "type": "teamtailor",
+      "slug": "dexters",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 14,
+      "jobs": []
+    },
+    {
+      "company": "diageo",
+      "type": "workday",
+      "slug": "diageo/wd3/Diageo_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "doccla",
+      "type": "teamtailor",
+      "slug": "doccla-1743410889",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 5,
+      "jobs": []
+    },
+    {
+      "company": "docyt",
+      "type": "workable",
+      "slug": "docyt",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "drata",
+      "type": "ashby",
+      "slug": "drata",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 5,
+      "jobs": []
+    },
+    {
+      "company": "drw",
+      "type": "greenhouse",
+      "slug": "drweng",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 147,
+      "jobs": [
+        {
+          "title": "Commodities Macro Analyst",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/drweng/jobs/7518800",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Quantitative Trading Analyst",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/drweng/jobs/7929846",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Software Developer Intern",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Quantitative Trading Analyst",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/drweng/jobs/7957241",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Quantitative Trading Analyst Intern",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/drweng/jobs/7957243",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Leadership Rotation Network Analyst",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/drweng/jobs/7957747",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Quantitative Research Intern",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/drweng/jobs/7957756",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Risk Product Analyst",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/drweng/jobs/8238007",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "dualentry",
+      "type": "ashby",
+      "slug": "dualentry",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 65,
+      "jobs": []
+    },
+    {
+      "company": "duco",
+      "type": "greenhouse",
+      "slug": "duco",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 8,
+      "jobs": []
+    },
+    {
+      "company": "dun-and-bradstreet",
+      "type": "lever",
+      "slug": "dnb",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 80,
+      "jobs": []
+    },
+    {
+      "company": "dust",
+      "type": "ashby",
+      "slug": "dust",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 34,
+      "jobs": []
+    },
+    {
+      "company": "dv-trading",
+      "type": "greenhouse",
+      "slug": "dvtrading",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 63,
+      "jobs": [
+        {
+          "title": "Trading Operations Analyst",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4713581005",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Trading Intern - Summer 2027 (DV Commodities)",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719135005",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Client Platforms Engineer Intern - Summer 2027",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732700005",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Security Engineer Intern - Summer 2027",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4736603005",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Trading Operations Analyst",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4736720005",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Graduate Software Engineer (DV Commodities)",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4742955005",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "ebay",
+      "type": "workday",
+      "slug": "ebay/wd5/apply",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "efficio",
+      "type": "lever-eu",
+      "slug": "efficioconsulting",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 33,
+      "jobs": [
+        {
+          "title": "Business Development - Internship",
+          "location": "London",
+          "url": "https://jobs.eu.lever.co/efficioconsulting/8fb42a3b-8c19-43b2-ba56-767eec021f0d",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "elliptic",
+      "type": "ashby",
+      "slug": "elliptic",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 22,
+      "jobs": []
+    },
+    {
+      "company": "equinor",
+      "type": "workday",
+      "slug": "equinor/wd3/EQNR",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "evelyn-partners",
+      "type": "smartrecruiters",
+      "slug": "EvelynPartners",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 23,
+      "jobs": []
+    },
+    {
+      "company": "everywhen",
+      "type": "teamtailor",
+      "slug": "ardonaghadvisory",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 75,
+      "jobs": []
+    },
+    {
+      "company": "exiger",
+      "type": "greenhouse",
+      "slug": "exiger",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 48,
+      "jobs": []
+    },
+    {
+      "company": "exoduspoint",
+      "type": "greenhouse",
+      "slug": "exoduspoint",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 4,
+      "jobs": []
+    },
+    {
+      "company": "experian",
+      "type": "smartrecruiters",
+      "slug": "experian",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": []
+    },
+    {
+      "company": "factset",
+      "type": "workday",
+      "slug": "factset/wd108/FactSetCareers",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": []
+    },
+    {
+      "company": "faculty",
+      "type": "ashby",
+      "slug": "faculty",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 97,
+      "jobs": [
+        {
+          "title": "Executive Assistant",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/faculty/4d77444e-5a8b-4e71-8d85-263f55a5fe49",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Associate",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/faculty/cc5be5b9-e294-4ecf-bf73-d03894fb5f00",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "fieldguide",
+      "type": "ashby",
+      "slug": "fieldguide",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 37,
+      "jobs": []
+    },
+    {
+      "company": "financial-conduct-authority",
+      "type": "workday",
+      "slug": "fca/wd3/FCA_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "financial-times",
+      "type": "greenhouse",
+      "slug": "financialtimes33",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 42,
+      "jobs": [
+        {
+          "title": "Paul McClean Graduate Trainee Programme",
+          "location": "United Kingdom",
+          "url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5059983101",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "fis",
+      "type": "workday",
+      "slug": "fis/wd5/SearchJobs",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "five-rings",
+      "type": "greenhouse",
+      "slug": "fiveringsllc",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 21,
+      "jobs": []
+    },
+    {
+      "company": "fivetran",
+      "type": "greenhouse",
+      "slug": "fivetran",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 170,
+      "jobs": []
+    },
+    {
+      "company": "flagstone",
+      "type": "ashby",
+      "slug": "flagstone",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 8,
+      "jobs": []
+    },
+    {
+      "company": "floqast",
+      "type": "lever",
+      "slug": "floqast",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 40,
+      "jobs": []
+    },
+    {
+      "company": "florence",
+      "type": "recruitee",
+      "slug": "florence",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 170,
+      "jobs": []
+    },
+    {
+      "company": "flow-traders",
+      "type": "greenhouse",
+      "slug": "flowtraders",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 42,
+      "jobs": []
+    },
+    {
+      "company": "fnz",
+      "type": "workday",
+      "slug": "fnz/wd3/fnz_careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "fourthline",
+      "type": "greenhouse",
+      "slug": "fourthline",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "frontier-economics",
+      "type": "workday",
+      "slug": "frontiereconomics/wd3/Frontier_Economics_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "fti-consulting",
+      "type": "workday",
+      "slug": "fticonsulting/wd108/FTIConsultingCareers",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": [
+        {
+          "title": "2027 Apprenticeship, Level 4 Project Management with Marketing and Events Focus",
+          "location": "London, United Kingdom",
+          "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/London-United-Kingdom/XMLNAME-2027-Apprenticeship--Level-4-Project-Management-with-Marketing-and-Events-Focus_JR262177",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "g-research",
+      "type": "workday",
+      "slug": "gresearch/wd103/G-Research",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "gartner",
+      "type": "workday",
+      "slug": "gartner/wd5/EXT",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "general-atlantic",
+      "type": "greenhouse",
+      "slug": "gacampus",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 5,
+      "jobs": []
+    },
+    {
+      "company": "general-atlantic",
+      "type": "greenhouse",
+      "slug": "generalatlantic",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 16,
+      "jobs": [
+        {
+          "title": "Associate, Transaction Support Group",
+          "location": "London - More London",
+          "url": "https://job-boards.greenhouse.io/generalatlantic/jobs/6221252004",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Analyst, HRBP",
+          "location": "London - More London",
+          "url": "https://job-boards.greenhouse.io/generalatlantic/jobs/6277279004",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Associate, Infrastructure Fund Finance",
+          "location": "London - More London",
+          "url": "https://job-boards.greenhouse.io/generalatlantic/jobs/6292021004",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "gitlab",
+      "type": "greenhouse",
+      "slug": "gitlab",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 232,
+      "jobs": [
+        {
+          "title": "Associate Backend Engineer",
+          "location": "Remote, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "glencore",
+      "type": "greenhouse",
+      "slug": "glencoreuk",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": [
+        {
+          "title": "Glencore – 2027 Industrial Placement Programme – Marine Assurance & Shipping Operations",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5025215101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Glencore – 2027 Industrial Placement Programme – Commercial Engineering",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "globaldata",
+      "type": "smartrecruiters",
+      "slug": "GlobalData1",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "gocardless",
+      "type": "greenhouse",
+      "slug": "gocardless",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 27,
+      "jobs": []
+    },
+    {
+      "company": "goldman-sachs",
+      "type": "smartrecruiters",
+      "slug": "GoldmanSachs2",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "grant-thornton-uk",
+      "type": "workday",
+      "slug": "ukgrantt/wd3/CareersGrantThornton",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "greystar",
+      "type": "workday",
+      "slug": "greystar/wd1/External",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "greystar",
+      "type": "workday",
+      "slug": "greystar/wd1/International_Career_Site",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "grosvenor",
+      "type": "workday",
+      "slug": "grosvenor/wd3/External_careers_site_Grosvenor",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "gsr-markets",
+      "type": "greenhouse",
+      "slug": "gsrmarkets",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 8,
+      "jobs": []
+    },
+    {
+      "company": "guidehouse",
+      "type": "workday",
+      "slug": "guidehouse/wd1/External",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "gumloop",
+      "type": "ashby",
+      "slug": "gumloop",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 10,
+      "jobs": []
+    },
+    {
+      "company": "gwi",
+      "type": "greenhouse",
+      "slug": "globalwebindex",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 27,
+      "jobs": []
+    },
+    {
+      "company": "hamilton-lane",
+      "type": "workday",
+      "slug": "hamiltonlane/wd108/Search",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": []
+    },
+    {
+      "company": "harbourvest",
+      "type": "workday",
+      "slug": "harbourvest/wd5/HVP",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "hargreaves-lansdown",
+      "type": "workday",
+      "slug": "hargreaveslansdown/wd3/HargreavesLansdown",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "hayfin-capital-management",
+      "type": "workable",
+      "slug": "hayfin-capital-management",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 4,
+      "jobs": [
+        {
+          "title": "Cybersecurity Analyst",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/5DEBD06973",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Operations Analyst - Private Credit",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/D687744A01",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "headlands-technologies",
+      "type": "greenhouse",
+      "slug": "headlandstechnologiesllc",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 8,
+      "jobs": []
+    },
+    {
+      "company": "heidelberg-materials",
+      "type": "workday",
+      "slug": "heidelbergmaterials/wd3/Global_HM_Career_Site",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "hex",
+      "type": "ashby",
+      "slug": "hex",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 43,
+      "jobs": []
+    },
+    {
+      "company": "hiscox",
+      "type": "workday",
+      "slug": "hiscox/wd3/Hiscox_External_Site",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "houlihan-lokey",
+      "type": "workday",
+      "slug": "hl/wd1/Campus",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "hudson-river-trading",
+      "type": "greenhouse",
+      "slug": "wehrtyou",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 83,
+      "jobs": [
+        {
+          "title": "Algorithm Development (Quant Research & Trading) Internship – Summer 2027",
+          "location": "London, United Kingdom; Singapore",
+          "url": "https://job-boards.greenhouse.io/wehrtyou/jobs/7964062",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "hummingbird",
+      "type": "greenhouse",
+      "slug": "hummingbirdregtech",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 4,
+      "jobs": []
+    },
+    {
+      "company": "hyperproof",
+      "type": "greenhouse",
+      "slug": "hyperproof",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 5,
+      "jobs": []
+    },
+    {
+      "company": "icg",
+      "type": "workday",
+      "slug": "icg/wd3/external_careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "iff-research",
+      "type": "teamtailor",
+      "slug": "iffresearch",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 4,
+      "jobs": []
+    },
+    {
+      "company": "ing",
+      "type": "workday",
+      "slug": "ing/wd3/ICSGBLCOR",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "inizio-ignite",
+      "type": "greenhouse",
+      "slug": "ashfieldadvisory",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 16,
+      "jobs": []
+    },
+    {
+      "company": "insight-investment",
+      "type": "workable",
+      "slug": "insight-investment",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": [
+        {
+          "title": "Guideline Coding Analyst - Contract (London)",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/97293FEF2B",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "interpath-advisory",
+      "type": "workable",
+      "slug": "interpath-advisory",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 91,
+      "jobs": [
+        {
+          "title": "Executive Assistant (Part-Time, 3 Days per Week)",
+          "location": "Manchester, United Kingdom",
+          "url": "https://apply.workable.com/j/B602378EEE",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "intuit",
+      "type": "smartrecruiters",
+      "slug": "intuit2",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 12,
+      "jobs": []
+    },
+    {
+      "company": "isam",
+      "type": "greenhouse",
+      "slug": "isam",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 17,
+      "jobs": [
+        {
+          "title": "Quantitative Research - Economics PhD Graduate",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/isam/jobs/4940752101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "PhD Quantitative Research Internship",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/isam/jobs/4949792101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Core Technology Analyst",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/isam/jobs/4968646101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "iSAM Vector - Junior Quant Developer",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/isam/jobs/4982591101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Institutional FX Sales Associate",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/isam/jobs/5057102101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Execution Quant",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/isam/jobs/5057970101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Corporate Infrastructure Engineer",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/isam/jobs/5076257101",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "isio",
+      "type": "teamtailor",
+      "slug": "isio",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "ivalua",
+      "type": "greenhouse",
+      "slug": "ivalua",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 34,
+      "jobs": []
+    },
+    {
+      "company": "iwoca",
+      "type": "ashby",
+      "slug": "iwoca.co.uk",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 44,
+      "jobs": [
+        {
+          "title": "Strategy Analyst - Operations Strategy & CRM",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/iwoca.co.uk/6dbba891-4f9a-45de-98b4-c1049cde0fb9",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Growth Associate - M&A Platform",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/iwoca.co.uk/a6a2e25c-e831-43f3-8bc9-233bf0801ead",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Data Privacy Analyst - Regulatory Compliance",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/iwoca.co.uk/d061f5c7-d898-4029-8ab7-d1eb8ec6fade",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "jane-street",
+      "type": "greenhouse",
+      "slug": "janestreet",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 218,
+      "jobs": [
+        {
+          "title": "Network Analyst",
+          "location": "London, England, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/janestreet/jobs/7895487002",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "AML Onboarding Analyst",
+          "location": "London, England, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/janestreet/jobs/8919585002",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Employee Compliance Analyst",
+          "location": "London, England, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/janestreet/jobs/8959817002",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "janes",
+      "type": "greenhouse",
+      "slug": "janes",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 11,
+      "jobs": []
+    },
+    {
+      "company": "javelin-global-commodities",
+      "type": "workable",
+      "slug": "javelin-global-commodities",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 8,
+      "jobs": [
+        {
+          "title": "Summer Intern: Software Engineering",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/CAF64E75BF",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Summer Intern: Software Engineering",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/E8A0DF125D",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "jll",
+      "type": "workday",
+      "slug": "jll/wd1/jllcareers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "john-lewis-partnership",
+      "type": "workday",
+      "slug": "jlp/wd3/JLPjobs_careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "johnson-matthey",
+      "type": "workday",
+      "slug": "matthey/wd3/Ext_Career_Site",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "jump-trading",
+      "type": "greenhouse",
+      "slug": "jumptrading",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 63,
+      "jobs": [
+        {
+          "title": "Campus Systems Engineer (Intern)",
+          "location": "London; Amsterdam",
+          "url": "https://job-boards.greenhouse.io/jumptrading/jobs/8000323",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Campus Quantitative Trader (Intern)",
+          "location": "London; Amsterdam",
+          "url": "https://job-boards.greenhouse.io/jumptrading/jobs/8050772",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Campus Quantitative Researcher (M1/M2 Intern)",
+          "location": "London; Paris",
+          "url": "https://job-boards.greenhouse.io/jumptrading/jobs/8059384",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "kantar",
+      "type": "workday",
+      "slug": "kantar/wd3/KANTAR",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "keyrock",
+      "type": "ashby",
+      "slug": "keyrock",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 14,
+      "jobs": [
+        {
+          "title": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "DeFi Quant Trader Intern (Credit) - London",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Innovation Quant Developer Intern (DeFi/Corporate Development) - London",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "knight-frank",
+      "type": "workday",
+      "slug": "knightfrank/wd103/KF",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "kraken-technologies-octopus-energy-group",
+      "type": "ashby",
+      "slug": "krakentech",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 62,
+      "jobs": [
+        {
+          "title": "Privacy Analyst II",
+          "location": "London, UK",
+          "url": "https://jobs.ashbyhq.com/krakentech/39ed8cbc-5294-4706-8135-339bbeb44b7d",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "legora-formerly-leya",
+      "type": "ashby",
+      "slug": "legora",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 333,
+      "jobs": [
+        {
+          "title": "Executive Assistant",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/legora/f8bcf51b-57b1-475a-8986-4a450b958d12",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "lendable",
+      "type": "ashby",
+      "slug": "lendable",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "lgt-capital-partners",
+      "type": "workday",
+      "slug": "lgtcp/wd502/lgtcpcurrentvacancies",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "liberty-global",
+      "type": "workday",
+      "slug": "libertyglobal/wd3/Liberty_Global_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "lightdash",
+      "type": "ashby",
+      "slug": "lightdash",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "lincoln-international",
+      "type": "greenhouse",
+      "slug": "lincolninternational",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 38,
+      "jobs": []
+    },
+    {
+      "company": "linear",
+      "type": "ashby",
+      "slug": "Linear",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 31,
+      "jobs": []
+    },
+    {
+      "company": "lloyds-banking-group",
+      "type": "workday",
+      "slug": "lbg/wd3/LBG_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "lseg",
+      "type": "workday",
+      "slug": "lseg/wd3/Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "m-and-g",
+      "type": "workday",
+      "slug": "mgpru/wd3/mandgprudential",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "maersk",
+      "type": "workday",
+      "slug": "maersk/wd3/Maersk_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "make",
+      "type": "greenhouse",
+      "slug": "make",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 9,
+      "jobs": []
+    },
+    {
+      "company": "make",
+      "type": "recruitee",
+      "slug": "make",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "marshall-wace",
+      "type": "greenhouse",
+      "slug": "mw-tech-grad",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 5,
+      "jobs": [
+        {
+          "title": "Software/Infrastructure Graduate - 2027 - London",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8645263002",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Tax Graduate",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8982564002",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "marshall-wace",
+      "type": "greenhouse",
+      "slug": "mwinternshipprogram",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 8,
+      "jobs": [
+        {
+          "title": "Technology Intern - London - 2027",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8598324002",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "AI Placement - 2027 (Imperial 6 month placement, April - September 2027)",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8620541002",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Quant Research Intern - London - 2027",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "mastercard",
+      "type": "workday",
+      "slug": "mastercard/wd1/CorporateCareers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "maxima-maxima-ai",
+      "type": "ashby",
+      "slug": "Maxima",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 17,
+      "jobs": []
+    },
+    {
+      "company": "mbda",
+      "type": "workday",
+      "slug": "mbda/wd3/MBDA-UK",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "mercell",
+      "type": "teamtailor",
+      "slug": "mercell",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 10,
+      "jobs": []
+    },
+    {
+      "company": "mercor",
+      "type": "ashby",
+      "slug": "mercor",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": []
+    },
+    {
+      "company": "metabase",
+      "type": "lever",
+      "slug": "metabase",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 21,
+      "jobs": []
+    },
+    {
+      "company": "mintel",
+      "type": "greenhouse",
+      "slug": "mintel",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 26,
+      "jobs": [
+        {
+          "title": "Market Size Analyst - Italy - Maternity Cover",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/mintel/jobs/8382593",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "mondel-z-international",
+      "type": "workday",
+      "slug": "mdlz/wd3/External",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "monte-carlo",
+      "type": "ashby",
+      "slug": "montecarlodata",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 10,
+      "jobs": []
+    },
+    {
+      "company": "monzo",
+      "type": "greenhouse",
+      "slug": "monzo",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 59,
+      "jobs": [
+        {
+          "title": "Anaplan Support Analyst",
+          "location": "Cardiff, London or Remote (UK)",
+          "url": "https://job-boards.greenhouse.io/monzo/jobs/8143930",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "msd",
+      "type": "workday",
+      "slug": "msd/wd5/SearchJobs",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "mufg",
+      "type": "workday",
+      "slug": "mufgub/wd3/MUFG-Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "multiverse",
+      "type": "ashby",
+      "slug": "multiverse",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 18,
+      "jobs": [
+        {
+          "title": "Commercial Finance Analyst",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Founders Associate",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/multiverse/ad27c984-766c-4b89-9b3a-9c543daebae9",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "mustard-systems",
+      "type": "workable",
+      "slug": "mustard-systems",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 1,
+      "jobs": []
+    },
+    {
+      "company": "n8n",
+      "type": "ashby",
+      "slug": "n8n",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 79,
+      "jobs": []
+    },
+    {
+      "company": "national-energy-system-operator",
+      "type": "workday",
+      "slug": "neso/wd103/Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "newday",
+      "type": "workday",
+      "slug": "newday/wd3/NewDay",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "newton",
+      "type": "workable",
+      "slug": "newton-europe",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 7,
+      "jobs": []
+    },
+    {
+      "company": "northern-trust",
+      "type": "workday",
+      "slug": "ntrs/wd1/northerntrust",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "numeric",
+      "type": "ashby",
+      "slug": "numeric",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 25,
+      "jobs": []
+    },
+    {
+      "company": "oaknorth",
+      "type": "ashby",
+      "slug": "oaknorth",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 34,
+      "jobs": [
+        {
+          "title": "Deposit Operations Analyst (Entry Level)",
+          "location": "Manchester",
+          "url": "https://jobs.ashbyhq.com/oaknorth/b5f7a183-ea5f-49f1-874d-3eb17f0bb854",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Early Careers Waitlist 2027",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/oaknorth/d95162d7-2977-4918-9b31-59f292bcc7c7",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "ocado-group",
+      "type": "greenhouse",
+      "slug": "ocadogroup",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 57,
+      "jobs": [
+        {
+          "title": "Cyber Security Analyst (Maternity cover)",
+          "location": "Hatfield, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/ocadogroup/jobs/5027222101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Personal Assistant - 6 months FTC",
+          "location": "Hatfield, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/ocadogroup/jobs/5033885101",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "octopus-money",
+      "type": "greenhouse",
+      "slug": "octopusmoney",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 4,
+      "jobs": []
+    },
+    {
+      "company": "old-mission",
+      "type": "ashby",
+      "slug": "old-mission-capital",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 37,
+      "jobs": [
+        {
+          "title": "Quantitative Trader – 2027 Graduate Program (August Start)",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/old-mission-capital/cec17eab-6e17-4248-aa35-3824392c056d",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "omni",
+      "type": "ashby",
+      "slug": "omni",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 28,
+      "jobs": []
+    },
+    {
+      "company": "onetrust",
+      "type": "greenhouse",
+      "slug": "onetrust",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 103,
+      "jobs": []
+    },
+    {
+      "company": "pa-consulting",
+      "type": "smartrecruiters",
+      "slug": "PAConsulting",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": [
+        {
+          "title": "Technical Business Analyst",
+          "location": "Belfast, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000155335254",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "2027 Summer Internship - Intellectual Property Analyst - Cambridge",
+          "location": "Melbourn, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000156514630",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "2027 Summer Internship - Communication Networks - London",
+          "location": "London, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000156558702",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "2027 Industrial Placement - Consulting (Delivery) - Belfast",
+          "location": "Belfast, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000157052508",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Network Consultant",
+          "location": "London, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000157679799",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Network Consultant",
+          "location": "Melbourn, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000157679939",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Facilities Assistant",
+          "location": "Melbourn, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159128069",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "2027 Apprentice - Digital (Data and Decision Intelligence) - Belfast",
+          "location": "Belfast, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159814115",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "2027 Apprentice - Digital (Software Development) - Belfast",
+          "location": "Belfast, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159817990",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Service Desk Analyst",
+          "location": "Melbourn, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000162535907",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "2027 Summer Internship - Digital (Digital Trust & Cyber Security) - London",
+          "location": "London, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000163421819",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Business Analyst",
+          "location": "London, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000163859139",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Business Analyst",
+          "location": "Belfast, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000163859199",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "2027 Industrial Placement - Consulting (People & Change) - Belfast",
+          "location": "Belfast, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000167143160",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Global Reward Analyst",
+          "location": "Melbourn, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/PAConsulting/744000167206909",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "parabola",
+      "type": "ashby",
+      "slug": "parabola-io",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "patrizia",
+      "type": "workday",
+      "slug": "patrizia/wd502/PATRIZIA",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "peppy",
+      "type": "lever-eu",
+      "slug": "peppy",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "pitchbook",
+      "type": "greenhouse",
+      "slug": "pitchbookdata",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 25,
+      "jobs": []
+    },
+    {
+      "company": "pjt-partners",
+      "type": "workday",
+      "slug": "pjtpartners/wd1/Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "pjt-partners",
+      "type": "workday",
+      "slug": "pjtpartners/wd1/Students",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "pkf-smith-cooper",
+      "type": "teamtailor",
+      "slug": "pkfsmithcooper",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 16,
+      "jobs": [
+        {
+          "title": "Audit - Nottingham Graduate 2027",
+          "location": "Nottingham",
+          "url": "https://pkfsmithcooper.teamtailor.com/jobs/8198234-audit-nottingham-graduate-2027",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Audit Apprenticeship - Nottingham 2027",
+          "location": "Nottingham",
+          "url": "https://pkfsmithcooper.teamtailor.com/jobs/8613979-audit-apprenticeship-nottingham-2027",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Audit Apprenticeship - Derby 2027",
+          "location": "Derby - Headquarters",
+          "url": "https://pkfsmithcooper.teamtailor.com/jobs/8832197-audit-apprenticeship-derby-2027",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Audit - Derby Graduate 2027",
+          "location": "Derby - Headquarters",
+          "url": "https://pkfsmithcooper.teamtailor.com/jobs/8832269-audit-derby-graduate-2027",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "point72",
+      "type": "greenhouse",
+      "slug": "point72",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 199,
+      "jobs": [
+        {
+          "title": "Quantitative Researcher - Intern",
+          "location": "London, Paris, Hong Kong, Tokyo",
+          "url": "https://boards.greenhouse.io/point72/jobs/7297657002",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Sector Analyst, Proprietary Research",
+          "location": "London, UK",
+          "url": "https://boards.greenhouse.io/point72/jobs/8056172002",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Macro Analyst, Market Intelligence, Europe",
+          "location": "London, UK",
+          "url": "https://boards.greenhouse.io/point72/jobs/8782933002",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Corporate Access Analyst",
+          "location": "United Kingdom",
+          "url": "https://boards.greenhouse.io/point72/jobs/8921982002",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Macro Data Analyst Internship",
+          "location": "London, UK",
+          "url": "https://boards.greenhouse.io/point72/jobs/8985097002",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "polyai",
+      "type": "greenhouse",
+      "slug": "polyai",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 11,
+      "jobs": []
+    },
+    {
+      "company": "posthog",
+      "type": "ashby",
+      "slug": "posthog",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 11,
+      "jobs": []
+    },
+    {
+      "company": "protiviti-uk",
+      "type": "recruitee",
+      "slug": "protiviti",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 6,
+      "jobs": []
+    },
+    {
+      "company": "protiviti-uk",
+      "type": "workday",
+      "slug": "roberthalf/wd1/ProtivitiExperiencedCareers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "quantexa",
+      "type": "ashby",
+      "slug": "quantexa",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 63,
+      "jobs": []
+    },
+    {
+      "company": "queueco",
+      "type": "workable",
+      "slug": "queueco",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 0,
+      "jobs": []
+    },
+    {
+      "company": "quilter",
+      "type": "ashby",
+      "slug": "quilter",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 13,
+      "jobs": []
+    },
+    {
+      "company": "quilter",
+      "type": "workday",
+      "slug": "quilter/wd3/External-Career-Site",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "rand-europe",
+      "type": "workable",
+      "slug": "rand-europe",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "relevance-ai",
+      "type": "ashby",
+      "slug": "relevanceai",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 1,
+      "jobs": []
+    },
+    {
+      "company": "rillet",
+      "type": "ashby",
+      "slug": "rillet",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 41,
+      "jobs": []
+    },
+    {
+      "company": "riplo",
+      "type": "ashby",
+      "slug": "riplo",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 5,
+      "jobs": [
+        {
+          "title": "Founder's Associate",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/riplo/5bc13d9a-85a5-4d91-8898-1d18151fd94d",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "rockfeather",
+      "type": "recruitee",
+      "slug": "rockfeather",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 6,
+      "jobs": []
+    },
+    {
+      "company": "roland-berger",
+      "type": "smartrecruiters",
+      "slug": "RolandBerger",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": [
+        {
+          "title": "Junior Consultant Summer Internship 2027",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/RolandBerger/744000154944720",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "rothesay",
+      "type": "greenhouse",
+      "slug": "rothesaylife",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "rothschild-and-co",
+      "type": "workday",
+      "slug": "rothschildandco/wd3/Rothschildandco_Lateral",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "russell-investments",
+      "type": "workday",
+      "slug": "russell/wd5/russellinvestments",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "rystad-energy",
+      "type": "workable",
+      "slug": "rystad-energy",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 6,
+      "jobs": []
+    },
+    {
+      "company": "s-and-p-global",
+      "type": "workday",
+      "slug": "spgi/wd5/SPGI_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "s-rm",
+      "type": "greenhouse",
+      "slug": "srm",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": [
+        {
+          "title": "Digital Forensics Associate",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/srm/jobs/4795923101",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "salesforce",
+      "type": "workday",
+      "slug": "salesforce/wd12/External_Career_Site",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": []
+    },
+    {
+      "company": "savills",
+      "type": "teamtailor",
+      "slug": "savills",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "sayari",
+      "type": "greenhouse",
+      "slug": "sayari",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 25,
+      "jobs": [
+        {
+          "title": "Field Intelligence Analyst (London, UK)",
+          "location": "London, UK",
+          "url": "https://job-boards.greenhouse.io/sayari/jobs/4456026009",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Field Intelligence Analyst - French (London, UK)",
+          "location": "London, UK",
+          "url": "https://job-boards.greenhouse.io/sayari/jobs/4514976009",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Field Intelligence Analyst - German (London, UK)",
+          "location": "London, UK",
+          "url": "https://job-boards.greenhouse.io/sayari/jobs/4514979009",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "seccl-octopus-group-s-api-custodian-and-wealthtech",
+      "type": "ashby",
+      "slug": "seccl",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 16,
+      "jobs": [
+        {
+          "title": "Customer success analyst",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/seccl/d318d4dd-eb26-4b41-a43e-42806dcffa39",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "secretariat",
+      "type": "greenhouse",
+      "slug": "secretariatadvisorsllc",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 81,
+      "jobs": []
+    },
+    {
+      "company": "secureframe",
+      "type": "ashby",
+      "slug": "secureframe",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 11,
+      "jobs": []
+    },
+    {
+      "company": "secureframe",
+      "type": "lever",
+      "slug": "secureframe",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "seon",
+      "type": "ashby",
+      "slug": "seon",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 15,
+      "jobs": []
+    },
+    {
+      "company": "servicenow",
+      "type": "smartrecruiters",
+      "slug": "ServiceNow",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "shawbrook",
+      "type": "smartrecruiters",
+      "slug": "Shawbrook",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 40,
+      "jobs": [
+        {
+          "title": "ALM Analyst",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Shawbrook/744000160840448",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Financial Crime Analyst",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Shawbrook/744000166613108",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "IT Risk & Controls Analyst",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Shawbrook/744000167004379",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "shell",
+      "type": "workday",
+      "slug": "shell/wd3/ShellCareers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "similarweb",
+      "type": "greenhouse",
+      "slug": "similarweb",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 48,
+      "jobs": []
+    },
+    {
+      "company": "siriuspoint",
+      "type": "greenhouse",
+      "slug": "siriuspoint",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 15,
+      "jobs": []
+    },
+    {
+      "company": "skybound-wealth-management",
+      "type": "teamtailor",
+      "slug": "skyboundwealthmanagement",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 15,
+      "jobs": []
+    },
+    {
+      "company": "smartestenergy",
+      "type": "teamtailor",
+      "slug": "smartestenergy",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 36,
+      "jobs": [
+        {
+          "title": "Graduate Trading Scheme",
+          "location": "SmartestEnergy Limited - London office - Canary Wharf",
+          "url": "https://smartestenergy.teamtailor.com/jobs/8793442-graduate-trading-scheme",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "ETRM Business Analyst FTC until 30/06/2027 x 2",
+          "location": "SmartestEnergy Limited - London office - Canary Wharf",
+          "url": "https://smartestenergy.teamtailor.com/jobs/8818839-etrm-business-analyst-ftc-until-30-06-2027-x-2",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "sportradar",
+      "type": "smartrecruiters",
+      "slug": "Sportradar",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": [
+        {
+          "title": "Data Analyst, Revenue Protection (Investigations)",
+          "location": "London, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Sportradar/744000160238119",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Pricing Analyst",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Sportradar/744000162288239",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "sprinto",
+      "type": "lever",
+      "slug": "Sprinto",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 24,
+      "jobs": []
+    },
+    {
+      "company": "stackone",
+      "type": "ashby",
+      "slug": "stackone",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 6,
+      "jobs": []
+    },
+    {
+      "company": "stackone",
+      "type": "smartrecruiters",
+      "slug": "stackone",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 32,
+      "jobs": [
+        {
+          "title": "Junior Software Developer",
+          "location": "Abingdon, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/stackone/743999990924230",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Software Developer",
+          "location": "Sheffield, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/stackone/744000020492142",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "state-street",
+      "type": "workday",
+      "slug": "statestreet/wd1/Global",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "steer",
+      "type": "workable",
+      "slug": "steer-group",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 45,
+      "jobs": []
+    },
+    {
+      "company": "stifel",
+      "type": "smartrecruiters",
+      "slug": "stifel",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 1,
+      "jobs": []
+    },
+    {
+      "company": "stotles",
+      "type": "ashby",
+      "slug": "stotles.com",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "stripe",
+      "type": "greenhouse",
+      "slug": "stripe",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 736,
+      "jobs": [
+        {
+          "title": "Software Engineer, Intern",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/stripe/jobs/8130867",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "supabase",
+      "type": "ashby",
+      "slug": "supabase",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 82,
+      "jobs": []
+    },
+    {
+      "company": "teneo",
+      "type": "greenhouse",
+      "slug": "teneolinkedin",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 52,
+      "jobs": []
+    },
+    {
+      "company": "tes",
+      "type": "recruitee",
+      "slug": "tes",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 16,
+      "jobs": []
+    },
+    {
+      "company": "the-information-lab-the-data-school",
+      "type": "lever",
+      "slug": "theinformationlab",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 0,
+      "jobs": []
+    },
+    {
+      "company": "the-very-group",
+      "type": "workable",
+      "slug": "the-very-group",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 28,
+      "jobs": [
+        {
+          "title": "Junior Designer - Homeware Product (Bedding, Textiles, Lighting, Hardgoods)",
+          "location": "Liverpool, United Kingdom",
+          "url": "https://apply.workable.com/j/0BB23C4E9C",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Merchandiser - Sports",
+          "location": "Liverpool, United Kingdom",
+          "url": "https://apply.workable.com/j/2C6316EAAD",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Accountant - 12 month FTC",
+          "location": "Liverpool, United Kingdom",
+          "url": "https://apply.workable.com/j/35E7ADFF8D",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Designer - Homeware Product (Bedding, Textiles, Lighting, Hardgoods)",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/49582E5DC3",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Supply Chain Assistant",
+          "location": "Liverpool, United Kingdom",
+          "url": "https://apply.workable.com/j/4C452E6FBB",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Buying Assistant - Beauty",
+          "location": "Liverpool, United Kingdom",
+          "url": "https://apply.workable.com/j/CB172F525D",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Business Analyst",
+          "location": "Liverpool, United Kingdom",
+          "url": "https://apply.workable.com/j/FA690541BF",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "thecityuk",
+      "type": "teamtailor",
+      "slug": "thecityuk",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 0,
+      "jobs": []
+    },
+    {
+      "company": "thg",
+      "type": "greenhouse",
+      "slug": "thehutgroup",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 85,
+      "jobs": [
+        {
+          "title": "Assistant Merchandiser | Cult Beauty",
+          "location": "UK, London",
+          "url": "https://job-boards.greenhouse.io/thehutgroup/jobs/5020235101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Assistant Management Accountant - B2B | Nutrition",
+          "location": "UK, Manchester",
+          "url": "https://job-boards.greenhouse.io/thehutgroup/jobs/5025171101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Stockroom Assistant | LOOKFANTASTIC Store (18hrs)",
+          "location": "UK, Bristol",
+          "url": "https://job-boards.greenhouse.io/thehutgroup/jobs/5042639101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Engineer | THG Manufacturing Tywyn",
+          "location": "UK, Tywyn",
+          "url": "https://job-boards.greenhouse.io/thehutgroup/jobs/5058267101",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Commercial Assistant - THG Labs",
+          "location": "UK, Trowbridge",
+          "url": "https://job-boards.greenhouse.io/thehutgroup/jobs/5060230101",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "third-space-learning",
+      "type": "workable",
+      "slug": "thirdspacelearning",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "thoropass",
+      "type": "greenhouse",
+      "slug": "thoropass",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 8,
+      "jobs": []
+    },
+    {
+      "company": "tines",
+      "type": "greenhouse",
+      "slug": "tines",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 35,
+      "jobs": []
+    },
+    {
+      "company": "torq-commodities",
+      "type": "workable",
+      "slug": "torqcommodities",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 33,
+      "jobs": [
+        {
+          "title": "Management Trainee Marketing",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/1A2DAA4975",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "tower-research-capital",
+      "type": "greenhouse",
+      "slug": "towerresearchcapital",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 90,
+      "jobs": [
+        {
+          "title": "Trading Systems Support Analyst",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/7722018",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Quantitative Trader/Researcher Graduate Programme 2027",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/8037824",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "tp-icap",
+      "type": "workday",
+      "slug": "tp/wd107/TP-ICAP",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": [
+        {
+          "title": "Risk Associate - Technology & Automation",
+          "location": "Belfast",
+          "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Risk-Associate---Technology---Automation_R6136",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "trading-212",
+      "type": "ashby",
+      "slug": "trading212",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 41,
+      "jobs": [
+        {
+          "title": "Compliance Associate, Advisory",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/trading212/5273ee9f-a921-4315-811c-c04d58839249",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Graduate Transfer Operations Analyst",
+          "location": "London",
+          "url": "https://jobs.ashbyhq.com/trading212/67499307-e7d7-4959-9fd3-3e68e111c2b5",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "tradition",
+      "type": "smartrecruiters",
+      "slug": "Tradition",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": [
+        {
+          "title": "Junior Italian Broker-FULL TIME",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Tradition/94234379",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Italian Broker-Competitive Package",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Tradition/94234436",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Junior Broker",
+          "location": "London, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Tradition/94234489",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "transunion-uk",
+      "type": "workday",
+      "slug": "transunion/wd5/TransUnion",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "tray-ai",
+      "type": "ashby",
+      "slug": "tray-ai",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 0,
+      "jobs": []
+    },
+    {
+      "company": "treasuryspring",
+      "type": "recruitee",
+      "slug": "treasuryspring",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 1,
+      "jobs": []
+    },
+    {
+      "company": "trm-labs",
+      "type": "ashby",
+      "slug": "trm-labs",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 103,
+      "jobs": []
+    },
+    {
+      "company": "truelayer",
+      "type": "greenhouse",
+      "slug": "truelayer",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "turner-and-townsend",
+      "type": "smartrecruiters",
+      "slug": "TurnerTownsend",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": []
+    },
+    {
+      "company": "tussell",
+      "type": "teamtailor",
+      "slug": "tussell-1726842126",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": [
+        {
+          "title": "Revenue Operations Analyst",
+          "location": "London",
+          "url": "https://tussell-1726842126.teamtailor.com/jobs/8862307-revenue-operations-analyst",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "uipath",
+      "type": "ashby",
+      "slug": "uipath",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 106,
+      "jobs": []
+    },
+    {
+      "company": "uncapped",
+      "type": "workable",
+      "slug": "uncapped",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 2,
+      "jobs": []
+    },
+    {
+      "company": "unilever",
+      "type": "workday",
+      "slug": "unilever/wd3/Unilever_Experienced_Professionals",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "v7",
+      "type": "ashby",
+      "slug": "v7labs.com",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 7,
+      "jobs": []
+    },
+    {
+      "company": "valsoft-corporation",
+      "type": "workable",
+      "slug": "valsoft-corp",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 271,
+      "jobs": [
+        {
+          "title": "Quality Assurance Analyst FTC",
+          "location": "United Kingdom",
+          "url": "https://apply.workable.com/j/483A01652C",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Service Desk Analyst",
+          "location": "Chorley, United Kingdom",
+          "url": "https://apply.workable.com/j/F831FE2F61",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "vanta",
+      "type": "ashby",
+      "slug": "vanta",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 48,
+      "jobs": []
+    },
+    {
+      "company": "veolia-uk",
+      "type": "workday",
+      "slug": "veoliauki/wd3/VESCareers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "veriff",
+      "type": "greenhouse",
+      "slug": "veriff",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 9,
+      "jobs": []
+    },
+    {
+      "company": "version-1",
+      "type": "smartrecruiters",
+      "slug": "Version1",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": [
+        {
+          "title": "Business Analyst",
+          "location": "Edinburgh, Scotland, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Version1/744000163479061",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "ASPIRE Global Service Centre – Service Desk Level 1/Level 2 Analyst",
+          "location": "Belfast, Northern Ireland, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Version1/744000163858150",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Onsite Deskside Support Analyst- SC Cleared",
+          "location": "London, Manchester, England, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Version1/744000165954500",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Service Desk Analyst- SC Cleared",
+          "location": "Belfast, Northern Ireland, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/Version1/744000165954549",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "vic-ai",
+      "type": "ashby",
+      "slug": "Vic.ai",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": []
+    },
+    {
+      "company": "visa",
+      "type": "workday",
+      "slug": "visa/wd5/Visa",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "vitol",
+      "type": "smartrecruiters",
+      "slug": "Vitol",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 33,
+      "jobs": []
+    },
+    {
+      "company": "warburg-pincus",
+      "type": "greenhouse",
+      "slug": "warburgpincusllc",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 5,
+      "jobs": []
+    },
+    {
+      "company": "wells-fargo",
+      "type": "workday",
+      "slug": "wf/wd1/WellsFargoJobs",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "william-blair",
+      "type": "greenhouse",
+      "slug": "williamblair",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 56,
+      "jobs": [
+        {
+          "title": "Investment Banking Associate, Technology",
+          "location": "London, England",
+          "url": "https://job-boards.greenhouse.io/williamblair/jobs/5185359007",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Investment Banking Associate, Private Capital Markets",
+          "location": "London, England",
+          "url": "https://job-boards.greenhouse.io/williamblair/jobs/5191971007",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Investment Banking Associate, Healthcare",
+          "location": "London, England",
+          "url": "https://job-boards.greenhouse.io/williamblair/jobs/5245824007",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Investment Banking Analyst 2, Technology",
+          "location": "London, England",
+          "url": "https://job-boards.greenhouse.io/williamblair/jobs/5286500007",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Tech Support Analyst",
+          "location": "London, England",
+          "url": "https://job-boards.greenhouse.io/williamblair/jobs/5296652007",
+          "firstSeen": "2026-12-15"
+        },
+        {
+          "title": "Investment Banking Associate, Sports, Media & Entertainment",
+          "location": "London, England",
+          "url": "https://job-boards.greenhouse.io/williamblair/jobs/5326016007",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "wintermute",
+      "type": "lever",
+      "slug": "wintermute-trading",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 22,
+      "jobs": []
+    },
+    {
+      "company": "wise",
+      "type": "greenhouse",
+      "slug": "wise",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 18,
+      "jobs": []
+    },
+    {
+      "company": "wise",
+      "type": "smartrecruiters",
+      "slug": "Wise",
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 100,
+      "jobs": []
+    },
+    {
+      "company": "woozle-research",
+      "type": "workable",
+      "slug": "woozle-research",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 5,
+      "jobs": [
+        {
+          "title": "Web Survey Associate, Equity Research",
+          "location": "Glasgow, United Kingdom",
+          "url": "https://apply.workable.com/j/58FAD156AC",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "workato",
+      "type": "greenhouse",
+      "slug": "workato",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 52,
+      "jobs": []
+    },
+    {
+      "company": "workato",
+      "type": "smartrecruiters",
+      "slug": "workato",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 6,
+      "jobs": []
+    },
+    {
+      "company": "workday",
+      "type": "workday",
+      "slug": "workday/wd5/Workday",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "workiva",
+      "type": "workday",
+      "slug": "workiva/wd503/careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "xantium",
+      "type": "greenhouse",
+      "slug": "xantium",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 9,
+      "jobs": [
+        {
+          "title": "Quantitative Developer Intern",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/xantium/jobs/4360768009",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "xero",
+      "type": "ashby",
+      "slug": "xero",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 92,
+      "jobs": []
+    },
+    {
+      "company": "yougov",
+      "type": "workday",
+      "slug": "yougov/wd103/YouGov_External_Careers",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "ypo",
+      "type": "workday",
+      "slug": "ypo/wd1/YPO_External",
+      "status": "unavailable",
+      "lastSuccess": null,
+      "jobs": []
+    },
+    {
+      "company": "zaizi",
+      "type": "workable",
+      "slug": "zaizi",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 15,
+      "jobs": [
+        {
+          "title": "Business Analyst",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/6A66BCF91F",
+          "firstSeen": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "zapier",
+      "type": "ashby",
+      "slug": "zapier",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 5,
+      "jobs": []
+    }
+  ]
+}

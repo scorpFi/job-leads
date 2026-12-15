@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict'
+import {current,parse,relevant,update} from './refresh.mjs'
+const board=['monzo','greenhouse','monzo']
+const raw=JSON.stringify({jobs:[{id:123,title:'Graduate Analyst',location:{name:'London, UK'},absolute_url:'https://job-boards.greenhouse.io/monzo/jobs/123?tracking=1'}]})
+const result=parse('greenhouse','monzo',raw)
+assert.equal(result.jobs[0].url,'https://job-boards.greenhouse.io/monzo/jobs/123')
+const first=update(board,null,result,'2026-12-01')
+const retry=update(board,first,null,'2026-12-02')
+assert.deepEqual(current([retry]),[])
+assert.deepEqual(retry.jobs,first.jobs)
+assert.equal(update(board,first,{sampled:0,jobs:[]},'2026-12-02').status,'unavailable')
+const again=update(board,retry,result,'2026-12-03')
+assert.equal(current([again,again]).length,1)
+assert.equal(again.jobs[0].firstSeen,'2026-12-01')
+assert.equal(current([update(board,again,{sampled:20,partial:true,jobs:[]},'2026-12-04')]).length,0)
+assert.throws(()=>parse('ashby','test','{}'))
+assert.throws(()=>parse('lever','test',JSON.stringify([{text:'Intern',categories:{location:'London'},hostedUrl:'https://example.org/'}])))
+assert(!relevant('Senior Analyst','London'))
+assert(!relevant('Graduate Analyst','New York'))
+assert(relevant('Summer Internship','Bristol'))
+console.log('Daily filters, deduplication, failure handling and dates passed')

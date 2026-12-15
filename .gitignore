@@ -12,3 +12,9 @@
 !/.github/workflows/
 .github/workflows/*
 !/.github/workflows/check.yml
+!/boards.json
+!/refresh.mjs
+!/daily.json
+!/JOBS.md
+!/daily.test.mjs
+!/.github/workflows/daily.yml

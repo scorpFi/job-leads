@@ -1,3 +1,4 @@
+import { current } from './refresh.mjs'
 import { readFileSync, appendFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -48,6 +49,7 @@ const [command = 'help', ...args] = process.argv.slice(2)
 const local = join(root, '.local')
 const log = join(local, 'checks.jsonl')
 const usage = `node jobs.mjs validate
+node jobs.mjs live [words] [--limit 10] [--json]
 node jobs.mjs search [words] [--leads] [--limit 10] [--json]
 node jobs.mjs next [words] [--leads] [--limit 10] [--json]
 node jobs.mjs record COMPANY_ID open|none|uncertain PUBLIC_HTTPS_URL`
@@ -62,7 +64,7 @@ function run() {
     appendFileSync(log, JSON.stringify({id, result, url, date:today}) + '\n', {mode:0o600})
     return console.log('Saved locally for ' + id)
   }
-  assert(['search','next'].includes(command), usage)
+  assert(['search','next','live'].includes(command), usage)
   const words = []
   let limit = 10, json = false, onlyLeads = false
   while (args.length) {
@@ -76,6 +78,17 @@ function run() {
     }
   }
   assert(Number.isSafeInteger(limit) && limit > 0, usage)
+  const snapshot = load('daily.json')
+  const live = current(snapshot.feeds)
+  if (command === 'live') {
+    const matches = live.map(j => ({...j, name: companies.find(c=>c.id===j.company)?.name, asOf:snapshot.date}))
+      .filter(j => words.every(w => [j.company,j.name,j.location,j.title].join(' ').toLowerCase().includes(w)))
+      .filter(j => !onlyLeads || leads.some(l=>l.company===j.company)).slice(0,limit)
+    if (json) return console.log(JSON.stringify(matches,null,2))
+    console.log('Snapshot ' + snapshot.date + ' · ' + matches.length + ' results shown')
+    for(const j of matches) console.log(j.firstSeen, j.name, j.title, j.location, j.url)
+    return
+  }
   const history = new Map()
   if (existsSync(log)) {
     for (const line of readFileSync(log,'utf8').split('\n').filter(Boolean)) {
@@ -85,6 +98,8 @@ function run() {
   }
   const rows = companies.map(c => ({
     ...c, leads:leads.filter(l => l.company === c.id).map(l => l.role),
+    daily: {date:snapshot.date, feeds:snapshot.feeds.filter(f=>f.company===c.id).map(f=>f.status),
+      matches:live.filter(j=>j.company===c.id).length},
     lastCheck:history.get(c.id) || null
   })).filter(c => {
     const text = [c.id,c.name,c.roles,c.sector,c.source,...c.leads].join(' ').toLowerCase()
@@ -101,6 +116,7 @@ function run() {
     console.log('\n' + c.name + ' (' + c.id + ') · ' + c.sector)
     console.log(c.roles + '\n' + c.source + ' · ' + c.url)
     if (c.leads.length) console.log('Research ' + c.leads.join(', '))
+    if (c.daily.feeds.length) console.log('Daily matches', c.daily.matches, c.daily.date, c.daily.feeds.join(', '))
     if (c.lastCheck) console.log('Previous check ' + [c.lastCheck.date,c.lastCheck.result,c.lastCheck.url].join(' · '))
   }
 }
