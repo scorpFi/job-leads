@@ -1884,8 +1884,9 @@
       "company": "ebay",
       "type": "workday",
       "slug": "ebay/wd5/apply",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -2034,8 +2035,9 @@
       "company": "fis",
       "type": "workday",
       "slug": "fis/wd5/SearchJobs",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -2145,8 +2147,9 @@
       "company": "gartner",
       "type": "workday",
       "slug": "gartner/wd5/EXT",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -2395,8 +2398,9 @@
       "company": "hiscox",
       "type": "workday",
       "slug": "hiscox/wd3/Hiscox_External_Site",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -2684,9 +2688,17 @@
       "company": "john-lewis-partnership",
       "type": "workday",
       "slug": "jlp/wd3/JLPjobs_careers",
-      "status": "unavailable",
-      "lastSuccess": null,
-      "jobs": []
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": [
+        {
+          "title": "Junior Merchandiser: Women's Accessories",
+          "location": "London Central Office",
+          "url": "https://jlp.wd3.myworkdayjobs.com/JLPjobs_careers/job/London-Central-Office/Junior-Merchandiser--Women-s-Accessories_R-219376",
+          "firstSeen": "2026-12-15"
+        }
+      ]
     },
     {
       "company": "johnson-matthey",
@@ -2885,8 +2897,9 @@
       "company": "maersk",
       "type": "workday",
       "slug": "maersk/wd3/Maersk_Careers",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -3118,8 +3131,9 @@
       "company": "national-energy-system-operator",
       "type": "workday",
       "slug": "neso/wd103/Careers",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 7,
       "jobs": []
     },
     {
@@ -3919,9 +3933,17 @@
       "company": "state-street",
       "type": "workday",
       "slug": "statestreet/wd1/Global",
-      "status": "unavailable",
-      "lastSuccess": null,
-      "jobs": []
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": [
+        {
+          "title": "Java Fullstack Developer, Assistant Vice President",
+          "location": "London, England",
+          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/London-England/Java-Fullstack-Developer--Assistant-Vice-President_R-784670",
+          "firstSeen": "2026-12-15"
+        }
+      ]
     },
     {
       "company": "steer",
@@ -4581,8 +4603,9 @@
       "company": "workiva",
       "type": "workday",
       "slug": "workiva/wd503/careers",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -4614,8 +4637,9 @@
       "company": "yougov",
       "type": "workday",
       "slug": "yougov/wd103/YouGov_External_Careers",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
       "jobs": []
     },
     {

@@ -1,10 +1,10 @@
 # UK job leads · 2026-12-15
 
-**292 possible matches** from 224 employers with a readable feed. 305 of 871 employers configured.
+**294 possible matches** from 234 employers with a readable feed. 305 of 871 employers configured.
 
-233 of 324 feeds responded with usable data, including 20 limited results. Failed feeds are excluded below. [Coverage and limitations](README.md#daily-coverage).
+243 of 324 feeds responded with usable data, including 29 limited results. Failed feeds are excluded below. [Coverage and limitations](README.md#daily-coverage).
 
-First scan. These listings may already have been open for some time.
+First seen is the date this project found a listing, not the publication date. Check the employer page before applying.
 
 | First seen | Employer | Opportunity | Location |
 | --- | --- | --- | --- |
@@ -234,6 +234,7 @@ First scan. These listings may already have been open for some time.
 | 2026-12-15 | Jane Street | [Network Analyst](<https://job-boards.greenhouse.io/janestreet/jobs/7895487002>) | London, England, United Kingdom |
 | 2026-12-15 | Jane Street | [AML Onboarding Analyst](<https://job-boards.greenhouse.io/janestreet/jobs/8919585002>) | London, England, United Kingdom |
 | 2026-12-15 | Jane Street | [Employee Compliance Analyst](<https://job-boards.greenhouse.io/janestreet/jobs/8959817002>) | London, England, United Kingdom |
+| 2026-12-15 | John Lewis Partnership | [Junior Merchandiser: Women's Accessories](<https://jlp.wd3.myworkdayjobs.com/JLPjobs_careers/job/London-Central-Office/Junior-Merchandiser--Women-s-Accessories_R-219376>) | London Central Office |
 | 2026-12-15 | Kraken Technologies (Octopus Energy Group) | [Privacy Analyst II](<https://jobs.ashbyhq.com/krakentech/39ed8cbc-5294-4706-8135-339bbeb44b7d>) | London, UK |
 | 2026-12-15 | Legora (formerly Leya) | [Executive Assistant](<https://jobs.ashbyhq.com/legora/f8bcf51b-57b1-475a-8986-4a450b958d12>) | London |
 | 2026-12-15 | Mintel | [Market Size Analyst - Italy - Maternity Cover](<https://job-boards.greenhouse.io/mintel/jobs/8382593>) | London |
@@ -267,6 +268,7 @@ First scan. These listings may already have been open for some time.
 | 2026-12-15 | Sportradar | [Pricing Analyst](<https://jobs.smartrecruiters.com/Sportradar/744000162288239>) | London, England, United Kingdom |
 | 2026-12-15 | StackOne | [Junior Software Developer](<https://jobs.smartrecruiters.com/stackone/743999990924230>) | Abingdon, England, United Kingdom |
 | 2026-12-15 | StackOne | [Junior Software Developer](<https://jobs.smartrecruiters.com/stackone/744000020492142>) | Sheffield, England, United Kingdom |
+| 2026-12-15 | State Street | [Java Fullstack Developer, Assistant Vice President](<https://statestreet.wd1.myworkdayjobs.com/Global/job/London-England/Java-Fullstack-Developer--Assistant-Vice-President_R-784670>) | London, England |
 | 2026-12-15 | The Very Group | [Junior Designer - Homeware Product (Bedding, Textiles, Lighting, Hardgoods)](<https://apply.workable.com/j/0BB23C4E9C>) | Liverpool, United Kingdom |
 | 2026-12-15 | The Very Group | [Junior Merchandiser - Sports](<https://apply.workable.com/j/2C6316EAAD>) | Liverpool, United Kingdom |
 | 2026-12-15 | The Very Group | [Junior Accountant - 12 month FTC](<https://apply.workable.com/j/35E7ADFF8D>) | Liverpool, United Kingdom |
@@ -332,14 +334,11 @@ Past matches from these feeds are retained separately in daily.json. A failure d
 - Cushman &#38; Wakefield (workday), last successful check unknown
 - Deutsche Bank (workday), last successful check unknown
 - Diageo (workday), last successful check unknown
-- eBay (workday), last successful check unknown
 - Equinor (workday), last successful check unknown
 - Financial Conduct Authority (workday), last successful check unknown
-- FIS (workday), last successful check unknown
 - FNZ (workday), last successful check unknown
 - Frontier Economics (workday), last successful check unknown
 - G-Research (workday), last successful check unknown
-- Gartner (workday), last successful check unknown
 - Grant Thornton UK (workday), last successful check unknown
 - Greystar (workday), last successful check unknown
 - Greystar (workday), last successful check unknown
@@ -348,13 +347,11 @@ Past matches from these feeds are retained separately in daily.json. A failure d
 - HarbourVest (workday), last successful check unknown
 - Hargreaves Lansdown (workday), last successful check unknown
 - Heidelberg Materials (workday), last successful check unknown
-- Hiscox (workday), last successful check unknown
 - Houlihan Lokey (workday), last successful check unknown
 - ICG (workday), last successful check unknown
 - ING (workday), last successful check unknown
 - Isio (teamtailor), last successful check unknown
 - JLL (workday), last successful check unknown
-- John Lewis Partnership (workday), last successful check unknown
 - Johnson Matthey (workday), last successful check unknown
 - Kantar (workday), last successful check unknown
 - Knight Frank (workday), last successful check unknown
@@ -364,13 +361,11 @@ Past matches from these feeds are retained separately in daily.json. A failure d
 - Lloyds Banking Group (workday), last successful check unknown
 - LSEG (workday), last successful check unknown
 - M&#38;G (workday), last successful check unknown
-- Maersk (workday), last successful check unknown
 - Mastercard (workday), last successful check unknown
 - MBDA (workday), last successful check unknown
 - Mondelēz International (workday), last successful check unknown
 - MSD (workday), last successful check unknown
 - MUFG (workday), last successful check unknown
-- National Energy System Operator (workday), last successful check unknown
 - NewDay (workday), last successful check unknown
 - Northern Trust (workday), last successful check unknown
 - Parabola (ashby), last successful check unknown
@@ -385,7 +380,6 @@ Past matches from these feeds are retained separately in daily.json. A failure d
 - Savills (teamtailor), last successful check unknown
 - Secureframe (lever), last successful check unknown
 - Shell (workday), last successful check unknown
-- State Street (workday), last successful check unknown
 - TransUnion UK (workday), last successful check unknown
 - TrueLayer (greenhouse), last successful check unknown
 - Unilever (workday), last successful check unknown
@@ -393,6 +387,4 @@ Past matches from these feeds are retained separately in daily.json. A failure d
 - Visa (workday), last successful check unknown
 - Wells Fargo (workday), last successful check unknown
 - Workday (workday), last successful check unknown
-- Workiva (workday), last successful check unknown
-- YouGov (workday), last successful check unknown
 - YPO (workday), last successful check unknown
