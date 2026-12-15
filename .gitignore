@@ -18,3 +18,8 @@
 !/JOBS.md
 !/daily.test.mjs
 !/.github/workflows/daily.yml
+!/discover.mjs
+!/contacts.mjs
+!/discovery.test.mjs
+!/contacts.json
+!/CONTACTS.md

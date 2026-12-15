@@ -7837,5 +7837,49 @@
     "url": "https://truelayer.com",
     "roles": "Implementation, product operations, data analysis",
     "checked": null
+  },
+  {
+    "id": "huawei-r-d-uk",
+    "name": "Huawei R&D UK",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://huaweiuk.teamtailor.com",
+    "roles": "Research Engineer/Intern - General Decision & Control Agent (Contractor)",
+    "checked": "2026-12-15",
+    "addedAt": "2026-12-15T14:06:43Z",
+    "evidence": "https://huaweiuk.teamtailor.com/jobs/8001022-research-engineer-intern-general-decision-control-agent-contractor"
+  },
+  {
+    "id": "ltk-uk",
+    "name": "LTK UK",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/ltkuk",
+    "roles": "Creator Success Assistant (German Speaking)",
+    "checked": "2026-12-15",
+    "addedAt": "2026-12-15T14:06:43Z",
+    "evidence": "https://job-boards.greenhouse.io/ltkuk/jobs/8191477003"
+  },
+  {
+    "id": "setsales",
+    "name": "SetSales",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/setsales",
+    "roles": "6 months internship (Danish Speaker)",
+    "checked": "2026-12-15",
+    "addedAt": "2026-12-15T14:06:43Z",
+    "evidence": "https://job-boards.greenhouse.io/setsales/jobs/5824632003"
+  },
+  {
+    "id": "laundryheap",
+    "name": "Laundryheap",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/laundryheap-2",
+    "roles": "Operations Associate",
+    "checked": "2026-12-15",
+    "addedAt": "2026-12-15T14:06:43Z",
+    "evidence": "https://apply.workable.com/j/157914D1B5"
   }
 ]

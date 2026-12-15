@@ -322,5 +322,9 @@
   ["yougov","workday","yougov/wd103/YouGov_External_Careers"],
   ["ypo","workday","ypo/wd1/YPO_External"],
   ["zaizi","workable","zaizi"],
-  ["zapier","ashby","zapier"]
+  ["zapier","ashby","zapier"],
+  ["huawei-r-d-uk","teamtailor","huaweiuk"],
+  ["ltk-uk","greenhouse","ltkuk"],
+  ["setsales","greenhouse","setsales"],
+  ["laundryheap","workable","laundryheap-2"]
 ]

@@ -21,13 +21,16 @@ jobs:
         with:
           node-version: 22
       - run: node test.mjs && node daily.test.mjs
+      - run: node discover.mjs
+      - run: node jobs.mjs validate
       - run: node refresh.mjs
+      - run: node test.mjs && node daily.test.mjs && node discovery.test.mjs
       - run: node jobs.mjs live --limit 3
-      - name: Publish only the shared snapshot
+      - name: Publish public leads and boards
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -- daily.json JOBS.md
+          git add -- companies.json boards.json daily.json JOBS.md contacts.json CONTACTS.md
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh public job leads $(date -u +%F)"
           gh auth setup-git

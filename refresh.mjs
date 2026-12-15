@@ -1,3 +1,4 @@
+import {inbox,writeContacts} from './contacts.mjs'
 import assert from 'node:assert/strict'
 import {readFileSync,writeFileSync,existsSync} from 'node:fs'
 import {setTimeout as sleep} from 'node:timers/promises'
@@ -40,14 +41,14 @@ export function parse(type,s,raw) {
   let data, list, total
   if(type==='teamtailor'){
     assert(raw.includes('<rss ') && raw.includes('</rss>'))
-    list=raw.split('<item>').slice(1).map(item=>({title:tag(item,'title'),url:tag(item,'link'),location:tag(item,'tt:name')}))
+    list=raw.split('<item>').slice(1).map(item=>({title:tag(item,'title'),url:tag(item,'link'),location:tag(item,'tt:name'),description:tag(item,'description')}))
   }else{
     data=JSON.parse(raw)
     list=({workday:data.jobPostings,smartrecruiters:data.content,lever:data,'lever-eu':data,recruitee:data.offers})[type]??data.jobs
     total=data.totalFound??data.total
   }
   assert(Array.isArray(list))
-  const jobs=[]
+  const jobs=[], contacts=[]
   for(const j of list){
     if(j.isListed===false) continue
     const title=clean(j.title??j.name??j.text)
@@ -66,12 +67,14 @@ export function parse(type,s,raw) {
     u.hash=''; u.search=''
     assert(!/%0[ad]|[|@]/i.test(u.href))
     jobs.push({title,location,url:u.href})
+    const email=inbox(j.descriptionPlain??j.content??j.description,s)
+    if(email) contacts.push({email,source:u.href,title})
   }
-  return {jobs,sampled:list.length,partial:total>list.length}
+  return {jobs,contacts,sampled:list.length,partial:total>list.length}
 }
-async function scan([,type,s]){
+export async function scan([,type,s]){
   const options=type==='workday'?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({limit:20,offset:0,appliedFacets:{},searchText:''})}:{}
-  const response=await fetch(sources[type](s),{...options,signal:AbortSignal.timeout(18000),redirect:'error'})
+  const response=await fetch(sources[type](s)+(type==='greenhouse'?'?content=true':''),{...options,signal:AbortSignal.timeout(18000),redirect:'error'})
   if(!response.ok) throw Error('HTTP '+response.status)
   return parse(type,s,await response.text())
 }
@@ -103,7 +106,7 @@ export function publish(rows,updatedAt) {
     '> Leads may be wrong or expired. Check the employer’s website. Added shows when a lead entered this list.','',
     '| Added (UTC) | Employer | Role | Location |','| --- | --- | --- | --- |']
   for(const j of jobs) lines.push('| '+displayTime(j.addedAt).slice(0,16)+' | '+escape(companies.get(j.company).name)+' | ['+escape(j.title)+'](<'+j.url+'>) | '+escape(j.location)+' |')
-  lines.push('','[Feed status](daily.json) · '+good.filter(r=>r.status==='partial').length+' partial · '+(rows.length-good.length)+' unavailable')
+  lines.push('','[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · '+good.filter(r=>r.status==='partial').length+' partial · '+(rows.length-good.length)+' unavailable')
   writeFileSync('JOBS.md',lines.join('\n')+'\n')
   writeFileSync('daily.json',JSON.stringify({date:updatedAt.slice(0,10),updatedAt,feeds:rows},null,2)+'\n')
   console.log(lines[2])
@@ -127,5 +130,6 @@ async function run(){
   await Promise.all(Array.from({length:5},worker))
   const stamp=now()
   publish(rows.map(({board,previous,result})=>update(board,previous,result,stamp)),stamp)
+  writeContacts(rows,companies,stamp,displayTime,escape)
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) await run()

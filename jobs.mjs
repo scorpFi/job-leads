@@ -8,6 +8,7 @@ const root = fileURLToPath(new URL('.', import.meta.url))
 const load = file => JSON.parse(readFileSync(join(root, file), 'utf8'))
 const companies = load('companies.json')
 const leads = load('leads.json')
+const contacts = load('contacts.json').contacts
 const ids = new Set(), names = new Set(), targets = new Set()
 const today = new Date().toISOString().slice(0, 10)
 function validDate(value) {
@@ -29,12 +30,18 @@ function fields(row, keys) {
 }
 assert(companies.length && leads.length)
 for (const row of companies) {
-  fields(row, 'id name sector source url roles checked')
+  const discovered=row.source==='discovered'
+  fields(row, 'id name sector source url roles checked'+(discovered?' addedAt evidence':''))
+  if(discovered){
+    link(row.evidence)
+    assert(new URL(row.evidence).origin===new URL(row.url).origin)
+    assert(new Date(row.addedAt).toISOString().replace('.000Z','Z')===row.addedAt)
+  }
   assert(/^[a-z0-9-]+$/.test(row.id) && !ids.has(row.id), row.id)
   assert(!names.has(row.name.toLowerCase()), row.name)
   ids.add(row.id)
   names.add(row.name.toLowerCase())
-  assert(['core-uk','trackr','online-specialist','community'].includes(row.source))
+  assert(['core-uk','trackr','online-specialist','community','discovered'].includes(row.source))
   assert(row.checked === null || validDate(row.checked))
   link(row.url)
 }
@@ -50,6 +57,7 @@ const [command = 'help', ...args] = process.argv.slice(2)
 const local = join(root, '.local')
 const log = join(local, 'checks.jsonl')
 const usage = `node jobs.mjs validate
+node jobs.mjs contacts [words] [--json]
 node jobs.mjs live [words] [--limit 10] [--json]
 node jobs.mjs search [words] [--leads] [--limit 10] [--json]
 node jobs.mjs next [words] [--leads] [--limit 10] [--json]
@@ -65,7 +73,7 @@ function run() {
     appendFileSync(log, JSON.stringify({id, result, url, date:today}) + '\n', {mode:0o600})
     return console.log('Saved locally for ' + id)
   }
-  assert(['search','next','live'].includes(command), usage)
+  assert(['search','next','live','contacts'].includes(command), usage)
   const words = []
   let limit = 10, json = false, onlyLeads = false
   while (args.length) {
@@ -79,6 +87,14 @@ function run() {
     }
   }
   assert(Number.isSafeInteger(limit) && limit > 0, usage)
+  if(command==='contacts'){
+    const matches=contacts.map(c=>({...c,name:companies.find(x=>x.id===c.company)?.name}))
+      .filter(c=>words.every(w=>[c.company,c.name,c.title].join(' ').toLowerCase().includes(w))).slice(0,limit)
+    if(json) return console.log(JSON.stringify(matches,null,2))
+    console.log('Check the linked advert before using a shared inbox.')
+    for(const c of matches) console.log('Added', displayTime(c.addedAt), c.name, c.email, c.title, c.source)
+    return
+  }
   const snapshot = load('daily.json')
   const live = current(snapshot.feeds)
   if (command === 'live') {
@@ -99,6 +115,7 @@ function run() {
   }
   const rows = companies.map(c => ({
     ...c, leads:leads.filter(l => l.company === c.id).map(l => l.role),
+    contacts:contacts.filter(l=>l.company===c.id),
     roleLeads:leads.filter(l => l.company === c.id),
     daily: {date:snapshot.date, updatedAt:snapshot.updatedAt, feeds:snapshot.feeds.filter(f=>f.company===c.id).map(f=>f.status),
       matches:live.filter(j=>j.company===c.id).length},
@@ -117,7 +134,9 @@ function run() {
   for (const c of batch) {
     console.log('\n' + c.name + ' (' + c.id + ') · ' + c.sector)
     console.log(c.roles + '\n' + c.source + ' · ' + c.url)
+    for (const contact of c.contacts) console.log('Hiring enquiries',contact.email,contact.source)
     for (const l of c.roleLeads) console.log('Added', displayTime(l.addedAt), l.role)
+    if (c.addedAt) console.log('Added',displayTime(c.addedAt),c.evidence)
     if (c.daily.feeds.length) console.log('Daily matches', c.daily.matches, displayTime(c.daily.updatedAt), c.daily.feeds.join(', '))
     if (c.lastCheck) console.log('Previous check ' + [c.lastCheck.date,c.lastCheck.result,c.lastCheck.url].join(' · '))
   }
