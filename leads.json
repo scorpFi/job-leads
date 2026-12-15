@@ -1,0 +1,338 @@
+[
+  {
+    "company": "tussell",
+    "role": "Research manager"
+  },
+  {
+    "company": "stotles",
+    "role": "Data research and content manager"
+  },
+  {
+    "company": "iff-research",
+    "role": "Education research manager"
+  },
+  {
+    "company": "bdo-uk",
+    "role": "Early careers recruitment"
+  },
+  {
+    "company": "sqw",
+    "role": "Research consultant"
+  },
+  {
+    "company": "iff-research",
+    "role": "Trainee research executive"
+  },
+  {
+    "company": "natwest-group",
+    "role": "Early talent recruitment"
+  },
+  {
+    "company": "faculty",
+    "role": "Talent acquisition"
+  },
+  {
+    "company": "bdo-uk",
+    "role": "Audit graduate"
+  },
+  {
+    "company": "aviva",
+    "role": "Early careers recruitment and assessment"
+  },
+  {
+    "company": "timeline",
+    "role": "Graduate platform operations analyst"
+  },
+  {
+    "company": "riplo",
+    "role": "Founder"
+  },
+  {
+    "company": "luhhu",
+    "role": "Founder"
+  },
+  {
+    "company": "automation-ninjas",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "xray-tech",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "fuzzy-labs",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "brainpool-ai",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "deeper-insights",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "faculty",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "stackone",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "mindstone",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "paid-ai",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "genie-ai",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "v7",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "credal",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "wordware",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "dust",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "relevance-ai",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "lindy",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "gumloop",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "relay-app",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "cassidy",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "beam-ai",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "synthflow-ai",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "voiceflow",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "parabola",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "bardeen",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "n8n",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "legora-formerly-leya",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "polyai",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "sana",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "parloa",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "cognigy",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "tines",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "tray-ai",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "11x",
+    "role": "CEO"
+  },
+  {
+    "company": "artisan",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "mercor",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "micro1",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "make",
+    "role": "CEO"
+  },
+  {
+    "company": "workato",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "zapier",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "kubrick-group",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "advancing-analytics",
+    "role": "Co-Founder & CTO"
+  },
+  {
+    "company": "posthog",
+    "role": "Co-Founder & Co-CEO"
+  },
+  {
+    "company": "count",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "airbyte",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "dbt-labs",
+    "role": "Founder & CEO"
+  },
+  {
+    "company": "linear",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "sayari",
+    "role": "CEO & Co-Founder"
+  },
+  {
+    "company": "quantexa",
+    "role": "Founder & CEO"
+  },
+  {
+    "company": "chainalysis",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "trm-labs",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "hawk-ai-hawk",
+    "role": "CEO & Co-Founder"
+  },
+  {
+    "company": "duco",
+    "role": "Founder & CEO"
+  },
+  {
+    "company": "floqast",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "numeric",
+    "role": "Founder / CEO"
+  },
+  {
+    "company": "trullion",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "basis-getbasis-ai",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "rillet",
+    "role": "Founder & CEO"
+  },
+  {
+    "company": "dualentry",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "drata",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "elixirr",
+    "role": "Founder & CEO"
+  },
+  {
+    "company": "tussell",
+    "role": "Founder"
+  },
+  {
+    "company": "spend-network-makers-of-openopps",
+    "role": "Founder & Managing Director"
+  },
+  {
+    "company": "stotles",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "birdie",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "accurx",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "heidi-health",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "huma",
+    "role": "Founder & CEO"
+  },
+  {
+    "company": "multiverse",
+    "role": "Founder & CEO"
+  },
+  {
+    "company": "third-space-learning",
+    "role": "Founder & CEO"
+  },
+  {
+    "company": "griffin",
+    "role": "Co-Founder & CEO"
+  },
+  {
+    "company": "gocardless",
+    "role": "Co-Founder & CEO"
+  }
+]
