@@ -1,5 +1,6 @@
 {
   "date": "2026-12-15",
+  "updatedAt": "2026-12-15T13:49:51Z",
   "feeds": [
     {
       "company": "4c-associates",
@@ -39,7 +40,8 @@
           "title": "Executive Assistant - Chief Product Officer & Chief Technology Officer",
           "location": "London (Shoreditch)",
           "url": "https://jobs.ashbyhq.com/accurx/3b06e16f-a0ba-44e6-a134-5df78015d36b",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -98,37 +100,43 @@
           "title": "Assistant Company Secretary",
           "location": "Manchester, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/AJBell1/744000153461112",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Investment Operations Analyst",
           "location": "Manchester, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/AJBell1/744000163270489",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Digital Analytics Analyst",
           "location": "London, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/AJBell1/744000163405960",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Software Development Degree Apprenticeship",
           "location": "Manchester, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/AJBell1/744000165075561",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Investment Operations Specialist Apprenticeship",
           "location": "Manchester, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/AJBell1/744000165075580",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Cyber Security Degree Apprenticeship",
           "location": "Manchester, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/AJBell1/744000165075849",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -188,13 +196,15 @@
           "title": "Associate Consultant, September 2027 - Transformation",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/AnalysysMason1/744000167216924",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Associate Consultant, September 2027 – Transaction & Strategy",
           "location": "Manchester, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/AnalysysMason1/744000167217759",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -253,49 +263,57 @@
           "title": "Assistant Merchandiser (ADWW)",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/ASOS/744000160672719",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Assistant Merchandiser (Topshop)",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/ASOS/744000160674269",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Ai Stylist (6 month FTC)",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/ASOS/744000163435548",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Sourcing Admin Assistant",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/ASOS/744000163739514",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Assistant Company Secretary",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/ASOS/744000165089372",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Knitwear Assistant Buyer – Test & React ADWW (12 Month FTC)",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/ASOS/744000165190529",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Entry Assistant Designer - Topshop",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/ASOS/744000166645329",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Beauty Assistant Buyer (12 Month FTC)",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/ASOS/744000166956459",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -525,49 +543,57 @@
           "title": "Graduate Customer Intelligence Executive",
           "location": "London, United Kingdom",
           "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8041407",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Graduate - Babyzone",
           "location": "London, United Kingdom",
           "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8172857",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Graduate Data Engineer",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207802",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Software Engineer",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207847",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Executive Assistant",
           "location": "London, United Kingdom",
           "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8264140",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Graduate Partnership Executive",
           "location": "London, UK",
           "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8358594",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "BC Graduate - Fospha",
           "location": "London, United Kingdom",
           "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8385233",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Fospha - Click Z Graduate Content and Audience Strategist",
           "location": "London, UK",
           "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8411409",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -628,13 +654,15 @@
           "title": "Graduate Sales Development Representative (UK)",
           "location": "Office Based - London, UK",
           "url": "https://job-boards.greenhouse.io/canonical/jobs/7661586",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Linux Desktop Support Associate (London UK office)",
           "location": "Office Based - London, UK",
           "url": "https://job-boards.greenhouse.io/canonical/jobs/8318602",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -650,13 +678,15 @@
           "title": "Business Analyst - Commercial and Specialty Insurance",
           "location": "UK - London",
           "url": "https://job-boards.greenhouse.io/capco/jobs/7758001",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Business Analyst, Capital Markets - Glasgow",
           "location": "UK - Glasgow",
           "url": "https://job-boards.greenhouse.io/capco/jobs/7916690",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -706,7 +736,8 @@
           "title": "Associate Partner, Health Systems: Financial and Performance Improvement",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/55C52978BF",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -748,463 +779,540 @@
           "title": "Care Assistant - Rotherham (HHC) [NJ]",
           "location": "Rotherham, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000162345422",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Rotherham (HHC)",
           "location": "Rotherham, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000162346059",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Care Assistant",
           "location": "Leeds, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000162369355",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Manchester City [NJ]",
           "location": "Manchester City, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163243035",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Dyce, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163293982",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Oldham, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163294713",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Inverurie, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163294851",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Care Assistant - Extra Care",
           "location": "Bexhill, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163296391",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Care Assistant - Extra Care",
           "location": "Blandford Forum, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163296431",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Extra Care",
           "location": "Aldington, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163297549",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Newhaven [NJ]",
           "location": "Newhaven, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163417519",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Morley, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163510260",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Uttoxeter, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163511194",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant Nights",
           "location": "Penkridge, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163512860",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Derby, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513051",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Spalding, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513210",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Stoke, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513215",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Care Assistant",
           "location": "Sleaford, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513319",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Chesterfield, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513449",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Swadlincote, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513454",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Care Assistant",
           "location": "Perth, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513643",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Lichfield, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163513675",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Whitburn, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163515009",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Leeds, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163515239",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Thetford [NJ]",
           "location": "Thetford, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163881274",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Thetford",
           "location": "Thetford, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163881559",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Lowestoft",
           "location": "Lowestoft, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163882639",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Lowestoft [NJ]",
           "location": "Lowestoft, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163883279",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Thurrock",
           "location": "Thurrock, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163884069",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Saffron Walden",
           "location": "Saffron Walden, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000163886269",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Chelmsford, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164280441",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Alfreton, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164281927",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Grays, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164281990",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant",
           "location": "Middlesborough, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164282269",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Birkenhead, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164282609",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Doncaster, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164282859",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant",
           "location": "Southend, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164282919",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Basildon, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164282979",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Extra Care - Peel Road",
           "location": "Peel Road, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164310269",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant - Home Health Care Connected",
           "location": "United Kingdom, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164325969",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Care Assistant",
           "location": "Northfield, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164361934",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant - Essex",
           "location": "Essex, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164366854",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Leeds",
           "location": "Leeds, ENGLAND, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164367269",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Burton-on-Trent",
           "location": "Burton upon Trent, ENGLAND, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164367299",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant - Lincolnshire",
           "location": "Lincolnshire, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164367850",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant - Birkenhead",
           "location": "Birkenhead, ENGLAND, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164368669",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant - Birmingham",
           "location": "Birmingham, ENGLAND, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164368691",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Live-in Care Assistant - Staffordshire",
           "location": "Staffordshire, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164368729",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant - Coventry",
           "location": "Coventry, ENGLAND, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164368752",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant - Staffordshire",
           "location": "Staffordshire, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164368789",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Mental Health - Manchester",
           "location": "Manchester, ENGLAND, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164369149",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Kings Lynn [NJ]",
           "location": "Kings Lynn, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164525005",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Thurrock, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164573995",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Care Assistant",
           "location": "Lakenheath, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164575325",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Care Assistant",
           "location": "Thetford, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164576549",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Care Assistant",
           "location": "Newmarket, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164576759",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Lowesoft, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164576809",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Care Assistant",
           "location": "Saffron Walden, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000164577059",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Clevedon, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165031935",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Portishead, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165032659",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant Mental Health",
           "location": "Old Trafford, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165060030",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Reablement",
           "location": "Croydon, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165063521",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Live-in Care Assistant",
           "location": "Bristol, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165203935",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Live-in Care Assistant",
           "location": "Leeds, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165203973",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Live-in Care Assistant",
           "location": "London, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165204404",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Live-in Care Assistant",
           "location": "Sunderland, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165204690",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Royal Tunbridge Wells, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165798567",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "East Grinstead, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165799770",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Crowborough, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165800259",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Female Complex Care Assistant",
           "location": "Burton, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000165800449",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Waking Nights",
           "location": "Tenterden, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000166001041",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Extra Care - Birmingham",
           "location": "Birmingham, ENGLAND, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000166219170",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Extra Care - Rowanberries",
           "location": "Rowanberries, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000166225269",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Aberdeen, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000166248139",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant - Extra Care - Mill View",
           "location": "Mill View, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000166294859",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Care Assistant",
           "location": "Eastbourne, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000166908101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Complex Care Assistant",
           "location": "Whitley Bay, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000166910520",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1229,31 +1337,36 @@
           "title": "Executive Assistant",
           "location": "London, United Kingdom",
           "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/6744132",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Talent Acquisition Assistant/Talent Acquisition & Development",
           "location": "London, United Kingdom",
           "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/7629270",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "[2028 graduates] Intern (Antitrust & Competition Economics Practice) - Summer 2027",
           "location": "London, United Kingdom",
           "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186451",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "[2027 Bachelor's graduates] Analyst (European Competition practice)",
           "location": "London, United Kingdom",
           "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186465",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "[2027 Master's graduates] Consulting Associate (European Competition practice)",
           "location": "London, United Kingdom",
           "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186469",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1294,31 +1407,36 @@
           "title": "Associate, Finance Analytics",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/checkout.com/2fcf82d7-7861-418e-bf88-1c1219eaea91",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Data Analyst, Operations Analytics",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/checkout.com/7c43b26c-6dad-479f-99aa-487e6c477ed0",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Real Estate Analyst",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/checkout.com/83118763-5ae9-4d1c-b364-a0983537400a",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Associate, Network Fee Management",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/checkout.com/ae0bd03f-1fcf-4b03-ad4f-98c95137caff",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Executive Assistant",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/checkout.com/c5958873-3e0a-421c-adf4-0030ca134ce8",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1369,7 +1487,8 @@
           "title": "Financial Control, Associate Accountant - 12 Month FTC",
           "location": "London Office - Hybrid",
           "url": "https://jobs.ashbyhq.com/clearbank/3f56399d-d086-4c7a-9a33-ecae95432ba7",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1429,61 +1548,71 @@
           "title": "FP&A Analyst",
           "location": "Cardiff, United Kingdom",
           "url": "https://apply.workable.com/j/2A20E4D3C0",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Embedded Intelligence Analyst",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/383D07CBF2",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Embedded Intelligence Analyst",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/64F85E2255",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Regional Intelligence Analyst",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/7336547436",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Regional Intelligence Analyst",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/84D27B692C",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Analyst - Speculative applications for our embedded consulting talent pool",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/A92639DC12",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Embedded Event Security Analyst",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/D673985B20",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Intern-Control Risks ONE, GROC",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/DC39F9D8DF",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Associate Consultant, Digital Forensics and Incident Response",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/E83A987178",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Control Risks Summer 2027 Consulting Internship Programme - Applications Open",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/F459106615",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1499,7 +1628,8 @@
           "title": "Analyst, Trading",
           "location": "London",
           "url": "https://cppib.wd10.myworkdayjobs.com/cppinvestments/job/London/Analyst--Trading_JR00991",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1559,19 +1689,22 @@
           "title": "Assistant Merchandiser",
           "location": "Manchester, United Kingdom",
           "url": "https://apply.workable.com/j/0995090FA3",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Assistant Merchandiser",
           "location": "Manchester, United Kingdom",
           "url": "https://apply.workable.com/j/D0963708F4",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior HR Business Partner 6 Month FTC",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/E9ECBA1DF0",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1587,31 +1720,36 @@
           "title": "Warehouse Associate - Cambridge",
           "location": "Cambridge - Clifton Road (Hop)",
           "url": "https://jobs.ashbyhq.com/deliveroo/05d227de-ffdc-4d44-bac1-be4be65f77e4",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Site Associate - Glasgow",
           "location": "Glasgow - Scotland Street (Editions)",
           "url": "https://jobs.ashbyhq.com/deliveroo/722cf9ec-5e82-4d6a-b0b0-09b1c6ea9213",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Site Associate - Acton",
           "location": "London - Acton (Editions)",
           "url": "https://jobs.ashbyhq.com/deliveroo/9b7b715d-31c9-4c93-8e96-c5cafcea834c",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Site Associate - Battersea York Rd",
           "location": "London - Acton (Editions)",
           "url": "https://jobs.ashbyhq.com/deliveroo/aef70f76-758a-4646-9c73-007057fb784e",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Site Associate - Editions Bermondsey",
           "location": "London - Acton (Editions)",
           "url": "https://jobs.ashbyhq.com/deliveroo/b897ddf4-e752-404d-b3c2-e3ba1ab7088f",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1627,49 +1765,57 @@
           "title": "Software Engineer, New Grad",
           "location": "London, United Kingdom - Deliveroo",
           "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8202627",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Graduate Product Designer 2027 (London)",
           "location": "London, United Kingdom - Deliveroo",
           "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8331619",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Business Systems Analyst - Workday Time Tracking & Absence Management",
           "location": "London, United Kingdom - Deliveroo",
           "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8385262",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Restaurant Marketing Associate",
           "location": "London, United Kingdom - Deliveroo",
           "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8392929",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Software Engineering Summer Internship 2027 (London)",
           "location": "London, United Kingdom - Deliveroo",
           "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8398982",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Partner Marketing Associate, Restaurants",
           "location": "London, United Kingdom - Deliveroo",
           "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8420941",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Associate Counsel, Commercial",
           "location": "Edinburgh, United Kingdom; Manchester, United Kingdom",
           "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8428947",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Associate, New Verticals Strategy & Operations",
           "location": "London, United Kingdom",
           "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8467759",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1746,49 +1892,57 @@
           "title": "Commodities Macro Analyst",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/drweng/jobs/7518800",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Quantitative Trading Analyst",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/drweng/jobs/7929846",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Software Developer Intern",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Quantitative Trading Analyst",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/drweng/jobs/7957241",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Quantitative Trading Analyst Intern",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/drweng/jobs/7957243",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Leadership Rotation Network Analyst",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/drweng/jobs/7957747",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Quantitative Research Intern",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/drweng/jobs/7957756",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Risk Product Analyst",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/drweng/jobs/8238007",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1840,43 +1994,50 @@
           "title": "Trading Operations Analyst",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4713581005",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Trading Intern - Summer 2027 (DV Commodities)",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719135005",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Client Platforms Engineer Intern - Summer 2027",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732700005",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Security Engineer Intern - Summer 2027",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4736603005",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Trading Operations Analyst",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4736720005",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Graduate Software Engineer (DV Commodities)",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4742955005",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1901,7 +2062,8 @@
           "title": "Business Development - Internship",
           "location": "London",
           "url": "https://jobs.eu.lever.co/efficioconsulting/8fb42a3b-8c19-43b2-ba56-767eec021f0d",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -1988,13 +2150,15 @@
           "title": "Executive Assistant",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/faculty/4d77444e-5a8b-4e71-8d85-263f55a5fe49",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Associate",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/faculty/cc5be5b9-e294-4ecf-bf73-d03894fb5f00",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2027,7 +2191,8 @@
           "title": "Paul McClean Graduate Trainee Programme",
           "location": "United Kingdom",
           "url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5059983101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2131,7 +2296,8 @@
           "title": "2027 Apprenticeship, Level 4 Project Management with Marketing and Events Focus",
           "location": "London, United Kingdom",
           "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/London-United-Kingdom/XMLNAME-2027-Apprenticeship--Level-4-Project-Management-with-Marketing-and-Events-Focus_JR262177",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2173,19 +2339,22 @@
           "title": "Associate, Transaction Support Group",
           "location": "London - More London",
           "url": "https://job-boards.greenhouse.io/generalatlantic/jobs/6221252004",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Analyst, HRBP",
           "location": "London - More London",
           "url": "https://job-boards.greenhouse.io/generalatlantic/jobs/6277279004",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Associate, Infrastructure Fund Finance",
           "location": "London - More London",
           "url": "https://job-boards.greenhouse.io/generalatlantic/jobs/6292021004",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2201,7 +2370,8 @@
           "title": "Associate Backend Engineer",
           "location": "Remote, United Kingdom",
           "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2217,13 +2387,15 @@
           "title": "Glencore – 2027 Industrial Placement Programme – Marine Assurance & Shipping Operations",
           "location": "London",
           "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5025215101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Glencore – 2027 Industrial Placement Programme – Commercial Engineering",
           "location": "London",
           "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2358,13 +2530,15 @@
           "title": "Cybersecurity Analyst",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/5DEBD06973",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Operations Analyst - Private Credit",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/D687744A01",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2423,7 +2597,8 @@
           "title": "Algorithm Development (Quant Research & Trading) Internship – Summer 2027",
           "location": "London, United Kingdom; Singapore",
           "url": "https://job-boards.greenhouse.io/wehrtyou/jobs/7964062",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2491,7 +2666,8 @@
           "title": "Guideline Coding Analyst - Contract (London)",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/97293FEF2B",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2507,7 +2683,8 @@
           "title": "Executive Assistant (Part-Time, 3 Days per Week)",
           "location": "Manchester, United Kingdom",
           "url": "https://apply.workable.com/j/B602378EEE",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2532,43 +2709,50 @@
           "title": "Quantitative Research - Economics PhD Graduate",
           "location": "London",
           "url": "https://job-boards.eu.greenhouse.io/isam/jobs/4940752101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "PhD Quantitative Research Internship",
           "location": "London",
           "url": "https://job-boards.eu.greenhouse.io/isam/jobs/4949792101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Core Technology Analyst",
           "location": "London",
           "url": "https://job-boards.eu.greenhouse.io/isam/jobs/4968646101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "iSAM Vector - Junior Quant Developer",
           "location": "London",
           "url": "https://job-boards.eu.greenhouse.io/isam/jobs/4982591101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Institutional FX Sales Associate",
           "location": "London",
           "url": "https://job-boards.eu.greenhouse.io/isam/jobs/5057102101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Execution Quant",
           "location": "London",
           "url": "https://job-boards.eu.greenhouse.io/isam/jobs/5057970101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Corporate Infrastructure Engineer",
           "location": "London",
           "url": "https://job-boards.eu.greenhouse.io/isam/jobs/5076257101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2601,19 +2785,22 @@
           "title": "Strategy Analyst - Operations Strategy & CRM",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/iwoca.co.uk/6dbba891-4f9a-45de-98b4-c1049cde0fb9",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Growth Associate - M&A Platform",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/iwoca.co.uk/a6a2e25c-e831-43f3-8bc9-233bf0801ead",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Data Privacy Analyst - Regulatory Compliance",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/iwoca.co.uk/d061f5c7-d898-4029-8ab7-d1eb8ec6fade",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2629,19 +2816,22 @@
           "title": "Network Analyst",
           "location": "London, England, United Kingdom",
           "url": "https://job-boards.greenhouse.io/janestreet/jobs/7895487002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "AML Onboarding Analyst",
           "location": "London, England, United Kingdom",
           "url": "https://job-boards.greenhouse.io/janestreet/jobs/8919585002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Employee Compliance Analyst",
           "location": "London, England, United Kingdom",
           "url": "https://job-boards.greenhouse.io/janestreet/jobs/8959817002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2666,13 +2856,15 @@
           "title": "Summer Intern: Software Engineering",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/CAF64E75BF",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Summer Intern: Software Engineering",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/E8A0DF125D",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2696,7 +2888,8 @@
           "title": "Junior Merchandiser: Women's Accessories",
           "location": "London Central Office",
           "url": "https://jlp.wd3.myworkdayjobs.com/JLPjobs_careers/job/London-Central-Office/Junior-Merchandiser--Women-s-Accessories_R-219376",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:49:51Z"
         }
       ]
     },
@@ -2720,19 +2913,22 @@
           "title": "Campus Systems Engineer (Intern)",
           "location": "London; Amsterdam",
           "url": "https://job-boards.greenhouse.io/jumptrading/jobs/8000323",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Campus Quantitative Trader (Intern)",
           "location": "London; Amsterdam",
           "url": "https://job-boards.greenhouse.io/jumptrading/jobs/8050772",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Campus Quantitative Researcher (M1/M2 Intern)",
           "location": "London; Paris",
           "url": "https://job-boards.greenhouse.io/jumptrading/jobs/8059384",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2756,25 +2952,29 @@
           "title": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "DeFi Quant Trader Intern (Credit) - London",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Innovation Quant Developer Intern (DeFi/Corporate Development) - London",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2798,7 +2998,8 @@
           "title": "Privacy Analyst II",
           "location": "London, UK",
           "url": "https://jobs.ashbyhq.com/krakentech/39ed8cbc-5294-4706-8135-339bbeb44b7d",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2814,7 +3015,8 @@
           "title": "Executive Assistant",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/legora/f8bcf51b-57b1-475a-8986-4a450b958d12",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2932,13 +3134,15 @@
           "title": "Software/Infrastructure Graduate - 2027 - London",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8645263002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Tax Graduate",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8982564002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -2954,19 +3158,22 @@
           "title": "Technology Intern - London - 2027",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8598324002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "AI Placement - 2027 (Imperial 6 month placement, April - September 2027)",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8620541002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Quant Research Intern - London - 2027",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3034,7 +3241,8 @@
           "title": "Market Size Analyst - Italy - Maternity Cover",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/mintel/jobs/8382593",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3067,7 +3275,8 @@
           "title": "Anaplan Support Analyst",
           "location": "Cardiff, London or Remote (UK)",
           "url": "https://job-boards.greenhouse.io/monzo/jobs/8143930",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3099,13 +3308,15 @@
           "title": "Commercial Finance Analyst",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Founders Associate",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/multiverse/ad27c984-766c-4b89-9b3a-9c543daebae9",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3182,13 +3393,15 @@
           "title": "Deposit Operations Analyst (Entry Level)",
           "location": "Manchester",
           "url": "https://jobs.ashbyhq.com/oaknorth/b5f7a183-ea5f-49f1-874d-3eb17f0bb854",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Early Careers Waitlist 2027",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/oaknorth/d95162d7-2977-4918-9b31-59f292bcc7c7",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3204,13 +3417,15 @@
           "title": "Cyber Security Analyst (Maternity cover)",
           "location": "Hatfield, United Kingdom",
           "url": "https://job-boards.greenhouse.io/ocadogroup/jobs/5027222101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Personal Assistant - 6 months FTC",
           "location": "Hatfield, United Kingdom",
           "url": "https://job-boards.greenhouse.io/ocadogroup/jobs/5033885101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3235,7 +3450,8 @@
           "title": "Quantitative Trader – 2027 Graduate Program (August Start)",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/old-mission-capital/cec17eab-6e17-4248-aa35-3824392c056d",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3269,91 +3485,106 @@
           "title": "Technical Business Analyst",
           "location": "Belfast, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000155335254",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "2027 Summer Internship - Intellectual Property Analyst - Cambridge",
           "location": "Melbourn, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000156514630",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "2027 Summer Internship - Communication Networks - London",
           "location": "London, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000156558702",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "2027 Industrial Placement - Consulting (Delivery) - Belfast",
           "location": "Belfast, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000157052508",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Network Consultant",
           "location": "London, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000157679799",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Network Consultant",
           "location": "Melbourn, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000157679939",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Facilities Assistant",
           "location": "Melbourn, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159128069",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "2027 Apprentice - Digital (Data and Decision Intelligence) - Belfast",
           "location": "Belfast, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159814115",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "2027 Apprentice - Digital (Software Development) - Belfast",
           "location": "Belfast, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159817990",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Service Desk Analyst",
           "location": "Melbourn, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000162535907",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "2027 Summer Internship - Digital (Digital Trust & Cyber Security) - London",
           "location": "London, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000163421819",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Business Analyst",
           "location": "London, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000163859139",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Business Analyst",
           "location": "Belfast, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000163859199",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "2027 Industrial Placement - Consulting (People & Change) - Belfast",
           "location": "Belfast, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000167143160",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Global Reward Analyst",
           "location": "Melbourn, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/PAConsulting/744000167206909",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3419,25 +3650,29 @@
           "title": "Audit - Nottingham Graduate 2027",
           "location": "Nottingham",
           "url": "https://pkfsmithcooper.teamtailor.com/jobs/8198234-audit-nottingham-graduate-2027",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Audit Apprenticeship - Nottingham 2027",
           "location": "Nottingham",
           "url": "https://pkfsmithcooper.teamtailor.com/jobs/8613979-audit-apprenticeship-nottingham-2027",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Audit Apprenticeship - Derby 2027",
           "location": "Derby - Headquarters",
           "url": "https://pkfsmithcooper.teamtailor.com/jobs/8832197-audit-apprenticeship-derby-2027",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Audit - Derby Graduate 2027",
           "location": "Derby - Headquarters",
           "url": "https://pkfsmithcooper.teamtailor.com/jobs/8832269-audit-derby-graduate-2027",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3453,31 +3688,36 @@
           "title": "Quantitative Researcher - Intern",
           "location": "London, Paris, Hong Kong, Tokyo",
           "url": "https://boards.greenhouse.io/point72/jobs/7297657002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Sector Analyst, Proprietary Research",
           "location": "London, UK",
           "url": "https://boards.greenhouse.io/point72/jobs/8056172002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Macro Analyst, Market Intelligence, Europe",
           "location": "London, UK",
           "url": "https://boards.greenhouse.io/point72/jobs/8782933002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Corporate Access Analyst",
           "location": "United Kingdom",
           "url": "https://boards.greenhouse.io/point72/jobs/8921982002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Macro Data Analyst Internship",
           "location": "London, UK",
           "url": "https://boards.greenhouse.io/point72/jobs/8985097002",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3590,7 +3830,8 @@
           "title": "Founder's Associate",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/riplo/5bc13d9a-85a5-4d91-8898-1d18151fd94d",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3615,7 +3856,8 @@
           "title": "Junior Consultant Summer Internship 2027",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/RolandBerger/744000154944720",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3673,7 +3915,8 @@
           "title": "Digital Forensics Associate",
           "location": "London",
           "url": "https://job-boards.eu.greenhouse.io/srm/jobs/4795923101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3706,19 +3949,22 @@
           "title": "Field Intelligence Analyst (London, UK)",
           "location": "London, UK",
           "url": "https://job-boards.greenhouse.io/sayari/jobs/4456026009",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Field Intelligence Analyst - French (London, UK)",
           "location": "London, UK",
           "url": "https://job-boards.greenhouse.io/sayari/jobs/4514976009",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Field Intelligence Analyst - German (London, UK)",
           "location": "London, UK",
           "url": "https://job-boards.greenhouse.io/sayari/jobs/4514979009",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3734,7 +3980,8 @@
           "title": "Customer success analyst",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/seccl/d318d4dd-eb26-4b41-a43e-42806dcffa39",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3794,19 +4041,22 @@
           "title": "ALM Analyst",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Shawbrook/744000160840448",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Financial Crime Analyst",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Shawbrook/744000166613108",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "IT Risk & Controls Analyst",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Shawbrook/744000167004379",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3857,13 +4107,15 @@
           "title": "Graduate Trading Scheme",
           "location": "SmartestEnergy Limited - London office - Canary Wharf",
           "url": "https://smartestenergy.teamtailor.com/jobs/8793442-graduate-trading-scheme",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "ETRM Business Analyst FTC until 30/06/2027 x 2",
           "location": "SmartestEnergy Limited - London office - Canary Wharf",
           "url": "https://smartestenergy.teamtailor.com/jobs/8818839-etrm-business-analyst-ftc-until-30-06-2027-x-2",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3879,13 +4131,15 @@
           "title": "Data Analyst, Revenue Protection (Investigations)",
           "location": "London, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Sportradar/744000160238119",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Pricing Analyst",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Sportradar/744000162288239",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3919,13 +4173,15 @@
           "title": "Junior Software Developer",
           "location": "Abingdon, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/stackone/743999990924230",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Software Developer",
           "location": "Sheffield, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/stackone/744000020492142",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -3936,14 +4192,7 @@
       "status": "partial",
       "lastSuccess": "2026-12-15",
       "sampled": 20,
-      "jobs": [
-        {
-          "title": "Java Fullstack Developer, Assistant Vice President",
-          "location": "London, England",
-          "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/London-England/Java-Fullstack-Developer--Assistant-Vice-President_R-784670",
-          "firstSeen": "2026-12-15"
-        }
-      ]
+      "jobs": []
     },
     {
       "company": "steer",
@@ -3984,7 +4233,8 @@
           "title": "Software Engineer, Intern",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/stripe/jobs/8130867",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4036,43 +4286,50 @@
           "title": "Junior Designer - Homeware Product (Bedding, Textiles, Lighting, Hardgoods)",
           "location": "Liverpool, United Kingdom",
           "url": "https://apply.workable.com/j/0BB23C4E9C",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Merchandiser - Sports",
           "location": "Liverpool, United Kingdom",
           "url": "https://apply.workable.com/j/2C6316EAAD",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Accountant - 12 month FTC",
           "location": "Liverpool, United Kingdom",
           "url": "https://apply.workable.com/j/35E7ADFF8D",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Designer - Homeware Product (Bedding, Textiles, Lighting, Hardgoods)",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/49582E5DC3",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Supply Chain Assistant",
           "location": "Liverpool, United Kingdom",
           "url": "https://apply.workable.com/j/4C452E6FBB",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Buying Assistant - Beauty",
           "location": "Liverpool, United Kingdom",
           "url": "https://apply.workable.com/j/CB172F525D",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Business Analyst",
           "location": "Liverpool, United Kingdom",
           "url": "https://apply.workable.com/j/FA690541BF",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4097,31 +4354,36 @@
           "title": "Assistant Merchandiser | Cult Beauty",
           "location": "UK, London",
           "url": "https://job-boards.greenhouse.io/thehutgroup/jobs/5020235101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Assistant Management Accountant - B2B | Nutrition",
           "location": "UK, Manchester",
           "url": "https://job-boards.greenhouse.io/thehutgroup/jobs/5025171101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Stockroom Assistant | LOOKFANTASTIC Store (18hrs)",
           "location": "UK, Bristol",
           "url": "https://job-boards.greenhouse.io/thehutgroup/jobs/5042639101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Engineer | THG Manufacturing Tywyn",
           "location": "UK, Tywyn",
           "url": "https://job-boards.greenhouse.io/thehutgroup/jobs/5058267101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Commercial Assistant - THG Labs",
           "location": "UK, Trowbridge",
           "url": "https://job-boards.greenhouse.io/thehutgroup/jobs/5060230101",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4164,7 +4426,8 @@
           "title": "Management Trainee Marketing",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/1A2DAA4975",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4180,13 +4443,15 @@
           "title": "Trading Systems Support Analyst",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/7722018",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Quantitative Trader/Researcher Graduate Programme 2027",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/8037824",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4202,7 +4467,8 @@
           "title": "Risk Associate - Technology & Automation",
           "location": "Belfast",
           "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Risk-Associate---Technology---Automation_R6136",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4218,13 +4484,15 @@
           "title": "Compliance Associate, Advisory",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/trading212/5273ee9f-a921-4315-811c-c04d58839249",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Graduate Transfer Operations Analyst",
           "location": "London",
           "url": "https://jobs.ashbyhq.com/trading212/67499307-e7d7-4959-9fd3-3e68e111c2b5",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4240,19 +4508,22 @@
           "title": "Junior Italian Broker-FULL TIME",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Tradition/94234379",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Italian Broker-Competitive Package",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Tradition/94234436",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Junior Broker",
           "location": "London, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Tradition/94234489",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4320,7 +4591,8 @@
           "title": "Revenue Operations Analyst",
           "location": "London",
           "url": "https://tussell-1726842126.teamtailor.com/jobs/8862307-revenue-operations-analyst",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4371,13 +4643,15 @@
           "title": "Quality Assurance Analyst FTC",
           "location": "United Kingdom",
           "url": "https://apply.workable.com/j/483A01652C",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Service Desk Analyst",
           "location": "Chorley, United Kingdom",
           "url": "https://apply.workable.com/j/F831FE2F61",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4419,25 +4693,29 @@
           "title": "Business Analyst",
           "location": "Edinburgh, Scotland, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Version1/744000163479061",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "ASPIRE Global Service Centre – Service Desk Level 1/Level 2 Analyst",
           "location": "Belfast, Northern Ireland, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Version1/744000163858150",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Onsite Deskside Support Analyst- SC Cleared",
           "location": "London, Manchester, England, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Version1/744000165954500",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Service Desk Analyst- SC Cleared",
           "location": "Belfast, Northern Ireland, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/Version1/744000165954549",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4496,37 +4774,43 @@
           "title": "Investment Banking Associate, Technology",
           "location": "London, England",
           "url": "https://job-boards.greenhouse.io/williamblair/jobs/5185359007",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Investment Banking Associate, Private Capital Markets",
           "location": "London, England",
           "url": "https://job-boards.greenhouse.io/williamblair/jobs/5191971007",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Investment Banking Associate, Healthcare",
           "location": "London, England",
           "url": "https://job-boards.greenhouse.io/williamblair/jobs/5245824007",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Investment Banking Analyst 2, Technology",
           "location": "London, England",
           "url": "https://job-boards.greenhouse.io/williamblair/jobs/5286500007",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Tech Support Analyst",
           "location": "London, England",
           "url": "https://job-boards.greenhouse.io/williamblair/jobs/5296652007",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         },
         {
           "title": "Investment Banking Associate, Sports, Media & Entertainment",
           "location": "London, England",
           "url": "https://job-boards.greenhouse.io/williamblair/jobs/5326016007",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4569,7 +4853,8 @@
           "title": "Web Survey Associate, Equity Research",
           "location": "Glasgow, United Kingdom",
           "url": "https://apply.workable.com/j/58FAD156AC",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4620,7 +4905,8 @@
           "title": "Quantitative Developer Intern",
           "location": "London",
           "url": "https://job-boards.greenhouse.io/xantium/jobs/4360768009",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },
@@ -4662,7 +4948,8 @@
           "title": "Business Analyst",
           "location": "London, United Kingdom",
           "url": "https://apply.workable.com/j/6A66BCF91F",
-          "firstSeen": "2026-12-15"
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T13:48:16Z"
         }
       ]
     },

@@ -1,338 +1,422 @@
 [
   {
     "company": "tussell",
-    "role": "Research manager"
+    "role": "Research manager",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "stotles",
-    "role": "Data research and content manager"
+    "role": "Data research and content manager",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "iff-research",
-    "role": "Education research manager"
+    "role": "Education research manager",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "bdo-uk",
-    "role": "Early careers recruitment"
+    "role": "Early careers recruitment",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "sqw",
-    "role": "Research consultant"
+    "role": "Research consultant",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "iff-research",
-    "role": "Trainee research executive"
+    "role": "Trainee research executive",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "natwest-group",
-    "role": "Early talent recruitment"
+    "role": "Early talent recruitment",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "faculty",
-    "role": "Talent acquisition"
+    "role": "Talent acquisition",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "bdo-uk",
-    "role": "Audit graduate"
+    "role": "Audit graduate",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "aviva",
-    "role": "Early careers recruitment and assessment"
+    "role": "Early careers recruitment and assessment",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "timeline",
-    "role": "Graduate platform operations analyst"
+    "role": "Graduate platform operations analyst",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "riplo",
-    "role": "Founder"
+    "role": "Founder",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "luhhu",
-    "role": "Founder"
+    "role": "Founder",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "automation-ninjas",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "xray-tech",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "fuzzy-labs",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "brainpool-ai",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "deeper-insights",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "faculty",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "stackone",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "mindstone",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "paid-ai",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "genie-ai",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "v7",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "credal",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "wordware",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "dust",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "relevance-ai",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "lindy",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "gumloop",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "relay-app",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "cassidy",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "beam-ai",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "synthflow-ai",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "voiceflow",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "parabola",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "bardeen",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "n8n",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "legora-formerly-leya",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "polyai",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "sana",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "parloa",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "cognigy",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "tines",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "tray-ai",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "11x",
-    "role": "CEO"
+    "role": "CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "artisan",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "mercor",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "micro1",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "make",
-    "role": "CEO"
+    "role": "CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "workato",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "zapier",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "kubrick-group",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "advancing-analytics",
-    "role": "Co-Founder & CTO"
+    "role": "Co-Founder & CTO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "posthog",
-    "role": "Co-Founder & Co-CEO"
+    "role": "Co-Founder & Co-CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "count",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "airbyte",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "dbt-labs",
-    "role": "Founder & CEO"
+    "role": "Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "linear",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "sayari",
-    "role": "CEO & Co-Founder"
+    "role": "CEO & Co-Founder",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "quantexa",
-    "role": "Founder & CEO"
+    "role": "Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "chainalysis",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "trm-labs",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "hawk-ai-hawk",
-    "role": "CEO & Co-Founder"
+    "role": "CEO & Co-Founder",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "duco",
-    "role": "Founder & CEO"
+    "role": "Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "floqast",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "numeric",
-    "role": "Founder / CEO"
+    "role": "Founder / CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "trullion",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "basis-getbasis-ai",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "rillet",
-    "role": "Founder & CEO"
+    "role": "Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "dualentry",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "drata",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "elixirr",
-    "role": "Founder & CEO"
+    "role": "Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "tussell",
-    "role": "Founder"
+    "role": "Founder",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "spend-network-makers-of-openopps",
-    "role": "Founder & Managing Director"
+    "role": "Founder & Managing Director",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "stotles",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "birdie",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "accurx",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "heidi-health",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "huma",
-    "role": "Founder & CEO"
+    "role": "Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "multiverse",
-    "role": "Founder & CEO"
+    "role": "Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "third-space-learning",
-    "role": "Founder & CEO"
+    "role": "Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "griffin",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   },
   {
     "company": "gocardless",
-    "role": "Co-Founder & CEO"
+    "role": "Co-Founder & CEO",
+    "addedAt": "2026-12-15T13:38:04Z"
   }
 ]

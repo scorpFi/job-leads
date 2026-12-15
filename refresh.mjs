@@ -6,10 +6,11 @@ import {pathToFileURL} from 'node:url'
 const load = file => JSON.parse(readFileSync(new URL(file,import.meta.url),'utf8'))
 const companies = new Map(load('companies.json').map(c=>[c.id,c]))
 const boards = load('boards.json')
-const day = new Date().toISOString().slice(0,10)
+const now = () => new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')
+export const displayTime = stamp => stamp.slice(0,16).replace('T',' ') + ' UTC'
 const clean = s => String(s??'').replace(/\u2014/g,'-').replace(/,\s*,/g,',').replace(/[\x00-\x1f\u202a-\u202e\u2066-\u2069]/g,' ').replace(/\s+/g,' ').trim()
 const early = /\b(grad(uates?)?|interns?|internships?|apprentice(s|ships?)?|trainees?|junior|entry[ -]level|early careers?|placement|analysts?|research (assistant|executive)|assistant|associate|new grad|school leaver)\b/i
-const senior = /\b(senior|sr|lead|principal|director|manager|head|vp|staff|experienced|associate director|iii|iv)\b/i
+const senior = /\b(senior|sr|lead|principal|director|manager|head|vp|vice president|staff|experienced|associate director|iii|iv)\b/i
 const uk = /\b(UK|GB|GBR|United Kingdom|Great Britain|England|Scotland|Wales|Northern Ireland|London|Manchester|Edinburgh|Birmingham|Bristol|Glasgow|Cardiff|Belfast|Leeds|Cambridge|Oxford|Reading|Liverpool|Bournemouth|Nottingham|Sheffield|Southampton|Leicester|Aberdeen|Newcastle|Brighton|Milton Keynes|Swindon|York|Coventry|Exeter|Basingstoke|Guildford|Bath|Berkshire|Surrey|Hampshire|Leamington Spa|Cheltenham|Derby|Belfast|Norwich|Birmingham)\b/i
 export function relevant(title,location) {
   return early.test(title) && !senior.test(title) && uk.test(location) &&
@@ -74,39 +75,38 @@ async function scan([,type,s]){
   if(!response.ok) throw Error('HTTP '+response.status)
   return parse(type,s,await response.text())
 }
-export function update(board,previous,result,date){
+export function update(board,previous,result,stamp){
+  const date=stamp.slice(0,10)
   const [company,type,slug]=board
   const base={company,type,slug}
   if(!result || (result.sampled===0 && previous?.jobs.length)){
     return {...base,status:'unavailable',lastSuccess:previous?.lastSuccess??null,jobs:previous?.jobs??[]}
   }
-  const prior=new Map(previous?.jobs.map(j=>[j.url,j.firstSeen]))
-  const jobs=result.jobs.map(j=>({...j,firstSeen:prior.get(j.url)??date})).sort((a,b)=>a.url.localeCompare(b.url))
+  const prior=new Map(previous?.jobs.map(j=>[j.url,j]))
+  const jobs=result.jobs.map(j=>({...j,firstSeen:prior.get(j.url)?.firstSeen??date,addedAt:prior.get(j.url)?.addedAt??stamp})).sort((a,b)=>a.url.localeCompare(b.url))
   return {...base,status:result.partial?'partial':'ok',lastSuccess:date,sampled:result.sampled,jobs}
 }
 const priority = j => /\b(grad(uates?)?|interns?|internships?|apprentice\w*|trainees?|placement|entry[ -]level|early careers?|school leaver)\b/i.test(j.title)?0:1
 export function current(rows){
   const active=rows.filter(r=>r.status!=='unavailable').flatMap(r=>r.jobs.map(j=>({...j,company:r.company})))
-  return [...new Map(active.map(j=>[j.url,j])).values()].sort((a,b)=>b.firstSeen.localeCompare(a.firstSeen)||priority(a)-priority(b)||a.company.localeCompare(b.company))
+  return [...new Map(active.map(j=>[j.url,j])).values()].sort((a,b)=>b.addedAt.localeCompare(a.addedAt)||priority(a)-priority(b)||a.company.localeCompare(b.company))
 }
 const escape = t=>t.replace(/[<>&|\[\]*_`~\\#]/g,c=>'&#'+c.charCodeAt(0)+';')
-export function publish(rows,initial) {
+export function publish(rows,updatedAt) {
   const good=rows.filter(r=>r.status!=='unavailable')
   const count=new Set(good.map(r=>r.company)).size
   const configured=new Set(rows.map(r=>r.company)).size
   assert(good.length>=rows.length/4,'Too few working sources. Keeping previous snapshot.')
   const jobs=current(rows)
-  const lines=['# UK job leads · '+day,'',
-    '**'+jobs.length+' possible matches** from '+count+' employers with a readable feed. '+configured+' of '+companies.size+' employers configured.',
-    '',good.length+' of '+rows.length+' feeds responded with usable data, including '+good.filter(r=>r.status==='partial').length+' limited results. Failed feeds are excluded below. [Coverage and limitations](README.md#daily-coverage).','',
-    initial?'First scan. These listings may already have been open for some time.':'First seen is the date this project found a listing, not the publication date. Check the employer page before applying.','',
-    '| First seen | Employer | Opportunity | Location |','| --- | --- | --- | --- |']
-  for(const j of jobs) lines.push('| '+j.firstSeen+' | '+escape(companies.get(j.company).name)+' | ['+escape(j.title)+'](<'+j.url+'>) | '+escape(j.location)+' |')
-  lines.push('','## Unavailable feeds','','Past matches from these feeds are retained separately in daily.json. A failure does not mean a role has closed.','')
-  for(const r of rows.filter(r=>r.status==='unavailable')) lines.push('- '+escape(companies.get(r.company).name)+' ('+r.type+'), last successful check '+(r.lastSuccess??'unknown'))
+  const lines=['# UK job leads','',
+    '**Updated '+displayTime(updatedAt)+'** · '+jobs.length+' leads · '+count+' of '+configured+' configured employers reached','',
+    '> Leads may be wrong or expired. Check the employer’s website. Added shows when a lead entered this list.','',
+    '| Added (UTC) | Employer | Role | Location |','| --- | --- | --- | --- |']
+  for(const j of jobs) lines.push('| '+displayTime(j.addedAt).slice(0,16)+' | '+escape(companies.get(j.company).name)+' | ['+escape(j.title)+'](<'+j.url+'>) | '+escape(j.location)+' |')
+  lines.push('','[Feed status](daily.json) · '+good.filter(r=>r.status==='partial').length+' partial · '+(rows.length-good.length)+' unavailable')
   writeFileSync('JOBS.md',lines.join('\n')+'\n')
-  writeFileSync('daily.json',JSON.stringify({date:day,feeds:rows},null,2)+'\n')
-  console.log(lines[2],lines[4])
+  writeFileSync('daily.json',JSON.stringify({date:updatedAt.slice(0,10),updatedAt,feeds:rows},null,2)+'\n')
+  console.log(lines[2])
 }
 async function run(){
   const old=existsSync('daily.json')?load('daily.json').feeds:[]
@@ -120,11 +120,12 @@ async function run(){
       try{result=await scan(board)}catch(e){
         console.log(board[0],board[1],/^HTTP \d+$/.test(e.message)?e.message:e.name)
       }
-      rows[i]=update(board,previous,result,day)
+      rows[i]={board,previous,result}
       await sleep(700)
     }
   }
   await Promise.all(Array.from({length:5},worker))
-  publish(rows,!old.length)
+  const stamp=now()
+  publish(rows.map(({board,previous,result})=>update(board,previous,result,stamp)),stamp)
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) await run()

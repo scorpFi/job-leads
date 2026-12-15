@@ -1,4 +1,4 @@
-import { current } from './refresh.mjs'
+import { current, displayTime } from './refresh.mjs'
 import { readFileSync, appendFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -39,7 +39,8 @@ for (const row of companies) {
   link(row.url)
 }
 for (const row of leads) {
-  fields(row, 'company role')
+  fields(row, 'company role addedAt')
+  assert(new Date(row.addedAt).toISOString().replace('.000Z','Z') === row.addedAt)
   const key = row.company + '/' + row.role.toLowerCase()
   assert(ids.has(row.company) && !targets.has(key), key)
   targets.add(key)
@@ -81,12 +82,12 @@ function run() {
   const snapshot = load('daily.json')
   const live = current(snapshot.feeds)
   if (command === 'live') {
-    const matches = live.map(j => ({...j, name: companies.find(c=>c.id===j.company)?.name, asOf:snapshot.date}))
+    const matches = live.map(j => ({...j, name: companies.find(c=>c.id===j.company)?.name, asOf:snapshot.date, updatedAt:snapshot.updatedAt}))
       .filter(j => words.every(w => [j.company,j.name,j.location,j.title].join(' ').toLowerCase().includes(w)))
       .filter(j => !onlyLeads || leads.some(l=>l.company===j.company)).slice(0,limit)
     if (json) return console.log(JSON.stringify(matches,null,2))
-    console.log('Snapshot ' + snapshot.date + ' · ' + matches.length + ' results shown')
-    for(const j of matches) console.log(j.firstSeen, j.name, j.title, j.location, j.url)
+    console.log('Updated', displayTime(snapshot.updatedAt), '· Verify leads with the employer.')
+    for(const j of matches) console.log('Added', displayTime(j.addedAt), j.name, j.title, j.location, j.url)
     return
   }
   const history = new Map()
@@ -98,7 +99,8 @@ function run() {
   }
   const rows = companies.map(c => ({
     ...c, leads:leads.filter(l => l.company === c.id).map(l => l.role),
-    daily: {date:snapshot.date, feeds:snapshot.feeds.filter(f=>f.company===c.id).map(f=>f.status),
+    roleLeads:leads.filter(l => l.company === c.id),
+    daily: {date:snapshot.date, updatedAt:snapshot.updatedAt, feeds:snapshot.feeds.filter(f=>f.company===c.id).map(f=>f.status),
       matches:live.filter(j=>j.company===c.id).length},
     lastCheck:history.get(c.id) || null
   })).filter(c => {
@@ -115,8 +117,8 @@ function run() {
   for (const c of batch) {
     console.log('\n' + c.name + ' (' + c.id + ') · ' + c.sector)
     console.log(c.roles + '\n' + c.source + ' · ' + c.url)
-    if (c.leads.length) console.log('Research ' + c.leads.join(', '))
-    if (c.daily.feeds.length) console.log('Daily matches', c.daily.matches, c.daily.date, c.daily.feeds.join(', '))
+    for (const l of c.roleLeads) console.log('Added', displayTime(l.addedAt), l.role)
+    if (c.daily.feeds.length) console.log('Daily matches', c.daily.matches, displayTime(c.daily.updatedAt), c.daily.feeds.join(', '))
     if (c.lastCheck) console.log('Previous check ' + [c.lastCheck.date,c.lastCheck.result,c.lastCheck.url].join(' · '))
   }
 }
