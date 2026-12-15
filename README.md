@@ -1,24 +1,24 @@
-# UK job leads
+# UK Job Leads
 
-**[Browse jobs](JOBS.md)** · **[Hiring teams](CONTACTS.md)** · [Latest scan](https://github.com/scorpFi/job-leads/actions/workflows/daily.yml) · [JSON](daily.json)
+**[Browse jobs](JOBS.md)** · [Hiring teams](CONTACTS.md) · [Latest scan](https://github.com/scorpFi/job-leads/actions/workflows/daily.yml)
 
-> I’m not a technician. These are my personal experiments. Leads may be wrong or out of date. Always check the employer’s website.
+I use this to see what’s new without opening the same careers pages every morning. It’s one of my [experiments with AI](https://github.com/scorpFi). A scheduled script checks the job boards.
 
 ## Find a job
 
 1. Open the [shortlist](JOBS.md) and search for a role or city.
-2. Check **Added** for when the lead entered this list. **Updated** shows when the list was last refreshed. All times are UTC.
-3. Follow the employer link to confirm the deadline and eligibility.
+2. **Added** shows when the job appeared here. **Updated** shows when the list was refreshed. Both use UTC.
+3. **Check the employer’s advert.** Jobs can expire, and a [hiring inbox](CONTACTS.md) may only cover one role.
 
-GitHub scans [selected boards](boards.json) daily at 06:17 UTC. Coverage varies. Returning jobs can get a new timestamp. Failed feeds stay in the JSON as `unavailable` and are hidden from the shortlist.
+## What gets checked?
 
-Each day the scanner samples up to 80 boards from the Career Ops registry. It adds up to 10 employers with matching UK listings. [Shared inboxes](contacts.json) appear only when an advert invites questions. Check the source for restrictions.
+GitHub scans [selected boards](boards.json) daily at 06:17 UTC. Each day it also samples up to 80 more boards and adds up to 10 employers with matching UK listings.
 
-## Use an agent
+Some feeds show only a few results. Failed feeds stay in [the data](daily.json) as `unavailable`. Returning jobs can get a new timestamp.
 
-Open this repo and ask your agent to follow [AGENTS.md](AGENTS.md) and verify three jobs that match your criteria.
+## Search your own copy
 
-With Git and Node.js 22+, run these commands from your clone.
+With Git and Node.js 22 or newer, run these commands inside your clone.
 
 ```sh
 git pull --ff-only
@@ -26,6 +26,8 @@ node jobs.mjs live analyst
 node jobs.mjs contacts
 ```
 
-[Employers](companies.json) · [Role suggestions](leads.json) · [Trackr](https://app.the-trackr.com/)
+Or ask your agent to follow [AGENTS.md](AGENTS.md) and verify three roles that match your criteria. Your personal checks stay in `.local/`.
+
+[Employers](companies.json) · [Role suggestions](leads.json) · [Shared inboxes](contacts.json) · [Trackr](https://app.the-trackr.com/)
 
 Board mappings adapted from the [Career Ops employer registry](https://github.com/career-ops-hq/career-ops/tree/main/employers) by the career-ops contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
