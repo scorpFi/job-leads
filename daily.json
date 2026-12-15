@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T13:49:51Z",
+  "updatedAt": "2026-12-15T14:09:57Z",
   "feeds": [
     {
       "company": "4c-associates",
@@ -153,8 +153,9 @@
       "company": "alation",
       "type": "workday",
       "slug": "alation/wd503/ExternalSite",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 11,
       "jobs": []
     },
     {
@@ -231,7 +232,7 @@
       "slug": "artefact",
       "status": "ok",
       "lastSuccess": "2026-12-15",
-      "sampled": 82,
+      "sampled": 81,
       "jobs": []
     },
     {
@@ -527,8 +528,9 @@
       "company": "blackstone",
       "type": "workday",
       "slug": "blackstone/wd1/Blackstone_Careers",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -779,13 +781,6 @@
           "title": "Care Assistant - Rotherham (HHC) [NJ]",
           "location": "Rotherham, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000162345422",
-          "firstSeen": "2026-12-15",
-          "addedAt": "2026-12-15T13:48:16Z"
-        },
-        {
-          "title": "Care Assistant - Rotherham (HHC)",
-          "location": "Rotherham, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000162346059",
           "firstSeen": "2026-12-15",
           "addedAt": "2026-12-15T13:48:16Z"
         },
@@ -1322,7 +1317,7 @@
       "slug": "chainalysis-careers",
       "status": "ok",
       "lastSuccess": "2026-12-15",
-      "sampled": 48,
+      "sampled": 47,
       "jobs": []
     },
     {
@@ -1655,8 +1650,9 @@
       "company": "cushman-and-wakefield",
       "type": "workday",
       "slug": "cw/wd1/External",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -1849,8 +1845,9 @@
       "company": "diageo",
       "type": "workday",
       "slug": "diageo/wd3/Diageo_Careers",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -2185,7 +2182,7 @@
       "slug": "financialtimes33",
       "status": "ok",
       "lastSuccess": "2026-12-15",
-      "sampled": 42,
+      "sampled": 43,
       "jobs": [
         {
           "title": "Paul McClean Graduate Trainee Programme",
@@ -2193,6 +2190,13 @@
           "url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5059983101",
           "firstSeen": "2026-12-15",
           "addedAt": "2026-12-15T13:48:16Z"
+        },
+        {
+          "title": "Assistant Opinion Editor",
+          "location": "London",
+          "url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5079117101",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
         }
       ]
     },
@@ -2200,9 +2204,8 @@
       "company": "fis",
       "type": "workday",
       "slug": "fis/wd5/SearchJobs",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-15",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -2313,9 +2316,8 @@
       "company": "gartner",
       "type": "workday",
       "slug": "gartner/wd5/EXT",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-15",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -2446,9 +2448,67 @@
       "company": "greystar",
       "type": "workday",
       "slug": "greystar/wd1/International_Career_Site",
-      "status": "unavailable",
-      "lastSuccess": null,
-      "jobs": []
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": [
+        {
+          "title": "Customer Service Associate-1",
+          "location": "Broad Street, Birmingham, GB",
+          "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Broad-Street-Birmingham-GB/Customer-Service-Associate-1_R1226_0208344-1",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Customer Service Associate (Chapter Lewisham)",
+          "location": "Chapter Lewisham, London, UK",
+          "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-Lewisham-London-UK/Customer-Service-Associate--Chapter-Lewisham-_R1226_0208075-1",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Customer Service Associate",
+          "location": "Chapter London Bridge, London, UK",
+          "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-London-Bridge-London-UK/Customer-Service-Associate_R1226_0207750",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Customer Service Associate",
+          "location": "Chapter London Bridge, London, UK",
+          "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-London-Bridge-London-UK/Customer-Service-Associate_R1226_0208339",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Customer Service Associate - PT (20 Hrs.)",
+          "location": "Chapter White City, London, UK",
+          "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-White-City-London-UK/Customer-Service-Associate---PT--20-Hrs-_R1226_0208440",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Customer Service Associate",
+          "location": "Colliers Yard, Salford, UK",
+          "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Colliers-Yard-Salford-UK/Customer-Service-Associate_R1226_0207855",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Customer Services Associate",
+          "location": "The Almere, Milton Keynes, GB",
+          "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/The-Almere-Milton-Keynes-GB/Customer-Services-Associate_R1126_0207453",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Customer Service Associate",
+          "location": "The Marches, Woking, GB",
+          "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/The-Marches-Woking-GB/Customer-Service-Associate_R1226_0207714",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        }
+      ]
     },
     {
       "company": "grosvenor",
@@ -2572,9 +2632,8 @@
       "company": "hiscox",
       "type": "workday",
       "slug": "hiscox/wd3/Hiscox_External_Site",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-15",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -2880,9 +2939,8 @@
       "company": "john-lewis-partnership",
       "type": "workday",
       "slug": "jlp/wd3/JLPjobs_careers",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-15",
-      "sampled": 20,
       "jobs": [
         {
           "title": "Junior Merchandiser: Women's Accessories",
@@ -3009,7 +3067,7 @@
       "slug": "legora",
       "status": "ok",
       "lastSuccess": "2026-12-15",
-      "sampled": 333,
+      "sampled": 334,
       "jobs": [
         {
           "title": "Executive Assistant",
@@ -3099,9 +3157,8 @@
       "company": "maersk",
       "type": "workday",
       "slug": "maersk/wd3/Maersk_Careers",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-15",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -3342,17 +3399,17 @@
       "company": "national-energy-system-operator",
       "type": "workday",
       "slug": "neso/wd103/Careers",
-      "status": "ok",
+      "status": "unavailable",
       "lastSuccess": "2026-12-15",
-      "sampled": 7,
       "jobs": []
     },
     {
       "company": "newday",
       "type": "workday",
       "slug": "newday/wd3/NewDay",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 11,
       "jobs": []
     },
     {
@@ -3634,8 +3691,9 @@
       "company": "pjt-partners",
       "type": "workday",
       "slug": "pjtpartners/wd1/Students",
-      "status": "unavailable",
-      "lastSuccess": null,
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 9,
       "jobs": []
     },
     {
@@ -3787,9 +3845,39 @@
       "company": "quilter",
       "type": "workday",
       "slug": "quilter/wd3/External-Career-Site",
-      "status": "unavailable",
-      "lastSuccess": null,
-      "jobs": []
+      "status": "partial",
+      "lastSuccess": "2026-12-15",
+      "sampled": 20,
+      "jobs": [
+        {
+          "title": "AIM Research Analyst",
+          "location": "London",
+          "url": "https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/AIM-Research-Analyst_R5838",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Client Transfer Analyst",
+          "location": "London",
+          "url": "https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/Client-Leaving-Administrator_R5676-1",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Sales Support Analyst",
+          "location": "London",
+          "url": "https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/Sales-Support-Analyst_R5899",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Sales Support Analyst",
+          "location": "London",
+          "url": "https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/Sales-Support-Analyst_R5902",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        }
+      ]
     },
     {
       "company": "rand-europe",
@@ -4189,9 +4277,8 @@
       "company": "state-street",
       "type": "workday",
       "slug": "statestreet/wd1/Global",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-15",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -4888,9 +4975,8 @@
       "company": "workiva",
       "type": "workday",
       "slug": "workiva/wd503/careers",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-15",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -4923,9 +5009,8 @@
       "company": "yougov",
       "type": "workday",
       "slug": "yougov/wd103/YouGov_External_Careers",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-15",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -4961,6 +5046,641 @@
       "lastSuccess": "2026-12-15",
       "sampled": 5,
       "jobs": []
+    },
+    {
+      "company": "huawei-r-d-uk",
+      "type": "teamtailor",
+      "slug": "huaweiuk",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 57,
+      "jobs": [
+        {
+          "title": "CPU Architecture Internship",
+          "location": "Huawei Cambridge Research Center",
+          "url": "https://huaweiuk.teamtailor.com/jobs/2233842-cpu-architecture-internship",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Systems Infrastructure Research Internship",
+          "location": "Huawei Edinburgh Research Center",
+          "url": "https://huaweiuk.teamtailor.com/jobs/2543822-systems-infrastructure-research-internship",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Positioning & Navigation System Research Intern",
+          "location": "Huawei Edinburgh Research Center",
+          "url": "https://huaweiuk.teamtailor.com/jobs/6505721-positioning-navigation-system-research-intern",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Research Intern - Computer Vision (Visuals)",
+          "location": "Huawei London Research Center",
+          "url": "https://huaweiuk.teamtailor.com/jobs/7163545-research-intern-computer-vision-visuals",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Robotics Intern",
+          "location": "Huawei London Research Center",
+          "url": "https://huaweiuk.teamtailor.com/jobs/7669536-robotics-intern",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Research Intern - Proactive Interaction Agents",
+          "location": "Huawei London Research Center",
+          "url": "https://huaweiuk.teamtailor.com/jobs/7693291-research-intern-proactive-interaction-agents",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Research Engineer/Intern - General Decision & Control Agent (Contractor)",
+          "location": "Huawei London Research Center",
+          "url": "https://huaweiuk.teamtailor.com/jobs/8001022-research-engineer-intern-general-decision-control-agent-contractor",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        }
+      ]
+    },
+    {
+      "company": "ltk-uk",
+      "type": "greenhouse",
+      "slug": "ltkuk",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 3,
+      "jobs": [
+        {
+          "title": "Creator Success Assistant (German Speaking)",
+          "location": "London, England, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/ltkuk/jobs/8191477003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        }
+      ]
+    },
+    {
+      "company": "setsales",
+      "type": "greenhouse",
+      "slug": "setsales",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 186,
+      "jobs": [
+        {
+          "title": "Conference Agenda Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5417201003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Content Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5417239003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Graduate Associate - Content at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5417314003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Graduate Associate Program at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5417419003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Graduate Conference Production Executive at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5417494003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Graduate Management Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5417520003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Graduate Scheme at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5417536003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Speaker Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5417595003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Webinar Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5417609003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Marketing Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5478675003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Marketing Graduate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5478691003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "B2B Marketing Graduate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482554003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Brand Management Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482557003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Conference Marketing Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482558003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Email Campaign Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482563003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Email Marketing Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482568003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Entry Level Content Writer at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482570003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Graduate Program - Marketing at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482574003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "LinkedIn Content Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482579003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "LinkedIn Copywriting Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482592003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Social Media Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482620003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Social Media Growth Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5482630003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Finance Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5504534003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Finance Junior at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5504562003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5764990003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Email Marketing Analyst at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5809739003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Email Marketing Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5809747003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Marketing internship (Danish Speaker)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5824623003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "6 months internship (Danish Speaker)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5824632003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Marketing campaign intern (Danish Speaker)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5824650003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Danish Speaker email marketing internship",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5824662003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "B2B marketing internship (Danish Speaker)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5824671003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Danish Speaker intern",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5824685003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Sponsorship Analyst at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5831812003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Management Graduate Program Intake (French speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5854955003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Management Graduate Program Intake (Spanish speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5854993003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Management Graduate Program Intake (German speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5855013003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Management Graduate Program Intake (Danish speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5855052003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Management Graduate Program Intake (Scandinavian speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5855065003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Global Internship Program (Danish speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5855917003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Global Internship Program (French speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5855931003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Global Internship Program (German speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5855943003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Management Graduate Program Intake (Italian speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5857560003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Global Internship Program (Italian speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5857578003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Global Internship Program (Scandinavian speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5857587003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Global Internship Program (Spanish speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5857598003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Entrepreneur in Residence Intern (Danish speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5857742003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Entrepreneur in Residence Intern (French speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5857755003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Entrepreneur in Residence Intern (German speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5857766003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Entrepreneur in Residence Intern (Italian speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5857782003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Entrepreneur in Residence Intern (Scandinavian speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5857800003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Entrepreneur in Residence Intern (Spanish speaker) SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5857809003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Management Graduate Program at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5918326003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Business Analyst Internship at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5924546003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Entrepreneur in Residence Internship at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5924584003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Global Business Operations Internship at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5924598003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Global Internship Program at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5924757003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Management Consulting Internship at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5924774003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Marketing Internship at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5924805003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Project Management Internship at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5924826003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Project Management Internship at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5924827003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Sales Internship at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5924847003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Global Consulting Internship at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5934520003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Graduate recruiter at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5955062003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Recruiter Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5955070003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Talent Acquisition Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5955407003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Event Assistant (Volunteer)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/5987189003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Client Success Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/6480668003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Event Assistant (volunteer)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/6498955003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Entrepreneur In Residence (MBA Graduate)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/6500256003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Founder Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/6500263003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Founder Associate (MBA Graduate)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/6500270003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Graduate Program (MBA Graduate)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/6500277003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Leadership Program (MBA Graduate)",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/6500294003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "Management Associate at SetSales",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/6500306003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        },
+        {
+          "title": "MBA Graduate",
+          "location": "London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/setsales/jobs/6500322003",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        }
+      ]
+    },
+    {
+      "company": "laundryheap",
+      "type": "workable",
+      "slug": "laundryheap-2",
+      "status": "ok",
+      "lastSuccess": "2026-12-15",
+      "sampled": 13,
+      "jobs": [
+        {
+          "title": "Operations Associate",
+          "location": "London, United Kingdom",
+          "url": "https://apply.workable.com/j/157914D1B5",
+          "firstSeen": "2026-12-15",
+          "addedAt": "2026-12-15T14:09:57Z"
+        }
+      ]
     }
   ]
 }

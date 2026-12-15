@@ -1,12 +1,109 @@
 # UK job leads
 
-**Updated 2026-12-15 13:49 UTC** · 293 leads · 234 of 305 configured employers reached
+**Updated 2026-12-15 14:09 UTC** · 389 leads · 235 of 309 configured employers reached
 
 > Leads may be wrong or expired. Check the employer’s website. Added shows when a lead entered this list.
 
 | Added (UTC) | Employer | Role | Location |
 | --- | --- | --- | --- |
-| 2026-12-15 13:49 | John Lewis Partnership | [Junior Merchandiser: Women's Accessories](<https://jlp.wd3.myworkdayjobs.com/JLPjobs_careers/job/London-Central-Office/Junior-Merchandiser--Women-s-Accessories_R-219376>) | London Central Office |
+| 2026-12-15 14:09 | Huawei R&#38;D UK | [CPU Architecture Internship](<https://huaweiuk.teamtailor.com/jobs/2233842-cpu-architecture-internship>) | Huawei Cambridge Research Center |
+| 2026-12-15 14:09 | Huawei R&#38;D UK | [Systems Infrastructure Research Internship](<https://huaweiuk.teamtailor.com/jobs/2543822-systems-infrastructure-research-internship>) | Huawei Edinburgh Research Center |
+| 2026-12-15 14:09 | Huawei R&#38;D UK | [Positioning &#38; Navigation System Research Intern](<https://huaweiuk.teamtailor.com/jobs/6505721-positioning-navigation-system-research-intern>) | Huawei Edinburgh Research Center |
+| 2026-12-15 14:09 | Huawei R&#38;D UK | [Research Intern - Computer Vision (Visuals)](<https://huaweiuk.teamtailor.com/jobs/7163545-research-intern-computer-vision-visuals>) | Huawei London Research Center |
+| 2026-12-15 14:09 | Huawei R&#38;D UK | [Robotics Intern](<https://huaweiuk.teamtailor.com/jobs/7669536-robotics-intern>) | Huawei London Research Center |
+| 2026-12-15 14:09 | Huawei R&#38;D UK | [Research Intern - Proactive Interaction Agents](<https://huaweiuk.teamtailor.com/jobs/7693291-research-intern-proactive-interaction-agents>) | Huawei London Research Center |
+| 2026-12-15 14:09 | Huawei R&#38;D UK | [Research Engineer/Intern - General Decision &#38; Control Agent (Contractor)](<https://huaweiuk.teamtailor.com/jobs/8001022-research-engineer-intern-general-decision-control-agent-contractor>) | Huawei London Research Center |
+| 2026-12-15 14:09 | SetSales | [Graduate Associate - Content at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417314003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Graduate Associate Program at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417419003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Graduate Conference Production Executive at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417494003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Graduate Management Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417520003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Graduate Scheme at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417536003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Marketing Graduate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5478691003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [B2B Marketing Graduate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482554003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Entry Level Content Writer at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482570003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Graduate Program - Marketing at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482574003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Marketing internship (Danish Speaker)](<https://job-boards.greenhouse.io/setsales/jobs/5824623003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [6 months internship (Danish Speaker)](<https://job-boards.greenhouse.io/setsales/jobs/5824632003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Marketing campaign intern (Danish Speaker)](<https://job-boards.greenhouse.io/setsales/jobs/5824650003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Danish Speaker email marketing internship](<https://job-boards.greenhouse.io/setsales/jobs/5824662003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [B2B marketing internship (Danish Speaker)](<https://job-boards.greenhouse.io/setsales/jobs/5824671003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Danish Speaker intern](<https://job-boards.greenhouse.io/setsales/jobs/5824685003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Management Graduate Program Intake (French speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5854955003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Management Graduate Program Intake (Spanish speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5854993003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Management Graduate Program Intake (German speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5855013003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Management Graduate Program Intake (Danish speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5855052003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Management Graduate Program Intake (Scandinavian speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5855065003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Global Internship Program (Danish speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5855917003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Global Internship Program (French speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5855931003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Global Internship Program (German speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5855943003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Management Graduate Program Intake (Italian speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5857560003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Global Internship Program (Italian speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5857578003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Global Internship Program (Scandinavian speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5857587003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Global Internship Program (Spanish speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5857598003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Entrepreneur in Residence Intern (Danish speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5857742003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Entrepreneur in Residence Intern (French speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5857755003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Entrepreneur in Residence Intern (German speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5857766003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Entrepreneur in Residence Intern (Italian speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5857782003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Entrepreneur in Residence Intern (Scandinavian speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5857800003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Entrepreneur in Residence Intern (Spanish speaker) SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5857809003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Management Graduate Program at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5918326003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Business Analyst Internship at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5924546003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Entrepreneur in Residence Internship at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5924584003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Global Business Operations Internship at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5924598003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Global Internship Program at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5924757003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Management Consulting Internship at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5924774003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Marketing Internship at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5924805003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Project Management Internship at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5924826003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Project Management Internship at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5924827003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Sales Internship at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5924847003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Global Consulting Internship at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5934520003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Graduate recruiter at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5955062003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Entrepreneur In Residence (MBA Graduate)](<https://job-boards.greenhouse.io/setsales/jobs/6500256003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Founder Associate (MBA Graduate)](<https://job-boards.greenhouse.io/setsales/jobs/6500270003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Graduate Program (MBA Graduate)](<https://job-boards.greenhouse.io/setsales/jobs/6500277003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Leadership Program (MBA Graduate)](<https://job-boards.greenhouse.io/setsales/jobs/6500294003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [MBA Graduate](<https://job-boards.greenhouse.io/setsales/jobs/6500322003>) | London, United Kingdom |
+| 2026-12-15 14:09 | Financial Times | [Assistant Opinion Editor](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5079117101>) | London |
+| 2026-12-15 14:09 | Greystar | [Customer Service Associate-1](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Broad-Street-Birmingham-GB/Customer-Service-Associate-1_R1226_0208344-1>) | Broad Street, Birmingham, GB |
+| 2026-12-15 14:09 | Greystar | [Customer Service Associate (Chapter Lewisham)](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-Lewisham-London-UK/Customer-Service-Associate--Chapter-Lewisham-_R1226_0208075-1>) | Chapter Lewisham, London, UK |
+| 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-London-Bridge-London-UK/Customer-Service-Associate_R1226_0207750>) | Chapter London Bridge, London, UK |
+| 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-London-Bridge-London-UK/Customer-Service-Associate_R1226_0208339>) | Chapter London Bridge, London, UK |
+| 2026-12-15 14:09 | Greystar | [Customer Service Associate - PT (20 Hrs.)](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-White-City-London-UK/Customer-Service-Associate---PT--20-Hrs-_R1226_0208440>) | Chapter White City, London, UK |
+| 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Colliers-Yard-Salford-UK/Customer-Service-Associate_R1226_0207855>) | Colliers Yard, Salford, UK |
+| 2026-12-15 14:09 | Greystar | [Customer Services Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/The-Almere-Milton-Keynes-GB/Customer-Services-Associate_R1126_0207453>) | The Almere, Milton Keynes, GB |
+| 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/The-Marches-Woking-GB/Customer-Service-Associate_R1226_0207714>) | The Marches, Woking, GB |
+| 2026-12-15 14:09 | Laundryheap | [Operations Associate](<https://apply.workable.com/j/157914D1B5>) | London, United Kingdom |
+| 2026-12-15 14:09 | LTK UK | [Creator Success Assistant (German Speaking)](<https://job-boards.greenhouse.io/ltkuk/jobs/8191477003>) | London, England, United Kingdom |
+| 2026-12-15 14:09 | Quilter | [AIM Research Analyst](<https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/AIM-Research-Analyst_R5838>) | London |
+| 2026-12-15 14:09 | Quilter | [Client Transfer Analyst](<https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/Client-Leaving-Administrator_R5676-1>) | London |
+| 2026-12-15 14:09 | Quilter | [Sales Support Analyst](<https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/Sales-Support-Analyst_R5899>) | London |
+| 2026-12-15 14:09 | Quilter | [Sales Support Analyst](<https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/Sales-Support-Analyst_R5902>) | London |
+| 2026-12-15 14:09 | SetSales | [Conference Agenda Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417201003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Content Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417239003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Speaker Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417595003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Webinar Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417609003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Marketing Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5478675003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Brand Management Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482557003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Conference Marketing Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482558003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Email Campaign Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482563003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Email Marketing Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482568003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [LinkedIn Content Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482579003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [LinkedIn Copywriting Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482592003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Social Media Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482620003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Social Media Growth Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5482630003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Finance Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5504534003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Finance Junior at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5504562003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5764990003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Email Marketing Analyst at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5809739003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Email Marketing Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5809747003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Sponsorship Analyst at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5831812003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Recruiter Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5955070003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Talent Acquisition Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5955407003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Event Assistant (Volunteer)](<https://job-boards.greenhouse.io/setsales/jobs/5987189003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Client Success Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/6480668003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Event Assistant (volunteer)](<https://job-boards.greenhouse.io/setsales/jobs/6498955003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Founder Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/6500263003>) | London, United Kingdom |
+| 2026-12-15 14:09 | SetSales | [Management Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/6500306003>) | London, United Kingdom |
 | 2026-12-15 13:48 | AJ Bell | [Software Development Degree Apprenticeship](<https://jobs.smartrecruiters.com/AJBell1/744000165075561>) | Manchester, United Kingdom |
 | 2026-12-15 13:48 | AJ Bell | [Investment Operations Specialist Apprenticeship](<https://jobs.smartrecruiters.com/AJBell1/744000165075580>) | Manchester, United Kingdom |
 | 2026-12-15 13:48 | AJ Bell | [Cyber Security Degree Apprenticeship](<https://jobs.smartrecruiters.com/AJBell1/744000165075849>) | Manchester, United Kingdom |
@@ -99,7 +196,6 @@
 | 2026-12-15 13:48 | Capco | [Business Analyst, Capital Markets - Glasgow](<https://job-boards.greenhouse.io/capco/jobs/7916690>) | UK - Glasgow |
 | 2026-12-15 13:48 | Carnall Farrar | [Associate Partner, Health Systems: Financial and Performance Improvement](<https://apply.workable.com/j/55C52978BF>) | London, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Care Assistant - Rotherham (HHC) &#91;NJ&#93;](<https://jobs.smartrecruiters.com/CeraCare/744000162345422>) | Rotherham, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant - Rotherham (HHC)](<https://jobs.smartrecruiters.com/CeraCare/744000162346059>) | Rotherham, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000162369355>) | Leeds, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Care Assistant - Manchester City &#91;NJ&#93;](<https://jobs.smartrecruiters.com/CeraCare/744000163243035>) | Manchester City, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000163293982>) | Dyce, United Kingdom |
@@ -300,4 +396,4 @@
 | 2026-12-15 13:48 | Woozle Research | [Web Survey Associate, Equity Research](<https://apply.workable.com/j/58FAD156AC>) | Glasgow, United Kingdom |
 | 2026-12-15 13:48 | Zaizi | [Business Analyst](<https://apply.workable.com/j/6A66BCF91F>) | London, United Kingdom |
 
-[Feed status](daily.json) · 29 partial · 81 unavailable
+[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 26 partial · 82 unavailable
