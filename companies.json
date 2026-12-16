@@ -7881,5 +7881,93 @@
     "checked": "2026-12-15",
     "addedAt": "2026-12-15T14:06:43Z",
     "evidence": "https://apply.workable.com/j/157914D1B5"
+  },
+  {
+    "id": "trinny-london",
+    "name": "Trinny London",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/trinnylondon",
+    "roles": "Junior Growth Video Editor",
+    "checked": "2026-12-16",
+    "addedAt": "2026-12-16T16:32:57Z",
+    "evidence": "https://apply.workable.com/j/92C4ED2CBC"
+  },
+  {
+    "id": "iris-software-group",
+    "name": "IRIS Software Group",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/irissoftwaregroup",
+    "roles": "3rd Line Customer Services Analyst",
+    "checked": "2026-12-16",
+    "addedAt": "2026-12-16T16:32:57Z",
+    "evidence": "https://jobs.ashbyhq.com/irissoftwaregroup/5d7efd72-b2c2-436d-b540-d1fcd7dbcc0b"
+  },
+  {
+    "id": "motorway",
+    "name": "Motorway",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/motorway",
+    "roles": "SOC Analyst",
+    "checked": "2026-12-16",
+    "addedAt": "2026-12-16T16:32:57Z",
+    "evidence": "https://jobs.ashbyhq.com/motorway/473d7990-74ab-4d50-8551-0debfc92d1a5"
+  },
+  {
+    "id": "investa",
+    "name": "Investa",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/investa",
+    "roles": "Risk and Controls Operations Associate",
+    "checked": "2026-12-16",
+    "addedAt": "2026-12-16T16:32:57Z",
+    "evidence": "https://jobs.ashbyhq.com/investa/deeda3b9-567e-47cf-a884-7b7c3ef4c3e7"
+  },
+  {
+    "id": "think-academy-uk",
+    "name": "Think Academy UK",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/thinkacademyuk",
+    "roles": "Think Academy UK - Graduate Programme (Subject Leader)",
+    "checked": "2026-12-16",
+    "addedAt": "2026-12-16T16:32:57Z",
+    "evidence": "https://job-boards.greenhouse.io/thinkacademyuk/jobs/4478649003"
+  },
+  {
+    "id": "indra-group-uk-ireland",
+    "name": "Indra Group UK & Ireland",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/indra-uk",
+    "roles": "Air Traffic Control Simulator Operator (Trainee)",
+    "checked": "2026-12-16",
+    "addedAt": "2026-12-16T16:32:57Z",
+    "evidence": "https://apply.workable.com/j/FE33989527"
+  },
+  {
+    "id": "metaview",
+    "name": "Metaview",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/metaview",
+    "roles": "Engagement Associate",
+    "checked": "2026-12-16",
+    "addedAt": "2026-12-16T16:32:57Z",
+    "evidence": "https://jobs.ashbyhq.com/metaview/8e857bb1-bc1b-4b55-b894-df07d273284f"
+  },
+  {
+    "id": "the-tudor-group",
+    "name": "The Tudor Group",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/tudorgroup",
+    "roles": "Summer Internship 2027",
+    "checked": "2026-12-16",
+    "addedAt": "2026-12-16T16:32:57Z",
+    "evidence": "https://job-boards.greenhouse.io/tudorgroup/jobs/8103095"
   }
 ]

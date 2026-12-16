@@ -1,14 +1,48 @@
 # UK job leads
 
-**Updated 2026-12-15 14:09 UTC** · 389 leads · 235 of 309 configured employers reached
+**Updated 2026-12-16 16:33 UTC** · 392 leads · 239 of 317 configured employers reached
 
 > Leads may be wrong or expired. Check the employer’s website. Added shows when a lead entered this list.
 
 | Added (UTC) | Employer | Role | Location |
 | --- | --- | --- | --- |
+| 2026-12-16 16:33 | AlixPartners | [Eight Week MBA Internship - London 2027](<https://job-boards.greenhouse.io/alixpartners/jobs/8226901003>) | London |
+| 2026-12-16 16:33 | Hayfin Capital Management | [Private Credit Intern (London - 6 Months)](<https://apply.workable.com/j/9D304306BB>) | London, United Kingdom |
+| 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Trainee Logistics and Cost Estimation Engineer](<https://apply.workable.com/j/58249E1B55>) | Market Deeping, United Kingdom |
+| 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Air Traffic Control Simulator Operator (Trainee)](<https://apply.workable.com/j/FE33989527>) | Gloucester, United Kingdom |
+| 2026-12-16 16:33 | The Tudor Group | [Summer Internship 2027](<https://job-boards.greenhouse.io/tudorgroup/jobs/8103095>) | NYC; Stamford, Connecticut; London, Singapore |
+| 2026-12-16 16:33 | Think Academy UK | [Think Academy UK - Graduate Programme (Subject Leader)](<https://job-boards.greenhouse.io/thinkacademyuk/jobs/4478649003>) | London UK |
+| 2026-12-16 16:33 | ASOS | [Buying Assistant](<https://jobs.smartrecruiters.com/ASOS/744000167435903>) | London, England, United Kingdom |
+| 2026-12-16 16:33 | Celonis | [Associate Account Executive (Top Talent Sales Program - Lunar) UK](<https://job-boards.greenhouse.io/celonis/jobs/8037803003>) | London, United Kingdom |
+| 2026-12-16 16:33 | Cera Care | [Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000167288514>) | Ashford, United Kingdom |
+| 2026-12-16 16:33 | Cera Care | [Care Assistant - Extra Care - Waking Nights](<https://jobs.smartrecruiters.com/CeraCare/744000167288779>) | Ashford, United Kingdom |
+| 2026-12-16 16:33 | Cera Care | [Care Assistant - Weekends Only](<https://jobs.smartrecruiters.com/CeraCare/744000167423080>) | Caldicot, United Kingdom |
+| 2026-12-16 16:33 | Debenhams Group | [2nd Line Support Analyst](<https://apply.workable.com/j/7BCE7AC2A6>) | Burnley, United Kingdom |
+| 2026-12-16 16:33 | Debenhams Group | [2nd Line Support Analyst](<https://apply.workable.com/j/8DE853DA7D>) | Manchester, United Kingdom |
+| 2026-12-16 16:33 | Debenhams Group | [1st Line Support Analyst](<https://apply.workable.com/j/FBE7297E7C>) | Burnley, United Kingdom |
+| 2026-12-16 16:33 | Experian | [Junior Information Security Officer](<https://jobs.smartrecruiters.com/experian/744000167255199>) | London, United Kingdom |
+| 2026-12-16 16:33 | FactSet | [Client Solutions Associate - London, February 2027](<https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/London-GBR/Client-Solutions-Associate---London--February-2027_R33329>) | London, GBR |
+| 2026-12-16 16:33 | Financial Times | [Junior Social Media Editor](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5082041101>) | London |
+| 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Fraud Support Analyst](<https://apply.workable.com/j/3B0F3859CF>) | Redhill, United Kingdom |
+| 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Junior .NET Software Engineer](<https://apply.workable.com/j/40291E40C5>) | Reading, United Kingdom |
+| 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Junior Systems Engineer](<https://apply.workable.com/j/CDC5DD4425>) | Whiteley, United Kingdom |
+| 2026-12-16 16:33 | Investa | [Risk and Controls Operations Associate](<https://jobs.ashbyhq.com/investa/deeda3b9-567e-47cf-a884-7b7c3ef4c3e7>) | London |
+| 2026-12-16 16:33 | IRIS Software Group | [3rd Line Customer Services Analyst](<https://jobs.ashbyhq.com/irissoftwaregroup/5d7efd72-b2c2-436d-b540-d1fcd7dbcc0b>) | IRIS Remote, UK |
+| 2026-12-16 16:33 | LGT Capital Partners | [Business Analyst – Private Markets Platform](<https://lgtcp.wd502.myworkdayjobs.com/lgtcpcurrentvacancies/job/London-United-Kingdom/Junior-Business-Analyst---Private-Markets-Platform_JR2018>) | London, United Kingdom |
+| 2026-12-16 16:33 | Metaview | [Executive Assistant](<https://jobs.ashbyhq.com/metaview/360a815a-6878-4b0c-9ee6-44684b45311e>) | London |
+| 2026-12-16 16:33 | Metaview | [Sales Operations Analyst](<https://jobs.ashbyhq.com/metaview/56279202-dc5c-4332-b3fd-c9d97b752b01>) | London |
+| 2026-12-16 16:33 | Metaview | [Engagement Associate](<https://jobs.ashbyhq.com/metaview/8e857bb1-bc1b-4b55-b894-df07d273284f>) | London |
+| 2026-12-16 16:33 | Motorway | [SOC Analyst](<https://jobs.ashbyhq.com/motorway/473d7990-74ab-4d50-8551-0debfc92d1a5>) | London |
+| 2026-12-16 16:33 | Motorway | [Contact Centre MI Analyst](<https://jobs.ashbyhq.com/motorway/9db7dc57-894b-4555-9bea-98b2eba5d81d>) | Brighton |
+| 2026-12-16 16:33 | Motorway | [Workforce Planning Analyst](<https://jobs.ashbyhq.com/motorway/e10d1905-95fa-4af8-af06-f66d7bf3210a>) | Brighton |
+| 2026-12-16 16:33 | Motorway | [Product Analyst](<https://jobs.ashbyhq.com/motorway/f9bed94d-3f63-40f6-a3a9-2d4d652b4fa2>) | London |
+| 2026-12-16 16:33 | PA Consulting | [Business Analyst](<https://jobs.smartrecruiters.com/PAConsulting/744000167263459>) | Belfast, United Kingdom |
+| 2026-12-16 16:33 | TP ICAP | [Client Success Associate EMEA, Parameta Solutions](<https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Client-Success-Associate-EMEA--Parameta-Solutions_R6034>) | London |
+| 2026-12-16 16:33 | TP ICAP | [Energy &#38; Commodities Operations Associate](<https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Energy---Commodities-Operations-Associate_R6130-1>) | London |
+| 2026-12-16 16:33 | Trinny London | [Junior Growth Video Editor](<https://apply.workable.com/j/92C4ED2CBC>) | Chelsea, United Kingdom |
+| 2026-12-16 16:33 | William Blair | [Investment Banking Analyst, Tech Enabled Services](<https://job-boards.greenhouse.io/williamblair/jobs/5327534007>) | London, England |
+| 2026-12-16 16:33 | William Blair | [Investment Banking Analyst, Services &#38; Industrials](<https://job-boards.greenhouse.io/williamblair/jobs/5327536007>) | London, England |
 | 2026-12-15 14:09 | Huawei R&#38;D UK | [CPU Architecture Internship](<https://huaweiuk.teamtailor.com/jobs/2233842-cpu-architecture-internship>) | Huawei Cambridge Research Center |
-| 2026-12-15 14:09 | Huawei R&#38;D UK | [Systems Infrastructure Research Internship](<https://huaweiuk.teamtailor.com/jobs/2543822-systems-infrastructure-research-internship>) | Huawei Edinburgh Research Center |
-| 2026-12-15 14:09 | Huawei R&#38;D UK | [Positioning &#38; Navigation System Research Intern](<https://huaweiuk.teamtailor.com/jobs/6505721-positioning-navigation-system-research-intern>) | Huawei Edinburgh Research Center |
 | 2026-12-15 14:09 | Huawei R&#38;D UK | [Research Intern - Computer Vision (Visuals)](<https://huaweiuk.teamtailor.com/jobs/7163545-research-intern-computer-vision-visuals>) | Huawei London Research Center |
 | 2026-12-15 14:09 | Huawei R&#38;D UK | [Robotics Intern](<https://huaweiuk.teamtailor.com/jobs/7669536-robotics-intern>) | Huawei London Research Center |
 | 2026-12-15 14:09 | Huawei R&#38;D UK | [Research Intern - Proactive Interaction Agents](<https://huaweiuk.teamtailor.com/jobs/7693291-research-intern-proactive-interaction-agents>) | Huawei London Research Center |
@@ -64,20 +98,8 @@
 | 2026-12-15 14:09 | SetSales | [Leadership Program (MBA Graduate)](<https://job-boards.greenhouse.io/setsales/jobs/6500294003>) | London, United Kingdom |
 | 2026-12-15 14:09 | SetSales | [MBA Graduate](<https://job-boards.greenhouse.io/setsales/jobs/6500322003>) | London, United Kingdom |
 | 2026-12-15 14:09 | Financial Times | [Assistant Opinion Editor](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5079117101>) | London |
-| 2026-12-15 14:09 | Greystar | [Customer Service Associate-1](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Broad-Street-Birmingham-GB/Customer-Service-Associate-1_R1226_0208344-1>) | Broad Street, Birmingham, GB |
-| 2026-12-15 14:09 | Greystar | [Customer Service Associate (Chapter Lewisham)](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-Lewisham-London-UK/Customer-Service-Associate--Chapter-Lewisham-_R1226_0208075-1>) | Chapter Lewisham, London, UK |
-| 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-London-Bridge-London-UK/Customer-Service-Associate_R1226_0207750>) | Chapter London Bridge, London, UK |
-| 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-London-Bridge-London-UK/Customer-Service-Associate_R1226_0208339>) | Chapter London Bridge, London, UK |
-| 2026-12-15 14:09 | Greystar | [Customer Service Associate - PT (20 Hrs.)](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-White-City-London-UK/Customer-Service-Associate---PT--20-Hrs-_R1226_0208440>) | Chapter White City, London, UK |
-| 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Colliers-Yard-Salford-UK/Customer-Service-Associate_R1226_0207855>) | Colliers Yard, Salford, UK |
-| 2026-12-15 14:09 | Greystar | [Customer Services Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/The-Almere-Milton-Keynes-GB/Customer-Services-Associate_R1126_0207453>) | The Almere, Milton Keynes, GB |
-| 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/The-Marches-Woking-GB/Customer-Service-Associate_R1226_0207714>) | The Marches, Woking, GB |
 | 2026-12-15 14:09 | Laundryheap | [Operations Associate](<https://apply.workable.com/j/157914D1B5>) | London, United Kingdom |
 | 2026-12-15 14:09 | LTK UK | [Creator Success Assistant (German Speaking)](<https://job-boards.greenhouse.io/ltkuk/jobs/8191477003>) | London, England, United Kingdom |
-| 2026-12-15 14:09 | Quilter | [AIM Research Analyst](<https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/AIM-Research-Analyst_R5838>) | London |
-| 2026-12-15 14:09 | Quilter | [Client Transfer Analyst](<https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/Client-Leaving-Administrator_R5676-1>) | London |
-| 2026-12-15 14:09 | Quilter | [Sales Support Analyst](<https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/Sales-Support-Analyst_R5899>) | London |
-| 2026-12-15 14:09 | Quilter | [Sales Support Analyst](<https://quilter.wd3.myworkdayjobs.com/External-Career-Site/job/London/Sales-Support-Analyst_R5902>) | London |
 | 2026-12-15 14:09 | SetSales | [Conference Agenda Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417201003>) | London, United Kingdom |
 | 2026-12-15 14:09 | SetSales | [Content Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417239003>) | London, United Kingdom |
 | 2026-12-15 14:09 | SetSales | [Speaker Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417595003>) | London, United Kingdom |
@@ -114,7 +136,6 @@
 | 2026-12-15 13:48 | Blenheim Chalcot | [BC Graduate - Fospha](<https://job-boards.greenhouse.io/blenheimchalcot/jobs/8385233>) | London, United Kingdom |
 | 2026-12-15 13:48 | Blenheim Chalcot | [Fospha - Click Z Graduate Content and Audience Strategist](<https://job-boards.greenhouse.io/blenheimchalcot/jobs/8411409>) | London, UK |
 | 2026-12-15 13:48 | Canonical | [Graduate Sales Development Representative (UK)](<https://job-boards.greenhouse.io/canonical/jobs/7661586>) | Office Based - London, UK |
-| 2026-12-15 13:48 | Charles River Associates | [&#91;2028 graduates&#93; Intern (Antitrust &#38; Competition Economics Practice) - Summer 2027](<https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186451>) | London, United Kingdom |
 | 2026-12-15 13:48 | Charles River Associates | [&#91;2027 Bachelor's graduates&#93; Analyst (European Competition practice)](<https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186465>) | London, United Kingdom |
 | 2026-12-15 13:48 | Charles River Associates | [&#91;2027 Master's graduates&#93; Consulting Associate (European Competition practice)](<https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186469>) | London, United Kingdom |
 | 2026-12-15 13:48 | Control Risks | [Intern-Control Risks ONE, GROC](<https://apply.workable.com/j/DC39F9D8DF>) | London, United Kingdom |
@@ -140,7 +161,6 @@
 | 2026-12-15 13:48 | iSAM | [PhD Quantitative Research Internship](<https://job-boards.eu.greenhouse.io/isam/jobs/4949792101>) | London |
 | 2026-12-15 13:48 | Javelin Global Commodities | [Summer Intern: Software Engineering](<https://apply.workable.com/j/CAF64E75BF>) | London, United Kingdom |
 | 2026-12-15 13:48 | Javelin Global Commodities | [Summer Intern: Software Engineering](<https://apply.workable.com/j/E8A0DF125D>) | London, United Kingdom |
-| 2026-12-15 13:48 | Jump Trading | [Campus Systems Engineer (Intern)](<https://job-boards.greenhouse.io/jumptrading/jobs/8000323>) | London; Amsterdam |
 | 2026-12-15 13:48 | Jump Trading | [Campus Quantitative Trader (Intern)](<https://job-boards.greenhouse.io/jumptrading/jobs/8050772>) | London; Amsterdam |
 | 2026-12-15 13:48 | Jump Trading | [Campus Quantitative Researcher (M1/M2 Intern)](<https://job-boards.greenhouse.io/jumptrading/jobs/8059384>) | London; Paris |
 | 2026-12-15 13:48 | Keyrock | [DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels](<https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d>) | London |
@@ -150,7 +170,6 @@
 | 2026-12-15 13:48 | Marshall Wace | [Software/Infrastructure Graduate - 2027 - London](<https://job-boards.greenhouse.io/mw-tech-grad/jobs/8645263002>) | London |
 | 2026-12-15 13:48 | Marshall Wace | [Tax Graduate](<https://job-boards.greenhouse.io/mw-tech-grad/jobs/8982564002>) | London |
 | 2026-12-15 13:48 | Marshall Wace | [Technology Intern - London - 2027](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8598324002>) | London |
-| 2026-12-15 13:48 | Marshall Wace | [AI Placement - 2027 (Imperial 6 month placement, April - September 2027)](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8620541002>) | London |
 | 2026-12-15 13:48 | Marshall Wace | [Quant Research Intern - London - 2027](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002>) | London |
 | 2026-12-15 13:48 | OakNorth | [Deposit Operations Analyst (Entry Level)](<https://jobs.ashbyhq.com/oaknorth/b5f7a183-ea5f-49f1-874d-3eb17f0bb854>) | Manchester |
 | 2026-12-15 13:48 | OakNorth | [Early Careers Waitlist 2027](<https://jobs.ashbyhq.com/oaknorth/d95162d7-2977-4918-9b31-59f292bcc7c7>) | London |
@@ -195,14 +214,7 @@
 | 2026-12-15 13:48 | Capco | [Business Analyst - Commercial and Specialty Insurance](<https://job-boards.greenhouse.io/capco/jobs/7758001>) | UK - London |
 | 2026-12-15 13:48 | Capco | [Business Analyst, Capital Markets - Glasgow](<https://job-boards.greenhouse.io/capco/jobs/7916690>) | UK - Glasgow |
 | 2026-12-15 13:48 | Carnall Farrar | [Associate Partner, Health Systems: Financial and Performance Improvement](<https://apply.workable.com/j/55C52978BF>) | London, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant - Rotherham (HHC) &#91;NJ&#93;](<https://jobs.smartrecruiters.com/CeraCare/744000162345422>) | Rotherham, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000162369355>) | Leeds, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant - Manchester City &#91;NJ&#93;](<https://jobs.smartrecruiters.com/CeraCare/744000163243035>) | Manchester City, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000163293982>) | Dyce, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000163294713>) | Oldham, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000163294851>) | Inverurie, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Female Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000163296391>) | Bexhill, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Female Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000163296431>) | Blandford Forum, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000163297549>) | Aldington, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Care Assistant - Newhaven &#91;NJ&#93;](<https://jobs.smartrecruiters.com/CeraCare/744000163417519>) | Newhaven, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000163510260>) | Morley, United Kingdom |
@@ -275,7 +287,6 @@
 | 2026-12-15 13:48 | Charles River Associates | [Talent Acquisition Assistant/Talent Acquisition &#38; Development](<https://job-boards.greenhouse.io/charlesriverassociates/jobs/7629270>) | London, United Kingdom |
 | 2026-12-15 13:48 | Checkout.com | [Associate, Finance Analytics](<https://jobs.ashbyhq.com/checkout.com/2fcf82d7-7861-418e-bf88-1c1219eaea91>) | London |
 | 2026-12-15 13:48 | Checkout.com | [Data Analyst, Operations Analytics](<https://jobs.ashbyhq.com/checkout.com/7c43b26c-6dad-479f-99aa-487e6c477ed0>) | London |
-| 2026-12-15 13:48 | Checkout.com | [Real Estate Analyst](<https://jobs.ashbyhq.com/checkout.com/83118763-5ae9-4d1c-b364-a0983537400a>) | London |
 | 2026-12-15 13:48 | Checkout.com | [Associate, Network Fee Management](<https://jobs.ashbyhq.com/checkout.com/ae0bd03f-1fcf-4b03-ad4f-98c95137caff>) | London |
 | 2026-12-15 13:48 | Checkout.com | [Executive Assistant](<https://jobs.ashbyhq.com/checkout.com/c5958873-3e0a-421c-adf4-0030ca134ce8>) | London |
 | 2026-12-15 13:48 | ClearBank | [Financial Control, Associate Accountant - 12 Month FTC](<https://jobs.ashbyhq.com/clearbank/3f56399d-d086-4c7a-9a33-ecae95432ba7>) | London Office - Hybrid |
@@ -286,7 +297,6 @@
 | 2026-12-15 13:48 | Control Risks | [Regional Intelligence Analyst](<https://apply.workable.com/j/84D27B692C>) | London, United Kingdom |
 | 2026-12-15 13:48 | Control Risks | [Analyst - Speculative applications for our embedded consulting talent pool](<https://apply.workable.com/j/A92639DC12>) | London, United Kingdom |
 | 2026-12-15 13:48 | Control Risks | [Embedded Event Security Analyst](<https://apply.workable.com/j/D673985B20>) | London, United Kingdom |
-| 2026-12-15 13:48 | Control Risks | [Associate Consultant, Digital Forensics and Incident Response](<https://apply.workable.com/j/E83A987178>) | London, United Kingdom |
 | 2026-12-15 13:48 | CPP Investments | [Analyst, Trading](<https://cppib.wd10.myworkdayjobs.com/cppinvestments/job/London/Analyst--Trading_JR00991>) | London |
 | 2026-12-15 13:48 | Debenhams Group | [Assistant Merchandiser](<https://apply.workable.com/j/0995090FA3>) | Manchester, United Kingdom |
 | 2026-12-15 13:48 | Debenhams Group | [Assistant Merchandiser](<https://apply.workable.com/j/D0963708F4>) | Manchester, United Kingdom |
@@ -326,7 +336,6 @@
 | 2026-12-15 13:48 | iwoca | [Strategy Analyst - Operations Strategy &#38; CRM](<https://jobs.ashbyhq.com/iwoca.co.uk/6dbba891-4f9a-45de-98b4-c1049cde0fb9>) | London |
 | 2026-12-15 13:48 | iwoca | [Growth Associate - M&#38;A Platform](<https://jobs.ashbyhq.com/iwoca.co.uk/a6a2e25c-e831-43f3-8bc9-233bf0801ead>) | London |
 | 2026-12-15 13:48 | iwoca | [Data Privacy Analyst - Regulatory Compliance](<https://jobs.ashbyhq.com/iwoca.co.uk/d061f5c7-d898-4029-8ab7-d1eb8ec6fade>) | London |
-| 2026-12-15 13:48 | Jane Street | [Network Analyst](<https://job-boards.greenhouse.io/janestreet/jobs/7895487002>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | Jane Street | [AML Onboarding Analyst](<https://job-boards.greenhouse.io/janestreet/jobs/8919585002>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | Jane Street | [Employee Compliance Analyst](<https://job-boards.greenhouse.io/janestreet/jobs/8959817002>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | Kraken Technologies (Octopus Energy Group) | [Privacy Analyst II](<https://jobs.ashbyhq.com/krakentech/39ed8cbc-5294-4706-8135-339bbeb44b7d>) | London, UK |
@@ -334,7 +343,6 @@
 | 2026-12-15 13:48 | Mintel | [Market Size Analyst - Italy - Maternity Cover](<https://job-boards.greenhouse.io/mintel/jobs/8382593>) | London |
 | 2026-12-15 13:48 | Monzo | [Anaplan Support Analyst](<https://job-boards.greenhouse.io/monzo/jobs/8143930>) | Cardiff, London or Remote (UK) |
 | 2026-12-15 13:48 | Multiverse | [Commercial Finance Analyst](<https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0>) | London |
-| 2026-12-15 13:48 | Multiverse | [Founders Associate](<https://jobs.ashbyhq.com/multiverse/ad27c984-766c-4b89-9b3a-9c543daebae9>) | London |
 | 2026-12-15 13:48 | Ocado Group | [Cyber Security Analyst (Maternity cover)](<https://job-boards.greenhouse.io/ocadogroup/jobs/5027222101>) | Hatfield, United Kingdom |
 | 2026-12-15 13:48 | Ocado Group | [Personal Assistant - 6 months FTC](<https://job-boards.greenhouse.io/ocadogroup/jobs/5033885101>) | Hatfield, United Kingdom |
 | 2026-12-15 13:48 | PA Consulting | [Technical Business Analyst](<https://jobs.smartrecruiters.com/PAConsulting/744000155335254>) | Belfast, United Kingdom |
@@ -342,8 +350,6 @@
 | 2026-12-15 13:48 | PA Consulting | [Junior Network Consultant](<https://jobs.smartrecruiters.com/PAConsulting/744000157679939>) | Melbourn, England, United Kingdom |
 | 2026-12-15 13:48 | PA Consulting | [Facilities Assistant](<https://jobs.smartrecruiters.com/PAConsulting/744000159128069>) | Melbourn, United Kingdom |
 | 2026-12-15 13:48 | PA Consulting | [Service Desk Analyst](<https://jobs.smartrecruiters.com/PAConsulting/744000162535907>) | Melbourn, United Kingdom |
-| 2026-12-15 13:48 | PA Consulting | [Business Analyst](<https://jobs.smartrecruiters.com/PAConsulting/744000163859139>) | London, United Kingdom |
-| 2026-12-15 13:48 | PA Consulting | [Business Analyst](<https://jobs.smartrecruiters.com/PAConsulting/744000163859199>) | Belfast, United Kingdom |
 | 2026-12-15 13:48 | PA Consulting | [Global Reward Analyst](<https://jobs.smartrecruiters.com/PAConsulting/744000167206909>) | Melbourn, United Kingdom |
 | 2026-12-15 13:48 | Point72 | [Sector Analyst, Proprietary Research](<https://boards.greenhouse.io/point72/jobs/8056172002>) | London, UK |
 | 2026-12-15 13:48 | Point72 | [Macro Analyst, Market Intelligence, Europe](<https://boards.greenhouse.io/point72/jobs/8782933002>) | London, UK |
@@ -353,7 +359,6 @@
 | 2026-12-15 13:48 | Sayari | [Field Intelligence Analyst (London, UK)](<https://job-boards.greenhouse.io/sayari/jobs/4456026009>) | London, UK |
 | 2026-12-15 13:48 | Sayari | [Field Intelligence Analyst - French (London, UK)](<https://job-boards.greenhouse.io/sayari/jobs/4514976009>) | London, UK |
 | 2026-12-15 13:48 | Sayari | [Field Intelligence Analyst - German (London, UK)](<https://job-boards.greenhouse.io/sayari/jobs/4514979009>) | London, UK |
-| 2026-12-15 13:48 | Seccl (Octopus Group's API Custodian &#38; WealthTech) | [Customer success analyst](<https://jobs.ashbyhq.com/seccl/d318d4dd-eb26-4b41-a43e-42806dcffa39>) | London |
 | 2026-12-15 13:48 | Shawbrook | [ALM Analyst](<https://jobs.smartrecruiters.com/Shawbrook/744000160840448>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | Shawbrook | [Financial Crime Analyst](<https://jobs.smartrecruiters.com/Shawbrook/744000166613108>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | Shawbrook | [IT Risk &#38; Controls Analyst](<https://jobs.smartrecruiters.com/Shawbrook/744000167004379>) | London, England, United Kingdom |
@@ -375,7 +380,6 @@
 | 2026-12-15 13:48 | THG | [Junior Engineer &#124; THG Manufacturing Tywyn](<https://job-boards.greenhouse.io/thehutgroup/jobs/5058267101>) | UK, Tywyn |
 | 2026-12-15 13:48 | THG | [Commercial Assistant - THG Labs](<https://job-boards.greenhouse.io/thehutgroup/jobs/5060230101>) | UK, Trowbridge |
 | 2026-12-15 13:48 | Tower Research Capital | [Trading Systems Support Analyst](<https://job-boards.greenhouse.io/towerresearchcapital/jobs/7722018>) | London |
-| 2026-12-15 13:48 | TP ICAP | [Risk Associate - Technology &#38; Automation](<https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Risk-Associate---Technology---Automation_R6136>) | Belfast |
 | 2026-12-15 13:48 | Trading 212 | [Compliance Associate, Advisory](<https://jobs.ashbyhq.com/trading212/5273ee9f-a921-4315-811c-c04d58839249>) | London |
 | 2026-12-15 13:48 | Tradition | [Junior Italian Broker-FULL TIME](<https://jobs.smartrecruiters.com/Tradition/94234379>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | Tradition | [Junior Italian Broker-Competitive Package](<https://jobs.smartrecruiters.com/Tradition/94234436>) | London, England, United Kingdom |
@@ -385,7 +389,6 @@
 | 2026-12-15 13:48 | Valsoft Corporation | [Service Desk Analyst](<https://apply.workable.com/j/F831FE2F61>) | Chorley, United Kingdom |
 | 2026-12-15 13:48 | Version 1 | [Business Analyst](<https://jobs.smartrecruiters.com/Version1/744000163479061>) | Edinburgh, Scotland, United Kingdom |
 | 2026-12-15 13:48 | Version 1 | [ASPIRE Global Service Centre – Service Desk Level 1/Level 2 Analyst](<https://jobs.smartrecruiters.com/Version1/744000163858150>) | Belfast, Northern Ireland, United Kingdom |
-| 2026-12-15 13:48 | Version 1 | [Onsite Deskside Support Analyst- SC Cleared](<https://jobs.smartrecruiters.com/Version1/744000165954500>) | London, Manchester, England, United Kingdom |
 | 2026-12-15 13:48 | Version 1 | [Service Desk Analyst- SC Cleared](<https://jobs.smartrecruiters.com/Version1/744000165954549>) | Belfast, Northern Ireland, United Kingdom |
 | 2026-12-15 13:48 | William Blair | [Investment Banking Associate, Technology](<https://job-boards.greenhouse.io/williamblair/jobs/5185359007>) | London, England |
 | 2026-12-15 13:48 | William Blair | [Investment Banking Associate, Private Capital Markets](<https://job-boards.greenhouse.io/williamblair/jobs/5191971007>) | London, England |
@@ -396,4 +399,4 @@
 | 2026-12-15 13:48 | Woozle Research | [Web Survey Associate, Equity Research](<https://apply.workable.com/j/58FAD156AC>) | Glasgow, United Kingdom |
 | 2026-12-15 13:48 | Zaizi | [Business Analyst](<https://apply.workable.com/j/6A66BCF91F>) | London, United Kingdom |
 
-[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 26 partial · 82 unavailable
+[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 22 partial · 88 unavailable

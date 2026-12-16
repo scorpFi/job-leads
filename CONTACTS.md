@@ -1,6 +1,6 @@
 # Hiring teams
 
-**Updated 2026-12-15 14:09 UTC** · 2 shared inboxes
+**Updated 2026-12-16 16:33 UTC** · 2 shared inboxes
 
 Check the linked advert before using an inbox. It may only cover that role.
 
