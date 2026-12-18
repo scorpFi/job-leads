@@ -7980,5 +7980,38 @@
     "checked": "2026-12-17",
     "addedAt": "2026-12-17T12:10:50Z",
     "evidence": "https://apply.workable.com/j/211DF633BF"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/openai",
+    "roles": "Enterprise Account Associate - EMEA",
+    "checked": "2026-12-18",
+    "addedAt": "2026-12-18T11:50:59Z",
+    "evidence": "https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e"
+  },
+  {
+    "id": "options-technology",
+    "name": "Options Technology",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/options-it",
+    "roles": "Options Graduate & Placement Programme",
+    "checked": "2026-12-18",
+    "addedAt": "2026-12-18T11:50:59Z",
+    "evidence": "https://jobs.ashbyhq.com/options-it/586729a6-c240-4de4-8c40-8ff95113ae75"
+  },
+  {
+    "id": "foundational",
+    "name": "Foundational",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/foundational",
+    "roles": "Founders Associate",
+    "checked": "2026-12-18",
+    "addedAt": "2026-12-18T11:50:59Z",
+    "evidence": "https://jobs.ashbyhq.com/foundational/3d493404-4d4b-4234-a2c4-4b8c766aadbe"
   }
 ]
