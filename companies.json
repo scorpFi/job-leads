@@ -8013,5 +8013,38 @@
     "checked": "2026-12-18",
     "addedAt": "2026-12-18T11:50:59Z",
     "evidence": "https://jobs.ashbyhq.com/foundational/3d493404-4d4b-4234-a2c4-4b8c766aadbe"
+  },
+  {
+    "id": "logistics-uk",
+    "name": "Logistics UK",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/logistics-uk",
+    "roles": "Associate Trainer",
+    "checked": "2026-12-19",
+    "addedAt": "2026-12-19T11:17:37Z",
+    "evidence": "https://apply.workable.com/j/8B6C7CE350"
+  },
+  {
+    "id": "winthrop-technologies",
+    "name": "Winthrop Technologies",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/winthrop-technologies",
+    "roles": "Graduate Quantity Surveyor",
+    "checked": "2026-12-19",
+    "addedAt": "2026-12-19T11:17:37Z",
+    "evidence": "https://apply.workable.com/j/3F1DD50089"
+  },
+  {
+    "id": "lucanet-group",
+    "name": "Lucanet Group",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/lucanetgroup",
+    "roles": "Commercial Financial Analyst",
+    "checked": "2026-12-19",
+    "addedAt": "2026-12-19T11:17:37Z",
+    "evidence": "https://job-boards.greenhouse.io/lucanetgroup/jobs/5010877101"
   }
 ]

@@ -1,11 +1,21 @@
 # UK job leads
 
-**Updated 2026-12-18 11:52 UTC** · 390 leads · 244 of 321 configured employers reached
+**Updated 2026-12-19 11:18 UTC** · 372 leads · 245 of 324 configured employers reached
 
 > Leads may be wrong or expired. Check the employer’s website. Added shows when a lead entered this list.
 
 | Added (UTC) | Employer | Role | Location |
 | --- | --- | --- | --- |
+| 2026-12-19 11:18 | Winthrop Technologies | [Winthrop Technologies: Engineering Graduate Programme 2027](<https://apply.workable.com/j/0DC18220E3>) | Blyth, United Kingdom |
+| 2026-12-19 11:18 | Winthrop Technologies | [Graduate Quantity Surveyor](<https://apply.workable.com/j/3F1DD50089>) | Blyth, United Kingdom |
+| 2026-12-19 11:18 | Winthrop Technologies | [Winthrop Technologies: Engineering Internship Programme 2027](<https://apply.workable.com/j/AF785F4768>) | Blyth, United Kingdom |
+| 2026-12-19 11:18 | Xantium | [Quantitative Researcher Intern](<https://job-boards.greenhouse.io/xantium/jobs/4371217009>) | London, England |
+| 2026-12-19 11:18 | DRW | [Risk Analyst - Risk Management](<https://job-boards.greenhouse.io/drweng/jobs/8497710>) | London |
+| 2026-12-19 11:18 | FactSet | [Client Solutions Associate - London, February 2027](<https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/London-GBR/Client-Solutions-Associate---London--February-2027_R33329>) | London, GBR |
+| 2026-12-19 11:18 | Legora (formerly Leya) | [Legal Data Associate](<https://jobs.ashbyhq.com/legora/fb5454b3-cbba-4107-8af8-17c195f83df5>) | London |
+| 2026-12-19 11:18 | Logistics UK | [Associate Trainer](<https://apply.workable.com/j/8B6C7CE350>) | United Kingdom |
+| 2026-12-19 11:18 | Lucanet Group | [Commercial Financial Analyst](<https://job-boards.greenhouse.io/lucanetgroup/jobs/5010877101>) | Romania; Spain; United Kingdom |
+| 2026-12-19 11:18 | Version 1 | [Data Analyst](<https://jobs.smartrecruiters.com/Version1/744000167869659>) | Manchester, Edinburgh, United Kingdom |
 | 2026-12-18 11:52 | Foundational | [Apprentice Technician](<https://jobs.ashbyhq.com/foundational/1a418f42-4a6d-4948-99be-0dc25ab385cc>) | London |
 | 2026-12-18 11:52 | Options Technology | [Graduate Market Data Support Engineer](<https://jobs.ashbyhq.com/options-it/19b313f7-75f8-4b95-a1e0-6933a62444e6>) | Cambridge |
 | 2026-12-18 11:52 | Options Technology | [Options Graduate &#38; Placement Programme](<https://jobs.ashbyhq.com/options-it/586729a6-c240-4de4-8c40-8ff95113ae75>) | Belfast, Northern Ireland |
@@ -16,8 +26,6 @@
 | 2026-12-18 11:52 | Cera Care | [Female Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000167725279>) | Rye, United Kingdom |
 | 2026-12-18 11:52 | Charles River Associates | [Consulting Associate/Strategy Consulting (Life Sciences)](<https://job-boards.greenhouse.io/charlesriverassociates/jobs/484402>) | Cambridge, Cambridgeshire, England, United Kingdom |
 | 2026-12-18 11:52 | Charles River Associates | [Associate/Strategy Consulting (Life Sciences)](<https://job-boards.greenhouse.io/charlesriverassociates/jobs/849996>) | Cambridge, Cambridgeshire, England, United Kingdom |
-| 2026-12-18 11:52 | Chatham Financial | [Analyst, Engagement Operations](<https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/London/Analyst--Engagement-Operations_R-100391>) | London |
-| 2026-12-18 11:52 | Chatham Financial | [Associate, Valuations Associate](<https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/London/Associate--Valuations-Associate_R-100368>) | London |
 | 2026-12-18 11:52 | Faculty | [Associate](<https://jobs.ashbyhq.com/faculty/1f8374d4-2523-448b-9900-76fe5b21080b>) | London |
 | 2026-12-18 11:52 | Foundational | [Orbital Analyst](<https://jobs.ashbyhq.com/foundational/057ed84b-6016-4b23-aa95-74c2ebc266e5>) | London |
 | 2026-12-18 11:52 | Foundational | [Founders Associate](<https://jobs.ashbyhq.com/foundational/3d493404-4d4b-4234-a2c4-4b8c766aadbe>) | London |
@@ -25,7 +33,6 @@
 | 2026-12-18 11:52 | Seccl (Octopus Group's API Custodian &#38; WealthTech) | [Operations analyst - SIPP](<https://jobs.ashbyhq.com/seccl/9f561234-fae0-42f9-87e3-3c1002345b24>) | Edinburgh |
 | 2026-12-18 11:52 | The Very Group | [Assistant Buyer (Sports)](<https://apply.workable.com/j/EC79B8D349>) | Liverpool, United Kingdom |
 | 2026-12-18 11:52 | Version 1 | [ASPIRE Global Service Centre – Service Desk Level 1/Level 2 Analyst](<https://jobs.smartrecruiters.com/Version1/744000167719736>) | Belfast, Northern Ireland, United Kingdom |
-| 2026-12-18 11:52 | Visa | [Associate Infrastructure Engineer](<https://visa.wd5.myworkdayjobs.com/Visa/job/GB---London-United-Kingdom/Associate-Infrastructure-Engineer_REF090998W>) | GB - London, United Kingdom |
 | 2026-12-18 11:52 | William Blair | [London Investment Banking Summer Analyst, Secondary Advisory](<https://job-boards.greenhouse.io/williamblair/jobs/5326167007>) | EMEA; London, England |
 | 2026-12-18 11:52 | Xero | [Workforce Associate Analyst - Melio](<https://jobs.ashbyhq.com/xero/13a8e1b3-f0f9-4f6a-bcc9-2effd57ac6b1>) | UK: Manchester (Landmark, St Peter's Square, 1 Oxford St) |
 | 2026-12-18 11:52 | Xero | [Workforce Analyst - Melio](<https://jobs.ashbyhq.com/xero/249a1dc0-3592-449d-86c5-3d9024d5784e>) | UK: Manchester (Landmark, St Peter's Square, 1 Oxford St) |
@@ -59,6 +66,7 @@
 | 2026-12-17 12:11 | Financial Times | [Translator - News Analyst (Part-Time)](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5078411101>) | London |
 | 2026-12-17 12:11 | Jaded London | [Customer Care Assistant](<https://apply.workable.com/j/211DF633BF>) | London, United Kingdom |
 | 2026-12-17 12:11 | Jaded London | [Wholesale Account Assistant](<https://apply.workable.com/j/CE03E976B2>) | London, United Kingdom |
+| 2026-12-17 12:11 | Patrizia | [Associate, Infrastructure - Credit team (m/f/d)](<https://patrizia.wd502.myworkdayjobs.com/PATRIZIA/job/London-United-Kingdom/Associate--Infrastructure---Credit-team--m-f-d-_R2378>) | London, United Kingdom |
 | 2026-12-17 12:11 | Seccl (Octopus Group's API Custodian &#38; WealthTech) | [Customer success analyst](<https://jobs.ashbyhq.com/seccl/d318d4dd-eb26-4b41-a43e-42806dcffa39>) | London |
 | 2026-12-16 16:33 | AlixPartners | [Eight Week MBA Internship - London 2027](<https://job-boards.greenhouse.io/alixpartners/jobs/8226901003>) | London |
 | 2026-12-16 16:33 | Hayfin Capital Management | [Private Credit Intern (London - 6 Months)](<https://apply.workable.com/j/9D304306BB>) | London, United Kingdom |
@@ -235,7 +243,6 @@
 | 2026-12-15 13:48 | PKF Smith Cooper | [Audit - Derby Graduate 2027](<https://pkfsmithcooper.teamtailor.com/jobs/8832269-audit-derby-graduate-2027>) | Derby - Headquarters |
 | 2026-12-15 13:48 | Point72 | [Quantitative Researcher - Intern](<https://boards.greenhouse.io/point72/jobs/7297657002>) | London, Paris, Hong Kong, Tokyo |
 | 2026-12-15 13:48 | Point72 | [Macro Data Analyst Internship](<https://boards.greenhouse.io/point72/jobs/8985097002>) | London, UK |
-| 2026-12-15 13:48 | Roland Berger | [Junior Consultant Summer Internship 2027](<https://jobs.smartrecruiters.com/RolandBerger/744000154944720>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | SmartestEnergy | [Graduate Trading Scheme](<https://smartestenergy.teamtailor.com/jobs/8793442-graduate-trading-scheme>) | SmartestEnergy Limited - London office - Canary Wharf |
 | 2026-12-15 13:48 | Stripe | [Software Engineer, Intern](<https://job-boards.greenhouse.io/stripe/jobs/8130867>) | London |
 | 2026-12-15 13:48 | Torq Commodities | [Management Trainee Marketing](<https://apply.workable.com/j/1A2DAA4975>) | London, United Kingdom |
@@ -261,29 +268,7 @@
 | 2026-12-15 13:48 | Capco | [Business Analyst - Commercial and Specialty Insurance](<https://job-boards.greenhouse.io/capco/jobs/7758001>) | UK - London |
 | 2026-12-15 13:48 | Capco | [Business Analyst, Capital Markets - Glasgow](<https://job-boards.greenhouse.io/capco/jobs/7916690>) | UK - Glasgow |
 | 2026-12-15 13:48 | Carnall Farrar | [Associate Partner, Health Systems: Financial and Performance Improvement](<https://apply.workable.com/j/55C52978BF>) | London, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Complex Care Assistant - Essex](<https://jobs.smartrecruiters.com/CeraCare/744000164366854>) | Essex, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Complex Care Assistant - Lincolnshire](<https://jobs.smartrecruiters.com/CeraCare/744000164367850>) | Lincolnshire, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Complex Care Assistant - Birkenhead](<https://jobs.smartrecruiters.com/CeraCare/744000164368669>) | Birkenhead, ENGLAND, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Complex Care Assistant - Birmingham](<https://jobs.smartrecruiters.com/CeraCare/744000164368691>) | Birmingham, ENGLAND, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Complex Live-in Care Assistant - Staffordshire](<https://jobs.smartrecruiters.com/CeraCare/744000164368729>) | Staffordshire, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Complex Care Assistant - Coventry](<https://jobs.smartrecruiters.com/CeraCare/744000164368752>) | Coventry, ENGLAND, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Complex Care Assistant - Staffordshire](<https://jobs.smartrecruiters.com/CeraCare/744000164368789>) | Staffordshire, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant - Mental Health - Manchester](<https://jobs.smartrecruiters.com/CeraCare/744000164369149>) | Manchester, ENGLAND, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant - Kings Lynn &#91;NJ&#93;](<https://jobs.smartrecruiters.com/CeraCare/744000164525005>) | Kings Lynn, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000164573995>) | Thurrock, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000164575325>) | Lakenheath, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000164576549>) | Thetford, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000164576759>) | Newmarket, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000164576809>) | Lowesoft, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000164577059>) | Saffron Walden, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000165031935>) | Clevedon, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000165032659>) | Portishead, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant Mental Health](<https://jobs.smartrecruiters.com/CeraCare/744000165060030>) | Old Trafford, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Care Assistant - Reablement](<https://jobs.smartrecruiters.com/CeraCare/744000165063521>) | Croydon, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Female Live-in Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000165203935>) | Bristol, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Female Live-in Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000165203973>) | Leeds, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Female Live-in Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000165204404>) | London, United Kingdom |
-| 2026-12-15 13:48 | Cera Care | [Live-in Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000165204690>) | Sunderland, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000165798567>) | Royal Tunbridge Wells, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000165799770>) | East Grinstead, United Kingdom |
 | 2026-12-15 13:48 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000165800259>) | Crowborough, United Kingdom |
@@ -347,7 +332,6 @@
 | 2026-12-15 13:48 | Multiverse | [Commercial Finance Analyst](<https://jobs.ashbyhq.com/multiverse/442c664c-b377-44d0-b820-1e766466ebc0>) | London |
 | 2026-12-15 13:48 | Ocado Group | [Cyber Security Analyst (Maternity cover)](<https://job-boards.greenhouse.io/ocadogroup/jobs/5027222101>) | Hatfield, United Kingdom |
 | 2026-12-15 13:48 | Ocado Group | [Personal Assistant - 6 months FTC](<https://job-boards.greenhouse.io/ocadogroup/jobs/5033885101>) | Hatfield, United Kingdom |
-| 2026-12-15 13:48 | PA Consulting | [Technical Business Analyst](<https://jobs.smartrecruiters.com/PAConsulting/744000155335254>) | Belfast, United Kingdom |
 | 2026-12-15 13:48 | PA Consulting | [Junior Network Consultant](<https://jobs.smartrecruiters.com/PAConsulting/744000157679799>) | London, United Kingdom |
 | 2026-12-15 13:48 | PA Consulting | [Junior Network Consultant](<https://jobs.smartrecruiters.com/PAConsulting/744000157679939>) | Melbourn, England, United Kingdom |
 | 2026-12-15 13:48 | PA Consulting | [Facilities Assistant](<https://jobs.smartrecruiters.com/PAConsulting/744000159128069>) | Melbourn, United Kingdom |
@@ -365,7 +349,6 @@
 | 2026-12-15 13:48 | Shawbrook | [Financial Crime Analyst](<https://jobs.smartrecruiters.com/Shawbrook/744000166613108>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | Shawbrook | [IT Risk &#38; Controls Analyst](<https://jobs.smartrecruiters.com/Shawbrook/744000167004379>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | SmartestEnergy | [ETRM Business Analyst FTC until 30/06/2027 x 2](<https://smartestenergy.teamtailor.com/jobs/8818839-etrm-business-analyst-ftc-until-30-06-2027-x-2>) | SmartestEnergy Limited - London office - Canary Wharf |
-| 2026-12-15 13:48 | Sportradar | [Data Analyst, Revenue Protection (Investigations)](<https://jobs.smartrecruiters.com/Sportradar/744000160238119>) | London, United Kingdom |
 | 2026-12-15 13:48 | Sportradar | [Pricing Analyst](<https://jobs.smartrecruiters.com/Sportradar/744000162288239>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | StackOne | [Junior Software Developer](<https://jobs.smartrecruiters.com/stackone/743999990924230>) | Abingdon, England, United Kingdom |
 | 2026-12-15 13:48 | StackOne | [Junior Software Developer](<https://jobs.smartrecruiters.com/stackone/744000020492142>) | Sheffield, England, United Kingdom |
@@ -385,7 +368,6 @@
 | 2026-12-15 13:48 | Tradition | [Junior Italian Broker-FULL TIME](<https://jobs.smartrecruiters.com/Tradition/94234379>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | Tradition | [Junior Italian Broker-Competitive Package](<https://jobs.smartrecruiters.com/Tradition/94234436>) | London, England, United Kingdom |
 | 2026-12-15 13:48 | Tradition | [Junior Broker](<https://jobs.smartrecruiters.com/Tradition/94234489>) | London, England, United Kingdom |
-| 2026-12-15 13:48 | Valsoft Corporation | [Quality Assurance Analyst FTC](<https://apply.workable.com/j/483A01652C>) | United Kingdom |
 | 2026-12-15 13:48 | Valsoft Corporation | [Service Desk Analyst](<https://apply.workable.com/j/F831FE2F61>) | Chorley, United Kingdom |
 | 2026-12-15 13:48 | Version 1 | [Business Analyst](<https://jobs.smartrecruiters.com/Version1/744000163479061>) | Edinburgh, Scotland, United Kingdom |
 | 2026-12-15 13:48 | Version 1 | [Service Desk Analyst- SC Cleared](<https://jobs.smartrecruiters.com/Version1/744000165954549>) | Belfast, Northern Ireland, United Kingdom |
@@ -397,4 +379,4 @@
 | 2026-12-15 13:48 | Woozle Research | [Web Survey Associate, Equity Research](<https://apply.workable.com/j/58FAD156AC>) | Glasgow, United Kingdom |
 | 2026-12-15 13:48 | Zaizi | [Business Analyst](<https://apply.workable.com/j/6A66BCF91F>) | London, United Kingdom |
 
-[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 24 partial · 86 unavailable
+[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 20 partial · 89 unavailable
