@@ -1,11 +1,29 @@
 # UK job leads
 
-**Updated 2026-12-19 11:18 UTC** · 372 leads · 245 of 324 configured employers reached
+**Updated 2026-12-20 11:28 UTC** · 389 leads · 252 of 326 configured employers reached
 
 > Leads may be wrong or expired. Check the employer’s website. Added shows when a lead entered this list.
 
 | Added (UTC) | Employer | Role | Location |
 | --- | --- | --- | --- |
+| 2026-12-20 11:28 | Blackstone | [2027 Blackstone Strategic Partners Off Cycle Intern (London)](<https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Off-Cycle-Intern--London-_45297>) | London |
+| 2026-12-20 11:28 | BlackRock | [Alternatives Fund Accounting, Associate](<https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Edinburgh-Scotland/Alternatives-Fund-Accounting--Associate_R267202>) | Edinburgh, Scotland |
+| 2026-12-20 11:28 | BlackRock | [Associate, Insurance COO](<https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/London-Greater-London/Associate--Insurance-COO_R267514>) | London, Greater London |
+| 2026-12-20 11:28 | Blackstone | [2027 Blackstone Private Wealth Summer Analyst (London)](<https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Private-Wealth-Summer-Analyst--London-_43183>) | Berkeley Square House London |
+| 2026-12-20 11:28 | Blackstone | [2027 Blackstone Technology &#38; Innovation Software Engineer Analyst (London)](<https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Technology---Innovation-Software-Engineer-Analyst--London-_45667>) | Berkeley Square House London |
+| 2026-12-20 11:28 | Blackstone | [2027 Blackstone Credit and Insurance, Infrastructure and Asset Based Credit Summer Analyst (London)](<https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Credit-and-Insurance--Infrastructure-and-Asset-Based-Credit-Summer-Analyst--London-_43862>) | London |
+| 2026-12-20 11:28 | Blackstone | [2027 Blackstone Real Estate Debt Strategies Summer Analyst - Private Investments &#38; Capital Markets (London)](<https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst---Private-Investments---Capital-Markets--London-_43199>) | London |
+| 2026-12-20 11:28 | Blackstone | [2027 Blackstone Real Estate Partners Summer Analyst – Acquisitions, Asset Management, Capital Markets and Core+ (London)](<https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Partners-Summer-Analyst---Acquisitions--Asset-Management--Capital-Markets-and-Core---London-_43155>) | London |
+| 2026-12-20 11:28 | Blackstone | [2027 Blackstone Strategic Partners Real Estate Secondaries Summer Analyst (London)](<https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Real-Estate-Secondaries-Summer-Analyst--London-_43623>) | London |
+| 2026-12-20 11:28 | Blackstone | [2027 Blackstone Technology &#38; Innovations - Software Engineer Summer Analyst](<https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358>) | London |
+| 2026-12-20 11:28 | Hilo By Aktiia | [Junior Medical Scientific Writer (m/f/d)](<https://apply.workable.com/j/A6BFDE2333>) | United Kingdom |
+| 2026-12-20 11:28 | Laundryheap | [Operations Associate](<https://apply.workable.com/j/157914D1B5>) | London, United Kingdom |
+| 2026-12-20 11:28 | mthree | [Production Support Analyst](<https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4331550006>) | UK |
+| 2026-12-20 11:28 | mthree | [Junior Data Engineer – London OR Glasgow](<https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732454006>) | UK |
+| 2026-12-20 11:28 | mthree | [Junior Data Engineer – London, Glasgow](<https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732462006>) | UK |
+| 2026-12-20 11:28 | mthree | [Junior Data Engineer – London, Glasgow](<https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732464006>) | UK |
+| 2026-12-20 11:28 | mthree | [Junior Data Engineer – London, Glasgow](<https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732466006>) | UK |
+| 2026-12-20 11:28 | mthree | [Junior Data Engineer – London or Glasgow](<https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732475006>) | UK |
 | 2026-12-19 11:18 | Winthrop Technologies | [Winthrop Technologies: Engineering Graduate Programme 2027](<https://apply.workable.com/j/0DC18220E3>) | Blyth, United Kingdom |
 | 2026-12-19 11:18 | Winthrop Technologies | [Graduate Quantity Surveyor](<https://apply.workable.com/j/3F1DD50089>) | Blyth, United Kingdom |
 | 2026-12-19 11:18 | Winthrop Technologies | [Winthrop Technologies: Engineering Internship Programme 2027](<https://apply.workable.com/j/AF785F4768>) | Blyth, United Kingdom |
@@ -223,7 +241,6 @@
 | 2026-12-15 13:48 | Keyrock | [DeFi Quant Trader Intern (Credit) - London](<https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03>) | London |
 | 2026-12-15 13:48 | Keyrock | [Innovation Quant Developer Intern (DeFi/Corporate Development) - London](<https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd>) | London |
 | 2026-12-15 13:48 | Keyrock | [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](<https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1>) | London |
-| 2026-12-15 13:48 | Marshall Wace | [Software/Infrastructure Graduate - 2027 - London](<https://job-boards.greenhouse.io/mw-tech-grad/jobs/8645263002>) | London |
 | 2026-12-15 13:48 | Marshall Wace | [Tax Graduate](<https://job-boards.greenhouse.io/mw-tech-grad/jobs/8982564002>) | London |
 | 2026-12-15 13:48 | Marshall Wace | [Technology Intern - London - 2027](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8598324002>) | London |
 | 2026-12-15 13:48 | Marshall Wace | [Quant Research Intern - London - 2027](<https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002>) | London |
@@ -379,4 +396,4 @@
 | 2026-12-15 13:48 | Woozle Research | [Web Survey Associate, Equity Research](<https://apply.workable.com/j/58FAD156AC>) | Glasgow, United Kingdom |
 | 2026-12-15 13:48 | Zaizi | [Business Analyst](<https://apply.workable.com/j/6A66BCF91F>) | London, United Kingdom |
 
-[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 20 partial · 89 unavailable
+[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 25 partial · 82 unavailable

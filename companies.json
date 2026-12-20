@@ -8046,5 +8046,27 @@
     "checked": "2026-12-19",
     "addedAt": "2026-12-19T11:17:37Z",
     "evidence": "https://job-boards.greenhouse.io/lucanetgroup/jobs/5010877101"
+  },
+  {
+    "id": "hilo-by-aktiia",
+    "name": "Hilo By Aktiia",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/hilobyaktiia",
+    "roles": "Junior Medical Scientific Writer (m/f/d)",
+    "checked": "2026-12-20",
+    "addedAt": "2026-12-20T11:27:44Z",
+    "evidence": "https://apply.workable.com/j/A6BFDE2333"
+  },
+  {
+    "id": "mthree",
+    "name": "mthree",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/mthreerecruitingportal",
+    "roles": "Junior Data Engineer – London, Glasgow",
+    "checked": "2026-12-20",
+    "addedAt": "2026-12-20T11:27:44Z",
+    "evidence": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732462006"
   }
 ]
