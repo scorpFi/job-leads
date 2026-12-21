@@ -8068,5 +8068,16 @@
     "checked": "2026-12-20",
     "addedAt": "2026-12-20T11:27:44Z",
     "evidence": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732462006"
+  },
+  {
+    "id": "real-chemistry",
+    "name": "Real Chemistry",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/realchemistry",
+    "roles": "Account Associate - Medical Communications",
+    "checked": "2026-12-21",
+    "addedAt": "2026-12-21T13:55:25Z",
+    "evidence": "https://job-boards.greenhouse.io/realchemistry/jobs/5512382008"
   }
 ]
