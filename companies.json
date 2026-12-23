@@ -8101,5 +8101,38 @@
     "checked": "2026-12-22",
     "addedAt": "2026-12-22T13:17:04Z",
     "evidence": "https://job-boards.greenhouse.io/zoominfo/jobs/8986753002"
+  },
+  {
+    "id": "allwyn-uk",
+    "name": "Allwyn UK",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/allwynuk",
+    "roles": "Associate Security Architect - 9 Months FTC",
+    "checked": "2026-12-23",
+    "addedAt": "2026-12-23T12:56:37Z",
+    "evidence": "https://apply.workable.com/j/8F4E0C5FC2"
+  },
+  {
+    "id": "abm-uk",
+    "name": "ABM UK",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/abm-careers",
+    "roles": "Business Systems Analyst",
+    "checked": "2026-12-23",
+    "addedAt": "2026-12-23T12:56:37Z",
+    "evidence": "https://apply.workable.com/j/5B109BF563"
+  },
+  {
+    "id": "alpha-fmc-uk",
+    "name": "Alpha FMC - UK",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/alphafmc",
+    "roles": "UK - BusOps - Junior IT Support Engineer",
+    "checked": "2026-12-23",
+    "addedAt": "2026-12-23T12:56:37Z",
+    "evidence": "https://job-boards.greenhouse.io/alphafmc/jobs/7859436002"
   }
 ]
