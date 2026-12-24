@@ -8134,5 +8134,27 @@
     "checked": "2026-12-23",
     "addedAt": "2026-12-23T12:56:37Z",
     "evidence": "https://job-boards.greenhouse.io/alphafmc/jobs/7859436002"
+  },
+  {
+    "id": "british-ecological-society",
+    "name": "British Ecological Society",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/britishecologicalsociety",
+    "roles": "Associate Editor Mentee - Functional Ecology",
+    "checked": "2026-12-24",
+    "addedAt": "2026-12-24T13:00:52Z",
+    "evidence": "https://apply.workable.com/j/0339BE0A14"
+  },
+  {
+    "id": "ben",
+    "name": "Ben",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/Ben",
+    "roles": "Marketing Assistant",
+    "checked": "2026-12-24",
+    "addedAt": "2026-12-24T13:00:52Z",
+    "evidence": "https://jobs.ashbyhq.com/Ben/47ef3f50-ff72-4108-bc47-43e81bd1f1d0"
   }
 ]
