@@ -8156,5 +8156,27 @@
     "checked": "2026-12-24",
     "addedAt": "2026-12-24T13:00:52Z",
     "evidence": "https://jobs.ashbyhq.com/Ben/47ef3f50-ff72-4108-bc47-43e81bd1f1d0"
+  },
+  {
+    "id": "wayve",
+    "name": "Wayve",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/wayve",
+    "roles": "Intern, FORGE",
+    "checked": "2026-12-26",
+    "addedAt": "2026-12-26T12:13:03Z",
+    "evidence": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1"
+  },
+  {
+    "id": "wise-technical-ltd",
+    "name": "Wise Technical Ltd",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/wisetechltd",
+    "roles": "Junior Controls Engineer",
+    "checked": "2026-12-26",
+    "addedAt": "2026-12-26T12:13:03Z",
+    "evidence": "https://apply.workable.com/j/831B78CDC0"
   }
 ]
