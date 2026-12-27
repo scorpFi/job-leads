@@ -1,21 +1,18 @@
 # UK job leads
 
-**Updated 2026-12-26 12:14 UTC** · 386 leads · 260 of 336 configured employers reached
+**Updated 2026-12-27 12:28 UTC** · 386 leads · 270 of 338 configured employers reached
 
 > Leads may be wrong or expired. Check the employer’s website. Added shows when a lead entered this list.
 
 | Added (UTC) | Employer | Role | Location |
 | --- | --- | --- | --- |
-| 2026-12-26 12:14 | Lloyds Banking Group | [Audit Practitioner Apprenticeship - Bristol](<https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Bristol/Audit-Practitioner-Apprenticeship---Bristol_164874>) | Bristol |
-| 2026-12-26 12:14 | M&#38;G | [Life Investment Office Internship (London)](<https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Life-Investment-Office-Internship--London-_R21007>) | London |
+| 2026-12-27 12:28 | Online Education Services | [Junior Student Recruitment Advisor](<https://apply.workable.com/j/403F20C738>) | Birmingham, United Kingdom |
+| 2026-12-27 12:28 | Trustpilot | [Assistant Company Secretary](<https://job-boards.greenhouse.io/trustpilot/jobs/8437670>) | Edinburgh; London |
 | 2026-12-26 12:14 | Wayve | [Intern, FORGE](<https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1>) | London, United Kingdom |
-| 2026-12-26 12:14 | PJT Partners | [Administrative Assistant (Float)](<https://pjtpartners.wd1.myworkdayjobs.com/Careers/job/London/Administrative-Assistant--Float-_R0003562>) | London |
-| 2026-12-26 12:14 | PJT Partners | [Analyst - Park Hill Real Estate Project Management](<https://pjtpartners.wd1.myworkdayjobs.com/Careers/job/London/Analyst---Park-Hill-Real-Estate-Project-Management_R0003617>) | London |
-| 2026-12-26 12:14 | PJT Partners | [Associate - PJT Park Hill (Private Capital Solutions)](<https://pjtpartners.wd1.myworkdayjobs.com/Careers/job/London/Associate---PJT-Park-Hill--Private-Capital-Solutions-_R0003602>) | London |
-| 2026-12-26 12:14 | PJT Partners | [Associate - Strategic Advisory (Media and Technology)](<https://pjtpartners.wd1.myworkdayjobs.com/Careers/job/London/Associate---Strategic-Advisory--TMT-_R0003135>) | London |
-| 2026-12-26 12:14 | PJT Partners | [Associate - Strategic Advisory (UK Coverage)](<https://pjtpartners.wd1.myworkdayjobs.com/Careers/job/London/Associate---Strategic-Advisory--UK-Coverage-_R0002999>) | London |
 | 2026-12-26 12:14 | Wise Technical Ltd | [Junior Controls Engineer](<https://apply.workable.com/j/831B78CDC0>) | Sipson, United Kingdom |
 | 2026-12-25 12:54 | Point72 | [Quantitative Researcher Intern](<https://boards.greenhouse.io/point72/jobs/8999284002>) | London, Paris, Hong Kong |
+| 2026-12-25 12:54 | S&#38;P Global | [Summer Intern - Client Analytics and Insights &#124; Totem](<https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1>) | London, UK |
+| 2026-12-25 12:54 | S&#38;P Global | [Summer Intern - Equity Research, EMEA Dividend Forecasting](<https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/London-UK/Summer-Intern---Equity-Research--EMEA-Dividend-Forecasting_333899>) | London, UK |
 | 2026-12-25 12:54 | Birdie | [Revenue Operations Associate](<https://jobs.ashbyhq.com/birdie/4bf40c85-a997-44b0-92e0-4b1079c9d5e5>) | London |
 | 2026-12-25 12:54 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000166248139>) | Aberdeen, United Kingdom |
 | 2026-12-24 13:02 | Ben | [Marketing Assistant](<https://jobs.ashbyhq.com/Ben/47ef3f50-ff72-4108-bc47-43e81bd1f1d0>) | London |
@@ -28,6 +25,8 @@
 | 2026-12-24 13:02 | Motorway | [Workforce Planning Analyst](<https://jobs.ashbyhq.com/motorway/21448504-787e-4f39-87b9-7d4e36d82cfe>) | Brighton |
 | 2026-12-24 13:02 | Shawbrook | [SME Policy and Credit Risk Analyst](<https://jobs.smartrecruiters.com/Shawbrook/744000168874614>) | London, England, United Kingdom |
 | 2026-12-24 13:02 | TP ICAP | [Accounts Receivable Analyst - 6 Month FTC](<https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Accounts-Receivable-Analyst---6-Month-FTC_R6161>) | Belfast |
+| 2026-12-23 12:57 | Houlihan Lokey | [Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London](<https://hl.wd1.myworkdayjobs.com/Campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864>) | London, UK |
+| 2026-12-23 12:57 | Houlihan Lokey | [Off-Cycle Intern, Financial and Valuation Advisory - London](<https://hl.wd1.myworkdayjobs.com/Campus/job/London-UK/Off-Cycle-Intern--Financial-and-Valuation-Advisory---London_R3577>) | London, UK |
 | 2026-12-23 12:57 | Roland Berger | [Junior Consultant Summer Internship 2027](<https://jobs.smartrecruiters.com/RolandBerger/744000154944720>) | London, England, United Kingdom |
 | 2026-12-23 12:57 | ABM UK | [Business Systems Analyst](<https://apply.workable.com/j/5B109BF563>) | Hounslow, United Kingdom |
 | 2026-12-23 12:57 | ABM UK | [Performance Data Analyst](<https://apply.workable.com/j/B6524A2B71>) | Glasgow, United Kingdom |
@@ -57,7 +56,6 @@
 | 2026-12-22 13:18 | Version 1 | [Onsite Deskside Support Analyst- SC Cleared](<https://jobs.smartrecruiters.com/Version1/744000168276655>) | London, Manchester, England, United Kingdom |
 | 2026-12-22 13:18 | William Blair | [London Investment Banking Summer Analyst, Debt Advisory](<https://job-boards.greenhouse.io/williamblair/jobs/5331089007>) | EMEA; London, England |
 | 2026-12-22 13:18 | Wise | [Sales Associate / Coordinator - French speaker](<https://jobs.smartrecruiters.com/Wise/744000168502894>) | London, United Kingdom |
-| 2026-12-21 13:56 | Financial Times | [FT Operations Intern (6 month, starting January 2027)](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5083242101>) | United Kingdom |
 | 2026-12-21 13:56 | Cera Care | [Care Assistant - Northamptonshire](<https://jobs.smartrecruiters.com/CeraCare/744000168224650>) | Kettering, England, United Kingdom |
 | 2026-12-21 13:56 | Monzo | [Credit Analyst, Business Borrowing](<https://job-boards.greenhouse.io/monzo/jobs/8098919>) | London; Remote (UK) |
 | 2026-12-21 13:56 | Real Chemistry | [Account Associate - Medical Communications](<https://job-boards.greenhouse.io/realchemistry/jobs/5512382008>) | London - UK; Manchester - UK |
@@ -125,6 +123,7 @@
 | 2026-12-17 12:11 | Financial Times | [Translator - News Analyst (Part-Time)](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5078411101>) | London |
 | 2026-12-17 12:11 | Jaded London | [Customer Care Assistant](<https://apply.workable.com/j/211DF633BF>) | London, United Kingdom |
 | 2026-12-17 12:11 | Jaded London | [Wholesale Account Assistant](<https://apply.workable.com/j/CE03E976B2>) | London, United Kingdom |
+| 2026-12-17 12:11 | Patrizia | [Associate, Infrastructure - Credit team (m/f/d)](<https://patrizia.wd502.myworkdayjobs.com/PATRIZIA/job/London-United-Kingdom/Associate--Infrastructure---Credit-team--m-f-d-_R2378>) | London, United Kingdom |
 | 2026-12-17 12:11 | Seccl (Octopus Group's API Custodian &#38; WealthTech) | [Customer success analyst](<https://jobs.ashbyhq.com/seccl/d318d4dd-eb26-4b41-a43e-42806dcffa39>) | London |
 | 2026-12-16 16:33 | AlixPartners | [Eight Week MBA Internship - London 2027](<https://job-boards.greenhouse.io/alixpartners/jobs/8226901003>) | London |
 | 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Trainee Logistics and Cost Estimation Engineer](<https://apply.workable.com/j/58249E1B55>) | Market Deeping, United Kingdom |
@@ -140,6 +139,7 @@
 | 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Junior Systems Engineer](<https://apply.workable.com/j/CDC5DD4425>) | Whiteley, United Kingdom |
 | 2026-12-16 16:33 | Investa | [Risk and Controls Operations Associate](<https://jobs.ashbyhq.com/investa/deeda3b9-567e-47cf-a884-7b7c3ef4c3e7>) | London |
 | 2026-12-16 16:33 | IRIS Software Group | [3rd Line Customer Services Analyst](<https://jobs.ashbyhq.com/irissoftwaregroup/5d7efd72-b2c2-436d-b540-d1fcd7dbcc0b>) | IRIS Remote, UK |
+| 2026-12-16 16:33 | LGT Capital Partners | [Business Analyst – Private Markets Platform](<https://lgtcp.wd502.myworkdayjobs.com/lgtcpcurrentvacancies/job/London-United-Kingdom/Junior-Business-Analyst---Private-Markets-Platform_JR2018>) | London, United Kingdom |
 | 2026-12-16 16:33 | Metaview | [Executive Assistant](<https://jobs.ashbyhq.com/metaview/360a815a-6878-4b0c-9ee6-44684b45311e>) | London |
 | 2026-12-16 16:33 | Metaview | [Sales Operations Analyst](<https://jobs.ashbyhq.com/metaview/56279202-dc5c-4332-b3fd-c9d97b752b01>) | London |
 | 2026-12-16 16:33 | Metaview | [Engagement Associate](<https://jobs.ashbyhq.com/metaview/8e857bb1-bc1b-4b55-b894-df07d273284f>) | London |
@@ -393,4 +393,4 @@
 | 2026-12-15 13:48 | Woozle Research | [Web Survey Associate, Equity Research](<https://apply.workable.com/j/58FAD156AC>) | Glasgow, United Kingdom |
 | 2026-12-15 13:48 | Zaizi | [Business Analyst](<https://apply.workable.com/j/6A66BCF91F>) | London, United Kingdom |
 
-[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 26 partial · 85 unavailable
+[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 31 partial · 77 unavailable

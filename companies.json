@@ -8178,5 +8178,27 @@
     "checked": "2026-12-26",
     "addedAt": "2026-12-26T12:13:03Z",
     "evidence": "https://apply.workable.com/j/831B78CDC0"
+  },
+  {
+    "id": "online-education-services",
+    "name": "Online Education Services",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/oes",
+    "roles": "Junior Student Recruitment Advisor",
+    "checked": "2026-12-27",
+    "addedAt": "2026-12-27T12:26:56Z",
+    "evidence": "https://apply.workable.com/j/403F20C738"
+  },
+  {
+    "id": "trustpilot",
+    "name": "Trustpilot",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/trustpilot",
+    "roles": "Assistant Company Secretary",
+    "checked": "2026-12-27",
+    "addedAt": "2026-12-27T12:26:56Z",
+    "evidence": "https://job-boards.greenhouse.io/trustpilot/jobs/8437670"
   }
 ]
