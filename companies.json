@@ -8200,5 +8200,38 @@
     "checked": "2026-12-27",
     "addedAt": "2026-12-27T12:26:56Z",
     "evidence": "https://job-boards.greenhouse.io/trustpilot/jobs/8437670"
+  },
+  {
+    "id": "freedom-leisure",
+    "name": "Freedom Leisure",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/freedom-leisure",
+    "roles": "Assistant Swim Teacher (Level 1) - Part Time - Ringwood Health & Leisure",
+    "checked": "2026-12-28",
+    "addedAt": "2026-12-28T15:15:57Z",
+    "evidence": "https://apply.workable.com/j/04442F55D2"
+  },
+  {
+    "id": "flosum",
+    "name": "Flosum",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/flosum",
+    "roles": "SaaS Revenue & Financial Analyst - Flosum (UK)",
+    "checked": "2026-12-28",
+    "addedAt": "2026-12-28T15:15:57Z",
+    "evidence": "https://apply.workable.com/j/068941F6C9"
+  },
+  {
+    "id": "flooid",
+    "name": "Flooid",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/flooid",
+    "roles": "Service Desk Analyst",
+    "checked": "2026-12-28",
+    "addedAt": "2026-12-28T15:15:57Z",
+    "evidence": "https://apply.workable.com/j/44CCFFAEEF"
   }
 ]
