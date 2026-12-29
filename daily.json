@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-28T15:17:04Z",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T14:21:35Z",
   "feeds": [
     {
       "company": "4c-associates",
       "type": "teamtailor",
       "slug": "4cassociates",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 11,
       "jobs": []
     },
@@ -16,7 +16,7 @@
       "type": "smartrecruiters",
       "slug": "Accenture1",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": []
     },
@@ -33,8 +33,8 @@
       "type": "ashby",
       "slug": "accurx",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 7,
+      "lastSuccess": "2026-12-29",
+      "sampled": 6,
       "jobs": []
     },
     {
@@ -50,8 +50,8 @@
       "type": "greenhouse",
       "slug": "adyen",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 196,
+      "lastSuccess": "2026-12-29",
+      "sampled": 193,
       "jobs": []
     },
     {
@@ -59,7 +59,7 @@
       "type": "greenhouse",
       "slug": "agilisys",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 1,
       "jobs": []
     },
@@ -76,7 +76,7 @@
       "type": "ashby",
       "slug": "airbyte",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 8,
       "jobs": []
     },
@@ -85,8 +85,8 @@
       "type": "smartrecruiters",
       "slug": "AJBell1",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 32,
+      "lastSuccess": "2026-12-29",
+      "sampled": 33,
       "jobs": [
         {
           "title": "Assistant Company Secretary",
@@ -137,17 +137,16 @@
       "type": "greenhouse",
       "slug": "akunacapital",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 31,
+      "lastSuccess": "2026-12-29",
+      "sampled": 32,
       "jobs": []
     },
     {
       "company": "alation",
       "type": "workday",
       "slug": "alation/wd503/ExternalSite",
-      "status": "ok",
+      "status": "unavailable",
       "lastSuccess": "2026-12-28",
-      "sampled": 10,
       "jobs": []
     },
     {
@@ -155,7 +154,7 @@
       "type": "greenhouse",
       "slug": "alixpartners",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 148,
       "jobs": [
         {
@@ -172,7 +171,7 @@
       "type": "greenhouse",
       "slug": "alloy",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 28,
       "jobs": []
     },
@@ -181,7 +180,7 @@
       "type": "workday",
       "slug": "alteryx/wd108/AlteryxCareers",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": []
     },
@@ -190,7 +189,7 @@
       "type": "smartrecruiters",
       "slug": "AnalysysMason1",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 47,
       "jobs": [
         {
@@ -222,7 +221,7 @@
       "type": "workable",
       "slug": "arbor-education-3",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 10,
       "jobs": []
     },
@@ -231,7 +230,7 @@
       "type": "greenhouse",
       "slug": "artefact",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 82,
       "jobs": []
     },
@@ -240,7 +239,7 @@
       "type": "ashby",
       "slug": "artisan",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": []
     },
@@ -257,7 +256,7 @@
       "type": "smartrecruiters",
       "slug": "ASOS",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 54,
       "jobs": [
         {
@@ -330,7 +329,7 @@
       "type": "ashby",
       "slug": "atlan",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -339,7 +338,7 @@
       "type": "greenhouse",
       "slug": "autogenai",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 0,
       "jobs": []
     },
@@ -388,7 +387,7 @@
       "type": "greenhouse",
       "slug": "b2c2",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 5,
       "jobs": []
     },
@@ -405,7 +404,7 @@
       "type": "recruitee",
       "slug": "barkerscommercialconsultancy",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 0,
       "jobs": []
     },
@@ -414,7 +413,7 @@
       "type": "greenhouse",
       "slug": "baringa",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 98,
       "jobs": []
     },
@@ -422,9 +421,8 @@
       "company": "barings",
       "type": "workday",
       "slug": "barings/wd1/Barings",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-28",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -432,7 +430,7 @@
       "type": "ashby",
       "slug": "basis-ai",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 44,
       "jobs": []
     },
@@ -449,7 +447,7 @@
       "type": "greenhouse",
       "slug": "bearingpoint",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 14,
       "jobs": []
     },
@@ -458,8 +456,8 @@
       "type": "greenhouse",
       "slug": "binance",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 242,
+      "lastSuccess": "2026-12-29",
+      "sampled": 243,
       "jobs": []
     },
     {
@@ -467,7 +465,7 @@
       "type": "lever",
       "slug": "binance",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": []
     },
@@ -476,7 +474,7 @@
       "type": "smartrecruiters",
       "slug": "binance",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": []
     },
@@ -485,7 +483,7 @@
       "type": "ashby",
       "slug": "birdie",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": [
         {
@@ -510,7 +508,7 @@
       "type": "workable",
       "slug": "biztory",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": []
     },
@@ -519,7 +517,7 @@
       "type": "workday",
       "slug": "blackline/wd108/BlackLineCareers",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": []
     },
@@ -565,7 +563,7 @@
       "type": "smartrecruiters",
       "slug": "Blackstone1",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": []
     },
@@ -640,7 +638,7 @@
       "type": "greenhouse",
       "slug": "blenheimchalcot",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 14,
       "jobs": [
         {
@@ -706,7 +704,7 @@
       "type": "ashby",
       "slug": "blocktech",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 15,
       "jobs": []
     },
@@ -715,7 +713,7 @@
       "type": "workable",
       "slug": "blueground",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": []
     },
@@ -724,7 +722,7 @@
       "type": "ashby",
       "slug": "buffer",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": []
     },
@@ -733,7 +731,7 @@
       "type": "ashby",
       "slug": "campfire",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 41,
       "jobs": []
     },
@@ -742,7 +740,7 @@
       "type": "workday",
       "slug": "cgf/wd10/CG",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": []
     },
@@ -751,7 +749,7 @@
       "type": "greenhouse",
       "slug": "canonical",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 319,
       "jobs": [
         {
@@ -775,8 +773,8 @@
       "type": "greenhouse",
       "slug": "capco",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 655,
+      "lastSuccess": "2026-12-29",
+      "sampled": 656,
       "jobs": [
         {
           "title": "Business Analyst, Capital Markets - Glasgow",
@@ -792,8 +790,8 @@
       "type": "workable",
       "slug": "capgemini-insurance",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 426,
+      "lastSuccess": "2026-12-29",
+      "sampled": 432,
       "jobs": []
     },
     {
@@ -817,7 +815,7 @@
       "type": "workday",
       "slug": "capitalone/wd12/Capital_One",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": []
     },
@@ -826,7 +824,7 @@
       "type": "workable",
       "slug": "carnallfarrar",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 14,
       "jobs": [
         {
@@ -850,9 +848,8 @@
       "company": "causalens",
       "type": "recruitee",
       "slug": "causalens",
-      "status": "ok",
+      "status": "unavailable",
       "lastSuccess": "2026-12-28",
-      "sampled": 1,
       "jobs": []
     },
     {
@@ -860,7 +857,7 @@
       "type": "greenhouse",
       "slug": "celonis",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 254,
       "jobs": []
     },
@@ -869,44 +866,9 @@
       "type": "smartrecruiters",
       "slug": "CeraCare",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 100,
       "jobs": [
-        {
-          "title": "Care Assistant",
-          "location": "Aberdeen, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000166248139",
-          "firstSeen": "2026-12-25",
-          "addedAt": "2026-12-25T12:54:57Z"
-        },
-        {
-          "title": "Care Assistant - Extra Care - Mill View",
-          "location": "Mill View, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000166294859",
-          "firstSeen": "2026-12-24",
-          "addedAt": "2026-12-24T13:02:07Z"
-        },
-        {
-          "title": "Care Assistant - Extra Care",
-          "location": "Ashford, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000167288514",
-          "firstSeen": "2026-12-16",
-          "addedAt": "2026-12-16T16:33:58Z"
-        },
-        {
-          "title": "Care Assistant - Extra Care - Waking Nights",
-          "location": "Ashford, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000167288779",
-          "firstSeen": "2026-12-16",
-          "addedAt": "2026-12-16T16:33:58Z"
-        },
-        {
-          "title": "Care Assistant - Weekends Only",
-          "location": "Caldicot, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000167423080",
-          "firstSeen": "2026-12-16",
-          "addedAt": "2026-12-16T16:33:58Z"
-        },
         {
           "title": "Care Assistant",
           "location": "Milton Keynes, United Kingdom",
@@ -957,20 +919,6 @@
           "addedAt": "2026-12-17T12:11:55Z"
         },
         {
-          "title": "Care Assistant",
-          "location": "Huntingdon, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000167643840",
-          "firstSeen": "2026-12-17",
-          "addedAt": "2026-12-17T12:11:55Z"
-        },
-        {
-          "title": "Female Care Assistant",
-          "location": "Bury, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000167643931",
-          "firstSeen": "2026-12-17",
-          "addedAt": "2026-12-17T12:11:55Z"
-        },
-        {
           "title": "Care Assistant - Waking Nights",
           "location": "Rotherham, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000167643945",
@@ -1002,27 +950,6 @@
           "title": "Female Care Assistant",
           "location": "Manchester, United Kingdom",
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000167644743",
-          "firstSeen": "2026-12-17",
-          "addedAt": "2026-12-17T12:11:55Z"
-        },
-        {
-          "title": "Care Assistant",
-          "location": "Wythenshawe, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000167644789",
-          "firstSeen": "2026-12-17",
-          "addedAt": "2026-12-17T12:11:55Z"
-        },
-        {
-          "title": "Care Assistant - Evenings and Weekends",
-          "location": "Wythenshawe, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000167644819",
-          "firstSeen": "2026-12-17",
-          "addedAt": "2026-12-17T12:11:55Z"
-        },
-        {
-          "title": "Female Care Assistant - Evenings",
-          "location": "Rochdale, United Kingdom",
-          "url": "https://jobs.smartrecruiters.com/CeraCare/744000167644899",
           "firstSeen": "2026-12-17",
           "addedAt": "2026-12-17T12:11:55Z"
         },
@@ -1158,6 +1085,20 @@
           "url": "https://jobs.smartrecruiters.com/CeraCare/744000168720959",
           "firstSeen": "2026-12-23",
           "addedAt": "2026-12-23T12:57:45Z"
+        },
+        {
+          "title": "Assistant Management Accountant",
+          "location": "Colchester, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000169227107",
+          "firstSeen": "2026-12-29",
+          "addedAt": "2026-12-29T14:21:35Z"
+        },
+        {
+          "title": "DCP Finance Assistant",
+          "location": "Colchester, United Kingdom",
+          "url": "https://jobs.smartrecruiters.com/CeraCare/744000169227728",
+          "firstSeen": "2026-12-29",
+          "addedAt": "2026-12-29T14:21:35Z"
         }
       ]
     },
@@ -1166,7 +1107,7 @@
       "type": "ashby",
       "slug": "chainalysis-careers",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 52,
       "jobs": []
     },
@@ -1175,7 +1116,7 @@
       "type": "greenhouse",
       "slug": "charlesriverassociates",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 90,
       "jobs": [
         {
@@ -1206,7 +1147,7 @@
       "type": "smartrecruiters",
       "slug": "chathamfinancial",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 5,
       "jobs": []
     },
@@ -1215,7 +1156,7 @@
       "type": "workday",
       "slug": "chathamfinancial/wd501/ChathamFinancial",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": [
         {
@@ -1247,8 +1188,8 @@
       "type": "ashby",
       "slug": "checkout.com",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 137,
+      "lastSuccess": "2026-12-29",
+      "sampled": 138,
       "jobs": [
         {
           "title": "Associate, Deal Management",
@@ -1278,7 +1219,7 @@
       "type": "greenhouse",
       "slug": "chicagotradingcampus",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": []
     },
@@ -1287,7 +1228,7 @@
       "type": "smartrecruiters",
       "slug": "Chubb2",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": []
     },
@@ -1304,7 +1245,7 @@
       "type": "greenhouse",
       "slug": "clearstreet",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 28,
       "jobs": []
     },
@@ -1313,7 +1254,7 @@
       "type": "ashby",
       "slug": "clearbank",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 9,
       "jobs": [
         {
@@ -1330,8 +1271,8 @@
       "type": "ashby",
       "slug": "clickhouse",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 229,
+      "lastSuccess": "2026-12-29",
+      "sampled": 230,
       "jobs": []
     },
     {
@@ -1339,8 +1280,8 @@
       "type": "greenhouse",
       "slug": "collibra",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 20,
+      "lastSuccess": "2026-12-29",
+      "sampled": 19,
       "jobs": []
     },
     {
@@ -1348,7 +1289,7 @@
       "type": "smartrecruiters",
       "slug": "Colliers1",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 100,
       "jobs": []
     },
@@ -1365,7 +1306,7 @@
       "type": "greenhouse",
       "slug": "complyadvantage",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 21,
       "jobs": []
     },
@@ -1374,8 +1315,8 @@
       "type": "workable",
       "slug": "control-risks-6",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 143,
+      "lastSuccess": "2026-12-29",
+      "sampled": 145,
       "jobs": [
         {
           "title": "FP&A Analyst",
@@ -1447,7 +1388,7 @@
       "type": "workday",
       "slug": "cppib/wd10/cppinvestments",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": [
         {
@@ -1464,7 +1405,7 @@
       "type": "ashby",
       "slug": "credal",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -1473,8 +1414,8 @@
       "type": "teamtailor",
       "slug": "crystalintelligence",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 11,
+      "lastSuccess": "2026-12-29",
+      "sampled": 10,
       "jobs": []
     },
     {
@@ -1490,8 +1431,8 @@
       "type": "ashby",
       "slug": "datasnipper",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 23,
+      "lastSuccess": "2026-12-29",
+      "sampled": 22,
       "jobs": []
     },
     {
@@ -1499,7 +1440,7 @@
       "type": "workable",
       "slug": "dcadvisory",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": []
     },
@@ -1508,7 +1449,7 @@
       "type": "workable",
       "slug": "debenhamsgroup",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": [
         {
@@ -1532,7 +1473,7 @@
       "type": "ashby",
       "slug": "deliveroo",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 10,
       "jobs": [
         {
@@ -1570,7 +1511,7 @@
       "type": "greenhouse",
       "slug": "deliveroo",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 179,
       "jobs": [
         {
@@ -1615,7 +1556,7 @@
       "type": "smartrecruiters",
       "slug": "deloitte6",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 100,
       "jobs": []
     },
@@ -1632,7 +1573,7 @@
       "type": "teamtailor",
       "slug": "dexters",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 17,
       "jobs": []
     },
@@ -1649,7 +1590,7 @@
       "type": "teamtailor",
       "slug": "doccla-1743410889",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": []
     },
@@ -1658,7 +1599,7 @@
       "type": "workable",
       "slug": "docyt",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": []
     },
@@ -1667,7 +1608,7 @@
       "type": "ashby",
       "slug": "drata",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 7,
       "jobs": []
     },
@@ -1676,7 +1617,7 @@
       "type": "greenhouse",
       "slug": "drweng",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 138,
       "jobs": [
         {
@@ -1742,7 +1683,7 @@
       "type": "ashby",
       "slug": "dualentry",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 63,
       "jobs": []
     },
@@ -1751,7 +1692,7 @@
       "type": "greenhouse",
       "slug": "duco",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 7,
       "jobs": []
     },
@@ -1760,8 +1701,8 @@
       "type": "lever",
       "slug": "dnb",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 81,
+      "lastSuccess": "2026-12-29",
+      "sampled": 79,
       "jobs": []
     },
     {
@@ -1769,7 +1710,7 @@
       "type": "ashby",
       "slug": "dust",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 29,
       "jobs": []
     },
@@ -1778,7 +1719,7 @@
       "type": "greenhouse",
       "slug": "dvtrading",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 57,
       "jobs": [
         {
@@ -1838,7 +1779,7 @@
       "type": "lever-eu",
       "slug": "efficioconsulting",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 35,
       "jobs": []
     },
@@ -1847,7 +1788,7 @@
       "type": "ashby",
       "slug": "elliptic",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 21,
       "jobs": []
     },
@@ -1864,7 +1805,7 @@
       "type": "smartrecruiters",
       "slug": "EvelynPartners",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 25,
       "jobs": []
     },
@@ -1873,8 +1814,8 @@
       "type": "teamtailor",
       "slug": "ardonaghadvisory",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 88,
+      "lastSuccess": "2026-12-29",
+      "sampled": 85,
       "jobs": []
     },
     {
@@ -1882,8 +1823,8 @@
       "type": "greenhouse",
       "slug": "exiger",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 51,
+      "lastSuccess": "2026-12-29",
+      "sampled": 47,
       "jobs": []
     },
     {
@@ -1891,7 +1832,7 @@
       "type": "greenhouse",
       "slug": "exoduspoint",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": []
     },
@@ -1900,7 +1841,7 @@
       "type": "smartrecruiters",
       "slug": "experian",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 100,
       "jobs": []
     },
@@ -1909,7 +1850,7 @@
       "type": "workday",
       "slug": "factset/wd108/FactSetCareers",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": [
         {
@@ -1926,7 +1867,7 @@
       "type": "ashby",
       "slug": "faculty",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 103,
       "jobs": [
         {
@@ -1957,8 +1898,8 @@
       "type": "ashby",
       "slug": "fieldguide",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 30,
+      "lastSuccess": "2026-12-29",
+      "sampled": 31,
       "jobs": []
     },
     {
@@ -1974,8 +1915,8 @@
       "type": "greenhouse",
       "slug": "financialtimes33",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 41,
+      "lastSuccess": "2026-12-29",
+      "sampled": 37,
       "jobs": [
         {
           "title": "Paul McClean Graduate Trainee Programme",
@@ -2028,7 +1969,7 @@
       "type": "greenhouse",
       "slug": "fiveringsllc",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 22,
       "jobs": []
     },
@@ -2037,7 +1978,7 @@
       "type": "greenhouse",
       "slug": "fivetran",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 170,
       "jobs": []
     },
@@ -2046,7 +1987,7 @@
       "type": "ashby",
       "slug": "flagstone",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 12,
       "jobs": []
     },
@@ -2055,8 +1996,8 @@
       "type": "lever",
       "slug": "floqast",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 44,
+      "lastSuccess": "2026-12-29",
+      "sampled": 41,
       "jobs": []
     },
     {
@@ -2064,7 +2005,7 @@
       "type": "recruitee",
       "slug": "florence",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 172,
       "jobs": []
     },
@@ -2073,7 +2014,7 @@
       "type": "greenhouse",
       "slug": "flowtraders",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 42,
       "jobs": []
     },
@@ -2098,7 +2039,7 @@
       "type": "greenhouse",
       "slug": "fourthline",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": []
     },
@@ -2115,7 +2056,7 @@
       "type": "workday",
       "slug": "fticonsulting/wd108/FTIConsultingCareers",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": []
     },
@@ -2140,7 +2081,7 @@
       "type": "greenhouse",
       "slug": "gacampus",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 5,
       "jobs": []
     },
@@ -2149,7 +2090,7 @@
       "type": "greenhouse",
       "slug": "generalatlantic",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 13,
       "jobs": [
         {
@@ -2180,7 +2121,7 @@
       "type": "greenhouse",
       "slug": "gitlab",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 244,
       "jobs": [
         {
@@ -2197,7 +2138,7 @@
       "type": "greenhouse",
       "slug": "glencoreuk",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": [
         {
@@ -2221,7 +2162,7 @@
       "type": "smartrecruiters",
       "slug": "GlobalData1",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": []
     },
@@ -2230,7 +2171,7 @@
       "type": "greenhouse",
       "slug": "gocardless",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 26,
       "jobs": []
     },
@@ -2239,7 +2180,7 @@
       "type": "smartrecruiters",
       "slug": "GoldmanSachs2",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": []
     },
@@ -2255,8 +2196,9 @@
       "company": "greystar",
       "type": "workday",
       "slug": "greystar/wd1/External",
-      "status": "unavailable",
-      "lastSuccess": "2026-12-27",
+      "status": "partial",
+      "lastSuccess": "2026-12-29",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -2264,20 +2206,13 @@
       "type": "workday",
       "slug": "greystar/wd1/International_Career_Site",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": [
         {
           "title": "Customer Service Associate",
           "location": "Chapter London Bridge, London, UK",
           "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-London-Bridge-London-UK/Customer-Service-Associate_R1226_0208339",
-          "firstSeen": "2026-12-15",
-          "addedAt": "2026-12-15T14:09:57Z"
-        },
-        {
-          "title": "Customer Service Associate - PT (20 Hrs.)",
-          "location": "Chapter White City, London, UK",
-          "url": "https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-White-City-London-UK/Customer-Service-Associate---PT--20-Hrs-_R1226_0208440",
           "firstSeen": "2026-12-15",
           "addedAt": "2026-12-15T14:09:57Z"
         },
@@ -2317,7 +2252,7 @@
       "type": "greenhouse",
       "slug": "gsrmarkets",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 8,
       "jobs": []
     },
@@ -2334,7 +2269,7 @@
       "type": "ashby",
       "slug": "gumloop",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 9,
       "jobs": []
     },
@@ -2343,7 +2278,7 @@
       "type": "greenhouse",
       "slug": "globalwebindex",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 25,
       "jobs": []
     },
@@ -2352,7 +2287,7 @@
       "type": "workday",
       "slug": "hamiltonlane/wd108/Search",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": []
     },
@@ -2377,7 +2312,7 @@
       "type": "workable",
       "slug": "hayfin-capital-management",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": [
         {
@@ -2394,7 +2329,7 @@
       "type": "greenhouse",
       "slug": "headlandstechnologiesllc",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 8,
       "jobs": []
     },
@@ -2411,7 +2346,7 @@
       "type": "ashby",
       "slug": "hex",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 40,
       "jobs": []
     },
@@ -2451,8 +2386,8 @@
       "type": "greenhouse",
       "slug": "wehrtyou",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 80,
+      "lastSuccess": "2026-12-29",
+      "sampled": 76,
       "jobs": [
         {
           "title": "Algorithm Development (Quant Research & Trading) Internship – Summer 2027",
@@ -2468,7 +2403,7 @@
       "type": "greenhouse",
       "slug": "hummingbirdregtech",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": []
     },
@@ -2477,7 +2412,7 @@
       "type": "greenhouse",
       "slug": "hyperproof",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": []
     },
@@ -2494,7 +2429,7 @@
       "type": "teamtailor",
       "slug": "iffresearch",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": []
     },
@@ -2511,7 +2446,7 @@
       "type": "greenhouse",
       "slug": "ashfieldadvisory",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 14,
       "jobs": []
     },
@@ -2536,7 +2471,7 @@
       "type": "workable",
       "slug": "interpath-advisory",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 92,
       "jobs": [
         {
@@ -2553,7 +2488,7 @@
       "type": "smartrecruiters",
       "slug": "intuit2",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 12,
       "jobs": []
     },
@@ -2562,7 +2497,7 @@
       "type": "greenhouse",
       "slug": "isam",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 15,
       "jobs": [
         {
@@ -2622,7 +2557,7 @@
       "type": "greenhouse",
       "slug": "ivalua",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 28,
       "jobs": []
     },
@@ -2631,7 +2566,7 @@
       "type": "ashby",
       "slug": "iwoca.co.uk",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 45,
       "jobs": [
         {
@@ -2662,7 +2597,7 @@
       "type": "greenhouse",
       "slug": "janestreet",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 212,
       "jobs": [
         {
@@ -2686,7 +2621,7 @@
       "type": "greenhouse",
       "slug": "janes",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 7,
       "jobs": []
     },
@@ -2695,7 +2630,7 @@
       "type": "workable",
       "slug": "javelin-global-commodities",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 8,
       "jobs": [
         {
@@ -2766,8 +2701,8 @@
       "type": "greenhouse",
       "slug": "jumptrading",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 57,
+      "lastSuccess": "2026-12-29",
+      "sampled": 58,
       "jobs": [
         {
           "title": "Campus Quantitative Trader (Intern)",
@@ -2782,6 +2717,13 @@
           "url": "https://job-boards.greenhouse.io/jumptrading/jobs/8059384",
           "firstSeen": "2026-12-15",
           "addedAt": "2026-12-15T13:48:16Z"
+        },
+        {
+          "title": "Junior Tech Services Helpdesk",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/jumptrading/jobs/8520981",
+          "firstSeen": "2026-12-29",
+          "addedAt": "2026-12-29T14:21:35Z"
         }
       ]
     },
@@ -2798,7 +2740,7 @@
       "type": "ashby",
       "slug": "keyrock",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 12,
       "jobs": [
         {
@@ -2844,8 +2786,8 @@
       "type": "ashby",
       "slug": "krakentech",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 42,
+      "lastSuccess": "2026-12-29",
+      "sampled": 41,
       "jobs": [
         {
           "title": "Privacy Analyst II",
@@ -2861,8 +2803,8 @@
       "type": "ashby",
       "slug": "legora",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 326,
+      "lastSuccess": "2026-12-29",
+      "sampled": 324,
       "jobs": [
         {
           "title": "Executive Assistant",
@@ -2892,9 +2834,8 @@
       "company": "lgt-capital-partners",
       "type": "workday",
       "slug": "lgtcp/wd502/lgtcpcurrentvacancies",
-      "status": "ok",
+      "status": "unavailable",
       "lastSuccess": "2026-12-28",
-      "sampled": 15,
       "jobs": [
         {
           "title": "Business Analyst – Private Markets Platform",
@@ -2918,7 +2859,7 @@
       "type": "ashby",
       "slug": "lightdash",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": []
     },
@@ -2927,7 +2868,7 @@
       "type": "greenhouse",
       "slug": "lincolninternational",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 36,
       "jobs": []
     },
@@ -2936,8 +2877,8 @@
       "type": "ashby",
       "slug": "Linear",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 30,
+      "lastSuccess": "2026-12-29",
+      "sampled": 31,
       "jobs": []
     },
     {
@@ -2960,8 +2901,9 @@
       "company": "lseg",
       "type": "workday",
       "slug": "lseg/wd3/Careers",
-      "status": "unavailable",
-      "lastSuccess": "2026-12-26",
+      "status": "partial",
+      "lastSuccess": "2026-12-29",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -2993,7 +2935,7 @@
       "type": "greenhouse",
       "slug": "make",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -3002,7 +2944,7 @@
       "type": "recruitee",
       "slug": "make",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": []
     },
@@ -3011,7 +2953,7 @@
       "type": "greenhouse",
       "slug": "mw-tech-grad",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": [
         {
@@ -3028,7 +2970,7 @@
       "type": "greenhouse",
       "slug": "mwinternshipprogram",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 7,
       "jobs": [
         {
@@ -3060,7 +3002,7 @@
       "type": "ashby",
       "slug": "Maxima",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 15,
       "jobs": []
     },
@@ -3077,7 +3019,7 @@
       "type": "teamtailor",
       "slug": "mercell",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 10,
       "jobs": []
     },
@@ -3086,7 +3028,7 @@
       "type": "ashby",
       "slug": "mercor",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 97,
       "jobs": []
     },
@@ -3095,7 +3037,7 @@
       "type": "lever",
       "slug": "metabase",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 21,
       "jobs": []
     },
@@ -3104,7 +3046,7 @@
       "type": "greenhouse",
       "slug": "mintel",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 25,
       "jobs": [
         {
@@ -3129,7 +3071,7 @@
       "type": "ashby",
       "slug": "montecarlodata",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 10,
       "jobs": []
     },
@@ -3138,8 +3080,8 @@
       "type": "greenhouse",
       "slug": "monzo",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 62,
+      "lastSuccess": "2026-12-29",
+      "sampled": 61,
       "jobs": [
         {
           "title": "Credit Analyst, Business Borrowing",
@@ -3171,7 +3113,7 @@
       "type": "ashby",
       "slug": "multiverse",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": [
         {
@@ -3188,7 +3130,7 @@
       "type": "workable",
       "slug": "mustard-systems",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 1,
       "jobs": []
     },
@@ -3197,8 +3139,8 @@
       "type": "ashby",
       "slug": "n8n",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 77,
+      "lastSuccess": "2026-12-29",
+      "sampled": 80,
       "jobs": []
     },
     {
@@ -3222,7 +3164,7 @@
       "type": "workable",
       "slug": "newton-europe",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 8,
       "jobs": []
     },
@@ -3239,7 +3181,7 @@
       "type": "ashby",
       "slug": "numeric",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 25,
       "jobs": []
     },
@@ -3248,7 +3190,7 @@
       "type": "ashby",
       "slug": "oaknorth",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 31,
       "jobs": [
         {
@@ -3272,7 +3214,7 @@
       "type": "greenhouse",
       "slug": "ocadogroup",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 54,
       "jobs": [
         {
@@ -3296,7 +3238,7 @@
       "type": "greenhouse",
       "slug": "octopusmoney",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 5,
       "jobs": []
     },
@@ -3305,7 +3247,7 @@
       "type": "ashby",
       "slug": "old-mission-capital",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 36,
       "jobs": [
         {
@@ -3322,7 +3264,7 @@
       "type": "ashby",
       "slug": "omni",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 27,
       "jobs": []
     },
@@ -3331,7 +3273,7 @@
       "type": "greenhouse",
       "slug": "onetrust",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 114,
       "jobs": []
     },
@@ -3340,7 +3282,7 @@
       "type": "smartrecruiters",
       "slug": "PAConsulting",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 100,
       "jobs": [
         {
@@ -3458,7 +3400,7 @@
       "type": "lever-eu",
       "slug": "peppy",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": []
     },
@@ -3467,7 +3409,7 @@
       "type": "greenhouse",
       "slug": "pitchbookdata",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 24,
       "jobs": []
     },
@@ -3519,9 +3461,8 @@
       "company": "pjt-partners",
       "type": "workday",
       "slug": "pjtpartners/wd1/Students",
-      "status": "ok",
+      "status": "unavailable",
       "lastSuccess": "2026-12-28",
-      "sampled": 16,
       "jobs": []
     },
     {
@@ -3529,7 +3470,7 @@
       "type": "teamtailor",
       "slug": "pkfsmithcooper",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 14,
       "jobs": [
         {
@@ -3567,8 +3508,8 @@
       "type": "greenhouse",
       "slug": "point72",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 202,
+      "lastSuccess": "2026-12-29",
+      "sampled": 201,
       "jobs": [
         {
           "title": "Quantitative Researcher - Intern",
@@ -3619,7 +3560,7 @@
       "type": "greenhouse",
       "slug": "polyai",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": []
     },
@@ -3628,7 +3569,7 @@
       "type": "ashby",
       "slug": "posthog",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -3637,7 +3578,7 @@
       "type": "recruitee",
       "slug": "protiviti",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -3654,8 +3595,8 @@
       "type": "ashby",
       "slug": "quantexa",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 67,
+      "lastSuccess": "2026-12-29",
+      "sampled": 66,
       "jobs": []
     },
     {
@@ -3663,7 +3604,7 @@
       "type": "workable",
       "slug": "queueco",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 0,
       "jobs": []
     },
@@ -3672,7 +3613,7 @@
       "type": "ashby",
       "slug": "quilter",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 12,
       "jobs": []
     },
@@ -3718,7 +3659,7 @@
       "type": "workable",
       "slug": "rand-europe",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -3727,7 +3668,7 @@
       "type": "ashby",
       "slug": "relevanceai",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 1,
       "jobs": []
     },
@@ -3736,7 +3677,7 @@
       "type": "ashby",
       "slug": "rillet",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 46,
       "jobs": []
     },
@@ -3745,7 +3686,7 @@
       "type": "ashby",
       "slug": "riplo",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 5,
       "jobs": [
         {
@@ -3762,7 +3703,7 @@
       "type": "recruitee",
       "slug": "rockfeather",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -3771,7 +3712,7 @@
       "type": "smartrecruiters",
       "slug": "RolandBerger",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 100,
       "jobs": [
         {
@@ -3788,7 +3729,7 @@
       "type": "greenhouse",
       "slug": "rothesaylife",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": [
         {
@@ -3812,8 +3753,9 @@
       "company": "russell-investments",
       "type": "workday",
       "slug": "russell/wd5/russellinvestments",
-      "status": "unavailable",
-      "lastSuccess": "2026-12-27",
+      "status": "partial",
+      "lastSuccess": "2026-12-29",
+      "sampled": 20,
       "jobs": []
     },
     {
@@ -3821,7 +3763,7 @@
       "type": "workable",
       "slug": "rystad-energy",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": []
     },
@@ -3829,31 +3771,17 @@
       "company": "s-and-p-global",
       "type": "workday",
       "slug": "spgi/wd5/SPGI_Careers",
-      "status": "unavailable",
-      "lastSuccess": "2026-12-27",
-      "jobs": [
-        {
-          "title": "Summer Intern - Client Analytics and Insights | Totem",
-          "location": "London, UK",
-          "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
-          "firstSeen": "2026-12-25",
-          "addedAt": "2026-12-25T12:54:57Z"
-        },
-        {
-          "title": "Summer Intern - Equity Research, EMEA Dividend Forecasting",
-          "location": "London, UK",
-          "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/London-UK/Summer-Intern---Equity-Research--EMEA-Dividend-Forecasting_333899",
-          "firstSeen": "2026-12-25",
-          "addedAt": "2026-12-25T12:54:57Z"
-        }
-      ]
+      "status": "partial",
+      "lastSuccess": "2026-12-29",
+      "sampled": 20,
+      "jobs": []
     },
     {
       "company": "s-rm",
       "type": "greenhouse",
       "slug": "srm",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 21,
       "jobs": [
         {
@@ -3870,7 +3798,7 @@
       "type": "workday",
       "slug": "salesforce/wd12/External_Career_Site",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": []
     },
@@ -3887,7 +3815,7 @@
       "type": "greenhouse",
       "slug": "sayari",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 21,
       "jobs": [
         {
@@ -3918,7 +3846,7 @@
       "type": "ashby",
       "slug": "seccl",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 15,
       "jobs": [
         {
@@ -3942,7 +3870,7 @@
       "type": "greenhouse",
       "slug": "secretariatadvisorsllc",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 76,
       "jobs": []
     },
@@ -3951,7 +3879,7 @@
       "type": "ashby",
       "slug": "secureframe",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 12,
       "jobs": []
     },
@@ -3968,8 +3896,8 @@
       "type": "ashby",
       "slug": "seon",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 15,
+      "lastSuccess": "2026-12-29",
+      "sampled": 16,
       "jobs": []
     },
     {
@@ -3977,7 +3905,7 @@
       "type": "smartrecruiters",
       "slug": "ServiceNow",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 1,
       "jobs": []
     },
@@ -3986,8 +3914,8 @@
       "type": "smartrecruiters",
       "slug": "Shawbrook",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 50,
+      "lastSuccess": "2026-12-29",
+      "sampled": 48,
       "jobs": [
         {
           "title": "ALM Analyst",
@@ -4023,9 +3951,8 @@
       "company": "shell",
       "type": "workday",
       "slug": "shell/wd3/ShellCareers",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-28",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -4033,7 +3960,7 @@
       "type": "greenhouse",
       "slug": "similarweb",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 40,
       "jobs": []
     },
@@ -4042,7 +3969,7 @@
       "type": "greenhouse",
       "slug": "siriuspoint",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 13,
       "jobs": []
     },
@@ -4051,7 +3978,7 @@
       "type": "teamtailor",
       "slug": "skyboundwealthmanagement",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 15,
       "jobs": []
     },
@@ -4060,7 +3987,7 @@
       "type": "teamtailor",
       "slug": "smartestenergy",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 36,
       "jobs": [
         {
@@ -4084,7 +4011,7 @@
       "type": "smartrecruiters",
       "slug": "Sportradar",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 100,
       "jobs": [
         {
@@ -4101,8 +4028,8 @@
       "type": "lever",
       "slug": "Sprinto",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 30,
+      "lastSuccess": "2026-12-29",
+      "sampled": 31,
       "jobs": []
     },
     {
@@ -4110,7 +4037,7 @@
       "type": "ashby",
       "slug": "stackone",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -4119,7 +4046,7 @@
       "type": "smartrecruiters",
       "slug": "stackone",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 32,
       "jobs": [
         {
@@ -4151,7 +4078,7 @@
       "type": "workable",
       "slug": "steer-group",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 43,
       "jobs": []
     },
@@ -4160,7 +4087,7 @@
       "type": "smartrecruiters",
       "slug": "stifel",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 1,
       "jobs": []
     },
@@ -4169,7 +4096,7 @@
       "type": "ashby",
       "slug": "stotles.com",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": []
     },
@@ -4178,8 +4105,8 @@
       "type": "greenhouse",
       "slug": "stripe",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 721,
+      "lastSuccess": "2026-12-29",
+      "sampled": 720,
       "jobs": [
         {
           "title": "Software Engineer, Intern",
@@ -4195,8 +4122,8 @@
       "type": "ashby",
       "slug": "supabase",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 77,
+      "lastSuccess": "2026-12-29",
+      "sampled": 76,
       "jobs": []
     },
     {
@@ -4204,7 +4131,7 @@
       "type": "greenhouse",
       "slug": "teneolinkedin",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 52,
       "jobs": []
     },
@@ -4213,7 +4140,7 @@
       "type": "recruitee",
       "slug": "tes",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 16,
       "jobs": []
     },
@@ -4222,7 +4149,7 @@
       "type": "lever",
       "slug": "theinformationlab",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 0,
       "jobs": []
     },
@@ -4231,7 +4158,7 @@
       "type": "workable",
       "slug": "the-very-group",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 32,
       "jobs": [
         {
@@ -4276,7 +4203,7 @@
       "type": "teamtailor",
       "slug": "thecityuk",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 0,
       "jobs": []
     },
@@ -4285,7 +4212,7 @@
       "type": "greenhouse",
       "slug": "thehutgroup",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 80,
       "jobs": [
         {
@@ -4316,7 +4243,7 @@
       "type": "workable",
       "slug": "thirdspacelearning",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 0,
       "jobs": []
     },
@@ -4325,7 +4252,7 @@
       "type": "greenhouse",
       "slug": "thoropass",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 5,
       "jobs": []
     },
@@ -4334,7 +4261,7 @@
       "type": "greenhouse",
       "slug": "tines",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 28,
       "jobs": []
     },
@@ -4343,7 +4270,7 @@
       "type": "workable",
       "slug": "torqcommodities",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 34,
       "jobs": [
         {
@@ -4360,8 +4287,8 @@
       "type": "greenhouse",
       "slug": "towerresearchcapital",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 89,
+      "lastSuccess": "2026-12-29",
+      "sampled": 87,
       "jobs": [
         {
           "title": "Trading Systems Support Analyst",
@@ -4377,7 +4304,7 @@
       "type": "workday",
       "slug": "tp/wd107/TP-ICAP",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": [
         {
@@ -4401,7 +4328,7 @@
       "type": "ashby",
       "slug": "trading212",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 41,
       "jobs": [
         {
@@ -4418,7 +4345,7 @@
       "type": "smartrecruiters",
       "slug": "Tradition",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": [
         {
@@ -4448,9 +4375,8 @@
       "company": "transunion-uk",
       "type": "workday",
       "slug": "transunion/wd5/TransUnion",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-28",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -4458,7 +4384,7 @@
       "type": "ashby",
       "slug": "tray-ai",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 0,
       "jobs": []
     },
@@ -4467,7 +4393,7 @@
       "type": "recruitee",
       "slug": "treasuryspring",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 1,
       "jobs": []
     },
@@ -4476,7 +4402,7 @@
       "type": "ashby",
       "slug": "trm-labs",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 80,
       "jobs": []
     },
@@ -4493,7 +4419,7 @@
       "type": "smartrecruiters",
       "slug": "TurnerTownsend",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 100,
       "jobs": []
     },
@@ -4502,7 +4428,7 @@
       "type": "teamtailor",
       "slug": "tussell-1726842126",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 1,
       "jobs": []
     },
@@ -4511,7 +4437,7 @@
       "type": "ashby",
       "slug": "uipath",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 105,
       "jobs": []
     },
@@ -4520,7 +4446,7 @@
       "type": "workable",
       "slug": "uncapped",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": []
     },
@@ -4537,7 +4463,7 @@
       "type": "ashby",
       "slug": "v7labs.com",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -4546,8 +4472,8 @@
       "type": "workable",
       "slug": "valsoft-corp",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 287,
+      "lastSuccess": "2026-12-29",
+      "sampled": 280,
       "jobs": [
         {
           "title": "Junior System Administrator",
@@ -4570,7 +4496,7 @@
       "type": "ashby",
       "slug": "vanta",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 37,
       "jobs": []
     },
@@ -4587,7 +4513,7 @@
       "type": "greenhouse",
       "slug": "veriff",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -4596,7 +4522,7 @@
       "type": "smartrecruiters",
       "slug": "Version1",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 100,
       "jobs": [
         {
@@ -4641,7 +4567,7 @@
       "type": "ashby",
       "slug": "Vic.ai",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": []
     },
@@ -4649,9 +4575,8 @@
       "company": "visa",
       "type": "workday",
       "slug": "visa/wd5/Visa",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-28",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -4659,8 +4584,8 @@
       "type": "smartrecruiters",
       "slug": "Vitol",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 36,
+      "lastSuccess": "2026-12-29",
+      "sampled": 35,
       "jobs": []
     },
     {
@@ -4668,7 +4593,7 @@
       "type": "greenhouse",
       "slug": "warburgpincusllc",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 5,
       "jobs": []
     },
@@ -4685,8 +4610,8 @@
       "type": "greenhouse",
       "slug": "williamblair",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 54,
+      "lastSuccess": "2026-12-29",
+      "sampled": 53,
       "jobs": [
         {
           "title": "Investment Banking Associate, Technology",
@@ -4729,13 +4654,6 @@
           "url": "https://job-boards.greenhouse.io/williamblair/jobs/5327536007",
           "firstSeen": "2026-12-16",
           "addedAt": "2026-12-16T16:33:58Z"
-        },
-        {
-          "title": "London Investment Banking Summer Analyst, Debt Advisory",
-          "location": "EMEA; London, England",
-          "url": "https://job-boards.greenhouse.io/williamblair/jobs/5331089007",
-          "firstSeen": "2026-12-22",
-          "addedAt": "2026-12-22T13:18:06Z"
         }
       ]
     },
@@ -4743,9 +4661,8 @@
       "company": "wintermute",
       "type": "lever",
       "slug": "wintermute-trading",
-      "status": "ok",
+      "status": "unavailable",
       "lastSuccess": "2026-12-28",
-      "sampled": 21,
       "jobs": []
     },
     {
@@ -4753,7 +4670,7 @@
       "type": "greenhouse",
       "slug": "wise",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 18,
       "jobs": []
     },
@@ -4762,7 +4679,7 @@
       "type": "smartrecruiters",
       "slug": "Wise",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 100,
       "jobs": [
         {
@@ -4779,7 +4696,7 @@
       "type": "workable",
       "slug": "woozle-research",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": [
         {
@@ -4803,7 +4720,7 @@
       "type": "greenhouse",
       "slug": "workato",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 37,
       "jobs": []
     },
@@ -4812,7 +4729,7 @@
       "type": "smartrecruiters",
       "slug": "workato",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": []
     },
@@ -4820,9 +4737,8 @@
       "company": "workday",
       "type": "workday",
       "slug": "workday/wd5/Workday",
-      "status": "partial",
+      "status": "unavailable",
       "lastSuccess": "2026-12-28",
-      "sampled": 20,
       "jobs": []
     },
     {
@@ -4830,7 +4746,7 @@
       "type": "workday",
       "slug": "workiva/wd503/careers",
       "status": "partial",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": []
     },
@@ -4839,7 +4755,7 @@
       "type": "greenhouse",
       "slug": "xantium",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 9,
       "jobs": [
         {
@@ -4863,7 +4779,7 @@
       "type": "ashby",
       "slug": "xero",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 117,
       "jobs": [
         {
@@ -4903,7 +4819,7 @@
       "type": "workable",
       "slug": "zaizi",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 16,
       "jobs": [
         {
@@ -4920,7 +4836,7 @@
       "type": "ashby",
       "slug": "zapier",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": []
     },
@@ -4929,7 +4845,7 @@
       "type": "teamtailor",
       "slug": "huaweiuk",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 43,
       "jobs": [
         {
@@ -4974,7 +4890,7 @@
       "type": "greenhouse",
       "slug": "ltkuk",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": [
         {
@@ -4991,7 +4907,7 @@
       "type": "greenhouse",
       "slug": "setsales",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 186,
       "jobs": [
         {
@@ -5533,7 +5449,7 @@
       "type": "workable",
       "slug": "laundryheap-2",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 13,
       "jobs": [
         {
@@ -5550,7 +5466,7 @@
       "type": "workable",
       "slug": "trinnylondon",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 25,
       "jobs": [
         {
@@ -5567,7 +5483,7 @@
       "type": "ashby",
       "slug": "irissoftwaregroup",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 41,
       "jobs": [
         {
@@ -5591,7 +5507,7 @@
       "type": "ashby",
       "slug": "motorway",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 20,
       "jobs": [
         {
@@ -5622,7 +5538,7 @@
       "type": "ashby",
       "slug": "investa",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": [
         {
@@ -5639,7 +5555,7 @@
       "type": "greenhouse",
       "slug": "thinkacademyuk",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 3,
       "jobs": [
         {
@@ -5656,16 +5572,9 @@
       "type": "workable",
       "slug": "indra-uk",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 37,
+      "lastSuccess": "2026-12-29",
+      "sampled": 35,
       "jobs": [
-        {
-          "title": "Junior .NET Software Engineer",
-          "location": "Reading, United Kingdom",
-          "url": "https://apply.workable.com/j/40291E40C5",
-          "firstSeen": "2026-12-16",
-          "addedAt": "2026-12-16T16:33:58Z"
-        },
         {
           "title": "Trainee Logistics and Cost Estimation Engineer",
           "location": "Market Deeping, United Kingdom",
@@ -5694,7 +5603,7 @@
       "type": "ashby",
       "slug": "metaview",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 38,
       "jobs": [
         {
@@ -5725,7 +5634,7 @@
       "type": "greenhouse",
       "slug": "tudorgroup",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 5,
       "jobs": [
         {
@@ -5742,7 +5651,7 @@
       "type": "workable",
       "slug": "jaded-london-2",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 19,
       "jobs": [
         {
@@ -5773,8 +5682,8 @@
       "type": "ashby",
       "slug": "openai",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 877,
+      "lastSuccess": "2026-12-29",
+      "sampled": 874,
       "jobs": []
     },
     {
@@ -5782,7 +5691,7 @@
       "type": "ashby",
       "slug": "options-it",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 18,
       "jobs": [
         {
@@ -5806,7 +5715,7 @@
       "type": "ashby",
       "slug": "foundational",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 31,
       "jobs": [
         {
@@ -5837,7 +5746,7 @@
       "type": "workable",
       "slug": "logistics-uk",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 16,
       "jobs": [
         {
@@ -5854,7 +5763,7 @@
       "type": "workable",
       "slug": "winthrop-technologies",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 267,
       "jobs": [
         {
@@ -5878,8 +5787,8 @@
       "type": "greenhouse",
       "slug": "lucanetgroup",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 48,
+      "lastSuccess": "2026-12-29",
+      "sampled": 43,
       "jobs": [
         {
           "title": "Commercial Financial Analyst",
@@ -5895,8 +5804,8 @@
       "type": "workable",
       "slug": "hilobyaktiia",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 55,
+      "lastSuccess": "2026-12-29",
+      "sampled": 54,
       "jobs": [
         {
           "title": "Junior Medical Scientific Writer (m/f/d)",
@@ -5912,8 +5821,8 @@
       "type": "greenhouse",
       "slug": "mthreerecruitingportal",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 58,
+      "lastSuccess": "2026-12-29",
+      "sampled": 63,
       "jobs": [
         {
           "title": "Production Support Analyst",
@@ -5964,7 +5873,7 @@
       "type": "greenhouse",
       "slug": "realchemistry",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 89,
       "jobs": [
         {
@@ -5981,7 +5890,7 @@
       "type": "workable",
       "slug": "oldmill",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 17,
       "jobs": [
         {
@@ -5998,8 +5907,8 @@
       "type": "greenhouse",
       "slug": "zoominfo",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 76,
+      "lastSuccess": "2026-12-29",
+      "sampled": 72,
       "jobs": [
         {
           "title": "Graduate Content Producer, Organic Social",
@@ -6015,7 +5924,7 @@
       "type": "workable",
       "slug": "allwynuk",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 19,
       "jobs": [
         {
@@ -6039,8 +5948,8 @@
       "type": "workable",
       "slug": "abm-careers",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 213,
+      "lastSuccess": "2026-12-29",
+      "sampled": 215,
       "jobs": [
         {
           "title": "Business Systems Analyst",
@@ -6070,7 +5979,7 @@
       "type": "greenhouse",
       "slug": "alphafmc",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 2,
       "jobs": [
         {
@@ -6087,7 +5996,7 @@
       "type": "workable",
       "slug": "britishecologicalsociety",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 4,
       "jobs": [
         {
@@ -6118,7 +6027,7 @@
       "type": "ashby",
       "slug": "Ben",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 6,
       "jobs": [
         {
@@ -6135,7 +6044,7 @@
       "type": "ashby",
       "slug": "wayve",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 136,
       "jobs": [
         {
@@ -6152,7 +6061,7 @@
       "type": "workable",
       "slug": "wisetechltd",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 5,
       "jobs": [
         {
@@ -6169,7 +6078,7 @@
       "type": "workable",
       "slug": "oes",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 12,
       "jobs": [
         {
@@ -6186,7 +6095,7 @@
       "type": "greenhouse",
       "slug": "trustpilot",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 37,
       "jobs": [
         {
@@ -6203,41 +6112,20 @@
       "type": "workable",
       "slug": "freedom-leisure",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 84,
+      "lastSuccess": "2026-12-29",
+      "sampled": 46,
       "jobs": [
         {
-          "title": "Assistant Swim Teacher (Level 1) - Part Time - Ringwood Health & Leisure",
-          "location": "Ringwood, United Kingdom",
-          "url": "https://apply.workable.com/j/04442F55D2",
-          "firstSeen": "2026-12-28",
-          "addedAt": "2026-12-28T15:17:04Z"
-        },
-        {
-          "title": "Reception & Café Assistant - Part Time - de Stafford Sports Centre",
-          "location": "Caterham, United Kingdom",
-          "url": "https://apply.workable.com/j/737ECBC60B",
-          "firstSeen": "2026-12-28",
-          "addedAt": "2026-12-28T15:17:04Z"
+          "title": "Assistant Swim Teacher (Level 1) - Part Time - Kettering Swimming Pool",
+          "location": "Kettering, United Kingdom",
+          "url": "https://apply.workable.com/j/1EF29B5966",
+          "firstSeen": "2026-12-29",
+          "addedAt": "2026-12-29T14:21:35Z"
         },
         {
           "title": "Recreation Assistant - Casual - Hassocks Sports Centre",
           "location": "Keymer, United Kingdom",
           "url": "https://apply.workable.com/j/7732D291B7",
-          "firstSeen": "2026-12-28",
-          "addedAt": "2026-12-28T15:17:04Z"
-        },
-        {
-          "title": "Crèche Assistant - Part Time - Crowborough Leisure Centre",
-          "location": "Crowborough, United Kingdom",
-          "url": "https://apply.workable.com/j/8113302F48",
-          "firstSeen": "2026-12-28",
-          "addedAt": "2026-12-28T15:17:04Z"
-        },
-        {
-          "title": "Children's Activities Assistant - Casual - Littlehampton Wave",
-          "location": "Littlehampton, United Kingdom",
-          "url": "https://apply.workable.com/j/A0039696C4",
           "firstSeen": "2026-12-28",
           "addedAt": "2026-12-28T15:17:04Z"
         },
@@ -6255,24 +6143,16 @@
       "type": "workable",
       "slug": "flosum",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
-      "sampled": 123,
-      "jobs": [
-        {
-          "title": "SaaS Revenue & Financial Analyst - Flosum (UK)",
-          "location": "United Kingdom",
-          "url": "https://apply.workable.com/j/068941F6C9",
-          "firstSeen": "2026-12-28",
-          "addedAt": "2026-12-28T15:17:04Z"
-        }
-      ]
+      "lastSuccess": "2026-12-29",
+      "sampled": 58,
+      "jobs": []
     },
     {
       "company": "flooid",
       "type": "workable",
       "slug": "flooid",
       "status": "ok",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "sampled": 1,
       "jobs": [
         {
@@ -6281,6 +6161,23 @@
           "url": "https://apply.workable.com/j/44CCFFAEEF",
           "firstSeen": "2026-12-28",
           "addedAt": "2026-12-28T15:17:04Z"
+        }
+      ]
+    },
+    {
+      "company": "galvanize-climate-solutions",
+      "type": "greenhouse",
+      "slug": "galvanizeclimatesolutions",
+      "status": "ok",
+      "lastSuccess": "2026-12-29",
+      "sampled": 4,
+      "jobs": [
+        {
+          "title": "Analyst, Global Equities (London)",
+          "location": "London",
+          "url": "https://job-boards.greenhouse.io/galvanizeclimatesolutions/jobs/6222876004",
+          "firstSeen": "2026-12-29",
+          "addedAt": "2026-12-29T14:21:35Z"
         }
       ]
     }

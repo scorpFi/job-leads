@@ -1,18 +1,18 @@
 # UK job leads
 
-**Updated 2026-12-28 15:17 UTC** · 394 leads · 269 of 341 configured employers reached
+**Updated 2026-12-29 14:21 UTC** · 380 leads · 263 of 342 configured employers reached
 
 > Leads may be wrong or expired. Check the employer’s website. Added shows when a lead entered this list.
 
 | Added (UTC) | Employer | Role | Location |
 | --- | --- | --- | --- |
+| 2026-12-29 14:21 | Cera Care | [Assistant Management Accountant](<https://jobs.smartrecruiters.com/CeraCare/744000169227107>) | Colchester, United Kingdom |
+| 2026-12-29 14:21 | Cera Care | [DCP Finance Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169227728>) | Colchester, United Kingdom |
+| 2026-12-29 14:21 | Freedom Leisure | [Assistant Swim Teacher (Level 1) - Part Time - Kettering Swimming Pool](<https://apply.workable.com/j/1EF29B5966>) | Kettering, United Kingdom |
+| 2026-12-29 14:21 | Galvanize Climate Solutions | [Analyst, Global Equities (London)](<https://job-boards.greenhouse.io/galvanizeclimatesolutions/jobs/6222876004>) | London |
+| 2026-12-29 14:21 | Jump Trading | [Junior Tech Services Helpdesk](<https://job-boards.greenhouse.io/jumptrading/jobs/8520981>) | London |
 | 2026-12-28 15:17 | Flooid | [Service Desk Analyst](<https://apply.workable.com/j/44CCFFAEEF>) | Hemel Hempstead, United Kingdom |
-| 2026-12-28 15:17 | Flosum | [SaaS Revenue &#38; Financial Analyst - Flosum (UK)](<https://apply.workable.com/j/068941F6C9>) | United Kingdom |
-| 2026-12-28 15:17 | Freedom Leisure | [Assistant Swim Teacher (Level 1) - Part Time - Ringwood Health &#38; Leisure](<https://apply.workable.com/j/04442F55D2>) | Ringwood, United Kingdom |
-| 2026-12-28 15:17 | Freedom Leisure | [Reception &#38; Café Assistant - Part Time - de Stafford Sports Centre](<https://apply.workable.com/j/737ECBC60B>) | Caterham, United Kingdom |
 | 2026-12-28 15:17 | Freedom Leisure | [Recreation Assistant - Casual - Hassocks Sports Centre](<https://apply.workable.com/j/7732D291B7>) | Keymer, United Kingdom |
-| 2026-12-28 15:17 | Freedom Leisure | [Crèche Assistant - Part Time - Crowborough Leisure Centre](<https://apply.workable.com/j/8113302F48>) | Crowborough, United Kingdom |
-| 2026-12-28 15:17 | Freedom Leisure | [Children's Activities Assistant - Casual - Littlehampton Wave](<https://apply.workable.com/j/A0039696C4>) | Littlehampton, United Kingdom |
 | 2026-12-28 15:17 | Freedom Leisure | [Recreation Assistant - Casual - Willen Lake Health Club](<https://apply.workable.com/j/C2493C406F>) | Milton Keynes, United Kingdom |
 | 2026-12-27 12:28 | Online Education Services | [Junior Student Recruitment Advisor](<https://apply.workable.com/j/403F20C738>) | Birmingham, United Kingdom |
 | 2026-12-27 12:28 | Trustpilot | [Assistant Company Secretary](<https://job-boards.greenhouse.io/trustpilot/jobs/8437670>) | Edinburgh; London |
@@ -20,12 +20,10 @@
 | 2026-12-26 12:14 | Wise Technical Ltd | [Junior Controls Engineer](<https://apply.workable.com/j/831B78CDC0>) | Sipson, United Kingdom |
 | 2026-12-25 12:54 | Point72 | [Quantitative Researcher Intern](<https://boards.greenhouse.io/point72/jobs/8999284002>) | London, Paris, Hong Kong |
 | 2026-12-25 12:54 | Birdie | [Revenue Operations Associate](<https://jobs.ashbyhq.com/birdie/4bf40c85-a997-44b0-92e0-4b1079c9d5e5>) | London |
-| 2026-12-25 12:54 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000166248139>) | Aberdeen, United Kingdom |
 | 2026-12-24 13:02 | Ben | [Marketing Assistant](<https://jobs.ashbyhq.com/Ben/47ef3f50-ff72-4108-bc47-43e81bd1f1d0>) | London |
 | 2026-12-24 13:02 | British Ecological Society | [Associate Editor Mentee - Functional Ecology](<https://apply.workable.com/j/0339BE0A14>) | London, United Kingdom |
 | 2026-12-24 13:02 | British Ecological Society | [Associate Editor Mentee - Journal of Ecology](<https://apply.workable.com/j/96E844DBBD>) | London, United Kingdom |
 | 2026-12-24 13:02 | British Ecological Society | [Associate Editor Mentee - Journal of Applied Ecology](<https://apply.workable.com/j/DEAF958CD9>) | London, United Kingdom |
-| 2026-12-24 13:02 | Cera Care | [Care Assistant - Extra Care - Mill View](<https://jobs.smartrecruiters.com/CeraCare/744000166294859>) | Mill View, United Kingdom |
 | 2026-12-24 13:02 | Checkout.com | [Associate, Deal Management](<https://jobs.ashbyhq.com/checkout.com/02e0c6bb-951d-4391-980e-595791918034>) | London |
 | 2026-12-24 13:02 | Jaded London | [Facilities Assistant - Part Time 20 hours](<https://apply.workable.com/j/6D574B27FA>) | London, United Kingdom |
 | 2026-12-24 13:02 | Motorway | [Workforce Planning Analyst](<https://jobs.ashbyhq.com/motorway/21448504-787e-4f39-87b9-7d4e36d82cfe>) | Brighton |
@@ -60,7 +58,6 @@
 | 2026-12-22 13:18 | Old Mill | [Payroll Assistant](<https://apply.workable.com/j/2B2B29531E>) | Ilminster, United Kingdom |
 | 2026-12-22 13:18 | Valsoft Corporation | [Junior System Administrator](<https://apply.workable.com/j/74F8788469>) | United Kingdom |
 | 2026-12-22 13:18 | Version 1 | [Onsite Deskside Support Analyst- SC Cleared](<https://jobs.smartrecruiters.com/Version1/744000168276655>) | London, Manchester, England, United Kingdom |
-| 2026-12-22 13:18 | William Blair | [London Investment Banking Summer Analyst, Debt Advisory](<https://job-boards.greenhouse.io/williamblair/jobs/5331089007>) | EMEA; London, England |
 | 2026-12-22 13:18 | Wise | [Sales Associate / Coordinator - French speaker](<https://jobs.smartrecruiters.com/Wise/744000168502894>) | London, United Kingdom |
 | 2026-12-21 13:56 | Cera Care | [Care Assistant - Northamptonshire](<https://jobs.smartrecruiters.com/CeraCare/744000168224650>) | Kettering, England, United Kingdom |
 | 2026-12-21 13:56 | Monzo | [Credit Analyst, Business Borrowing](<https://job-boards.greenhouse.io/monzo/jobs/8098919>) | London; Remote (UK) |
@@ -108,16 +105,11 @@
 | 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167642771>) | Long Stratton, United Kingdom |
 | 2026-12-17 12:11 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167642884>) | Rotherham, United Kingdom |
 | 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167643173>) | Chapel en le frith, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167643840>) | Huntingdon, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167643931>) | Bury, United Kingdom |
 | 2026-12-17 12:11 | Cera Care | [Care Assistant - Waking Nights](<https://jobs.smartrecruiters.com/CeraCare/744000167643945>) | Rotherham, United Kingdom |
 | 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167644075>) | Ramsey, United Kingdom |
 | 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167644147>) | Diss, United Kingdom |
 | 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167644680>) | Attleborough, United Kingdom |
 | 2026-12-17 12:11 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167644743>) | Manchester, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167644789>) | Wythenshawe, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant - Evenings and Weekends](<https://jobs.smartrecruiters.com/CeraCare/744000167644819>) | Wythenshawe, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Female Care Assistant - Evenings](<https://jobs.smartrecruiters.com/CeraCare/744000167644899>) | Rochdale, United Kingdom |
 | 2026-12-17 12:11 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167645085>) | Halifax, United Kingdom |
 | 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167645152>) | Stafford, United Kingdom |
 | 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167645294>) | Upper Valley, United Kingdom |
@@ -136,15 +128,10 @@
 | 2026-12-16 16:33 | The Tudor Group | [Summer Internship 2027](<https://job-boards.greenhouse.io/tudorgroup/jobs/8103095>) | NYC; Stamford, Connecticut; London, Singapore |
 | 2026-12-16 16:33 | Think Academy UK | [Think Academy UK - Graduate Programme (Subject Leader)](<https://job-boards.greenhouse.io/thinkacademyuk/jobs/4478649003>) | London UK |
 | 2026-12-16 16:33 | ASOS | [Buying Assistant](<https://jobs.smartrecruiters.com/ASOS/744000167435903>) | London, England, United Kingdom |
-| 2026-12-16 16:33 | Cera Care | [Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000167288514>) | Ashford, United Kingdom |
-| 2026-12-16 16:33 | Cera Care | [Care Assistant - Extra Care - Waking Nights](<https://jobs.smartrecruiters.com/CeraCare/744000167288779>) | Ashford, United Kingdom |
-| 2026-12-16 16:33 | Cera Care | [Care Assistant - Weekends Only](<https://jobs.smartrecruiters.com/CeraCare/744000167423080>) | Caldicot, United Kingdom |
 | 2026-12-16 16:33 | Financial Times | [Junior Social Media Editor](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5082041101>) | London |
-| 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Junior .NET Software Engineer](<https://apply.workable.com/j/40291E40C5>) | Reading, United Kingdom |
 | 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Junior Systems Engineer](<https://apply.workable.com/j/CDC5DD4425>) | Whiteley, United Kingdom |
 | 2026-12-16 16:33 | Investa | [Risk and Controls Operations Associate](<https://jobs.ashbyhq.com/investa/deeda3b9-567e-47cf-a884-7b7c3ef4c3e7>) | London |
 | 2026-12-16 16:33 | IRIS Software Group | [3rd Line Customer Services Analyst](<https://jobs.ashbyhq.com/irissoftwaregroup/5d7efd72-b2c2-436d-b540-d1fcd7dbcc0b>) | IRIS Remote, UK |
-| 2026-12-16 16:33 | LGT Capital Partners | [Business Analyst – Private Markets Platform](<https://lgtcp.wd502.myworkdayjobs.com/lgtcpcurrentvacancies/job/London-United-Kingdom/Junior-Business-Analyst---Private-Markets-Platform_JR2018>) | London, United Kingdom |
 | 2026-12-16 16:33 | Metaview | [Executive Assistant](<https://jobs.ashbyhq.com/metaview/360a815a-6878-4b0c-9ee6-44684b45311e>) | London |
 | 2026-12-16 16:33 | Metaview | [Sales Operations Analyst](<https://jobs.ashbyhq.com/metaview/56279202-dc5c-4332-b3fd-c9d97b752b01>) | London |
 | 2026-12-16 16:33 | Metaview | [Engagement Associate](<https://jobs.ashbyhq.com/metaview/8e857bb1-bc1b-4b55-b894-df07d273284f>) | London |
@@ -212,7 +199,6 @@
 | 2026-12-15 14:09 | SetSales | [MBA Graduate](<https://job-boards.greenhouse.io/setsales/jobs/6500322003>) | London, United Kingdom |
 | 2026-12-15 14:09 | Financial Times | [Assistant Opinion Editor](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5079117101>) | London |
 | 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-London-Bridge-London-UK/Customer-Service-Associate_R1226_0208339>) | Chapter London Bridge, London, UK |
-| 2026-12-15 14:09 | Greystar | [Customer Service Associate - PT (20 Hrs.)](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-White-City-London-UK/Customer-Service-Associate---PT--20-Hrs-_R1226_0208440>) | Chapter White City, London, UK |
 | 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Colliers-Yard-Salford-UK/Customer-Service-Associate_R1226_0207855>) | Colliers Yard, Salford, UK |
 | 2026-12-15 14:09 | LTK UK | [Creator Success Assistant (German Speaking)](<https://job-boards.greenhouse.io/ltkuk/jobs/8191477003>) | London, England, United Kingdom |
 | 2026-12-15 14:09 | SetSales | [Conference Agenda Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417201003>) | London, United Kingdom |
@@ -401,4 +387,4 @@
 | 2026-12-15 13:48 | Woozle Research | [Web Survey Associate, Equity Research](<https://apply.workable.com/j/58FAD156AC>) | Glasgow, United Kingdom |
 | 2026-12-15 13:48 | Zaizi | [Business Analyst](<https://apply.workable.com/j/6A66BCF91F>) | London, United Kingdom |
 
-[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 28 partial · 81 unavailable
+[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 27 partial · 87 unavailable
