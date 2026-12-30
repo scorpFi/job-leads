@@ -8244,5 +8244,49 @@
     "checked": "2026-12-29",
     "addedAt": "2026-12-29T14:20:18Z",
     "evidence": "https://job-boards.greenhouse.io/galvanizeclimatesolutions/jobs/6222876004"
+  },
+  {
+    "id": "richmond-american-university-london",
+    "name": "Richmond American University London",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://richmondamericanuniversitylondon.teamtailor.com",
+    "roles": "Assistant Professor In Artificial Intelligence",
+    "checked": "2026-12-30",
+    "addedAt": "2026-12-30T13:29:23Z",
+    "evidence": "https://richmondamericanuniversitylondon.teamtailor.com/jobs/8913976-assistant-professor-in-artificial-intelligence"
+  },
+  {
+    "id": "aperture",
+    "name": "Aperture",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/aperture-london",
+    "roles": "Creative Assistant",
+    "checked": "2026-12-30",
+    "addedAt": "2026-12-30T13:29:23Z",
+    "evidence": "https://apply.workable.com/j/71C27AA2E9"
+  },
+  {
+    "id": "axle-energy",
+    "name": "Axle Energy",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/axle-careers",
+    "roles": "Founders Associate",
+    "checked": "2026-12-30",
+    "addedAt": "2026-12-30T13:29:23Z",
+    "evidence": "https://jobs.ashbyhq.com/axle-careers/534f7a2c-509a-410d-88ba-dbc737bdb728"
+  },
+  {
+    "id": "adf-international",
+    "name": "ADF International",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/adfinternational",
+    "roles": "Legal Administrative Assistant",
+    "checked": "2026-12-30",
+    "addedAt": "2026-12-30T13:29:23Z",
+    "evidence": "https://job-boards.greenhouse.io/adfinternational/jobs/5513422008"
   }
 ]

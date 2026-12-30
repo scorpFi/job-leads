@@ -1,12 +1,91 @@
 # UK job leads
 
-**Updated 2026-12-29 14:21 UTC** · 380 leads · 263 of 342 configured employers reached
+**Updated 2026-12-30 13:30 UTC** · 419 leads · 265 of 346 configured employers reached
 
 > Leads may be wrong or expired. Check the employer’s website. Added shows when a lead entered this list.
 
 | Added (UTC) | Employer | Role | Location |
 | --- | --- | --- | --- |
-| 2026-12-29 14:21 | Cera Care | [Assistant Management Accountant](<https://jobs.smartrecruiters.com/CeraCare/744000169227107>) | Colchester, United Kingdom |
+| 2026-12-30 13:30 | AJ Bell | [Software Development Degree Apprenticeship](<https://jobs.smartrecruiters.com/AJBell1/744000169385749>) | Manchester, United Kingdom |
+| 2026-12-30 13:30 | ADF International | [Legal Administrative Assistant](<https://job-boards.greenhouse.io/adfinternational/jobs/5513422008>) | London, United Kingdom |
+| 2026-12-30 13:30 | Aperture | [Creative Assistant](<https://apply.workable.com/j/71C27AA2E9>) | United Kingdom |
+| 2026-12-30 13:30 | Axle Energy | [Founders Associate](<https://jobs.ashbyhq.com/axle-careers/534f7a2c-509a-410d-88ba-dbc737bdb728>) | London |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000169368586>) | Farnborough, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369100>) | Staines, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369110>) | Chertsey, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369146>) | Brentwood, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369150>) | Guildford, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369172>) | Dagenham, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369179>) | Kingston Upon Thames, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369190>) | Woking, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369196>) | Chelmsford, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369219>) | Sutton, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369329>) | Chertsey, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369390>) | Basildon, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant - Reablement](<https://jobs.smartrecruiters.com/CeraCare/744000169369410>) | Hockley, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant - Reablement](<https://jobs.smartrecruiters.com/CeraCare/744000169369640>) | Benfleet, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369659>) | Havering, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369779>) | Epping Forest, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369799>) | Canvey Island, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369829>) | Rochford, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169369989>) | Christchurch, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370019>) | Bournemouth, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370074>) | Caerphilly, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370079>) | Poole, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370109>) | Dorchester, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370140>) | Kidderminster, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370149>) | Shatesbury, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370264>) | Cardiff, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370295>) | Newport, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000169370329>) | Romsey, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370388>) | Liphook, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370420>) | Bargoed, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370449>) | Newbury, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Waking Nights - Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370599>) | Basingstoke, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370639>) | Yate, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370839>) | Merthyr Tydfil, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370845>) | Devizes, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370909>) | Pentrebach, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169370930>) | Redditch, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371009>) | Morecambe, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371078>) | Wirral, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371119>) | Moreton, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371169>) | Trowbridge, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371219>) | Marlborough, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371309>) | Westbury, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371349>) | West Oxfordshire, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371354>) | Isle of Sheppy, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371398>) | Sandwell, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371438>) | Dudley, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371499>) | Wolverhampton, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371689>) | Coventry, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371769>) | Eastbourne, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371809>) | Tenterden, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371839>) | Margate, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371899>) | Thanet, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169371939>) | Ashford, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169372069>) | Faversham, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169372129>) | Maidstone, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant - Extra Care - Waking Nights](<https://jobs.smartrecruiters.com/CeraCare/744000169372249>) | Ashford, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000169372318>) | Ashford, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169382807>) | Stockport, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384080>) | Bromham, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384119>) | Blaydon, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384179>) | Gateshead, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384184>) | Brighton, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384219>) | Bridge of Earn, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384249>) | Dunfermline, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384309>) | Kilcardy, , United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384390>) | Hastings, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384399>) | Whitburn, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384519>) | Bedford, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384599>) | Luton, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384719>) | Bradford, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169384859>) | Rye, United Kingdom |
+| 2026-12-30 13:30 | Cera Care | [Assistant Management Accountant](<https://jobs.smartrecruiters.com/CeraCare/744000169386630>) | Colchester, England, United Kingdom |
+| 2026-12-30 13:30 | Charles River Associates | [Associate/Strategy Consulting (Life Sciences)](<https://job-boards.greenhouse.io/charlesriverassociates/jobs/849996>) | Cambridge, Cambridgeshire, England, United Kingdom |
+| 2026-12-30 13:30 | iwoca | [Junior Credit Analyst - German Speaking](<https://jobs.ashbyhq.com/iwoca.co.uk/df59f015-59f6-4d86-854e-6946aea0ea6e>) | London |
+| 2026-12-30 13:30 | Richmond American University London | [Assistant Professor In Artificial Intelligence](<https://richmondamericanuniversitylondon.teamtailor.com/jobs/8913976-assistant-professor-in-artificial-intelligence>) | Richmond American University London |
 | 2026-12-29 14:21 | Cera Care | [DCP Finance Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169227728>) | Colchester, United Kingdom |
 | 2026-12-29 14:21 | Freedom Leisure | [Assistant Swim Teacher (Level 1) - Part Time - Kettering Swimming Pool](<https://apply.workable.com/j/1EF29B5966>) | Kettering, United Kingdom |
 | 2026-12-29 14:21 | Galvanize Climate Solutions | [Analyst, Global Equities (London)](<https://job-boards.greenhouse.io/galvanizeclimatesolutions/jobs/6222876004>) | London |
@@ -36,22 +115,12 @@
 | 2026-12-23 12:57 | Allwyn UK | [FP&#38;A Analyst](<https://apply.workable.com/j/3D0AC0ABF2>) | Watford, United Kingdom |
 | 2026-12-23 12:57 | Allwyn UK | [Associate Security Architect - 9 Months FTC](<https://apply.workable.com/j/8F4E0C5FC2>) | Warrington, United Kingdom |
 | 2026-12-23 12:57 | Alpha FMC - UK | [UK - BusOps - Junior IT Support Engineer](<https://job-boards.greenhouse.io/alphafmc/jobs/7859436002>) | United Kingdom |
-| 2026-12-23 12:57 | Cera Care | [Care Assistant - Extra Care - Peel Road](<https://jobs.smartrecruiters.com/CeraCare/744000168528581>) | Peel Road, United Kingdom |
-| 2026-12-23 12:57 | Cera Care | [Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000168719755>) | Romsey, United Kingdom |
-| 2026-12-23 12:57 | Cera Care | [Waking Nights Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000168720471>) | Romsey, United Kingdom |
-| 2026-12-23 12:57 | Cera Care | [Waking Nights - Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000168720959>) | Basingstoke, United Kingdom |
-| 2026-12-23 12:57 | Greystar | [Analyst, Asset Management](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/London-Corporate-Office-London-UK/Analyst--Asset-Management_R1126_0206537>) | London Corporate Office, London, UK |
-| 2026-12-23 12:57 | Greystar | [leasing associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Ten-Degrees-London-UK/leasing-associate_R1226_0209154>) | Ten Degrees, London, UK |
 | 2026-12-23 12:57 | OakNorth | [Associate - Debt Finance](<https://jobs.ashbyhq.com/oaknorth/3321d6f8-a844-45ce-8914-5f80022a58e8>) | Birmingham |
 | 2026-12-23 12:57 | PA Consulting | [Systems Thinking Business Analyst](<https://jobs.smartrecruiters.com/PAConsulting/744000168552299>) | London, United Kingdom |
 | 2026-12-23 12:57 | PA Consulting | [Systems Thinking Business Analyst](<https://jobs.smartrecruiters.com/PAConsulting/744000168553452>) | Bristol, England, United Kingdom |
 | 2026-12-23 12:57 | PA Consulting | [Systems Thinking Business Analyst](<https://jobs.smartrecruiters.com/PAConsulting/744000168567929>) | manchester, United Kingdom |
 | 2026-12-23 12:57 | Rothesay | [Quantitative Risk Junior Trader](<https://job-boards.greenhouse.io/rothesaylife/jobs/8729460002>) | London |
 | 2026-12-22 13:18 | ZoomInfo Technologies LLC | [Graduate Content Producer, Organic Social](<https://job-boards.greenhouse.io/zoominfo/jobs/8986753002>) | London, United Kingdom |
-| 2026-12-22 13:18 | Cera Care | [Care Assistant - Brighton &#38; Hove &#91;NJ&#93;](<https://jobs.smartrecruiters.com/CeraCare/744000168237164>) | Brighton &#38; Hove, United Kingdom |
-| 2026-12-22 13:18 | Cera Care | [Care Assistant - Havering &#91;NJ&#93;](<https://jobs.smartrecruiters.com/CeraCare/744000168513513>) | Havering, United Kingdom |
-| 2026-12-22 13:18 | Cera Care | [Care Assistant - Thanet (BTTC) &#91;NJ&#93;](<https://jobs.smartrecruiters.com/CeraCare/744000168513955>) | Thanet, United Kingdom |
-| 2026-12-22 13:18 | Cera Care | [Care Assistant - Sefton &#91;NJ&#93;](<https://jobs.smartrecruiters.com/CeraCare/744000168515379>) | Sefton, United Kingdom |
 | 2026-12-22 13:18 | Control Risks | [Embedded Geopolitical Intelligence Analyst](<https://apply.workable.com/j/4CB96D0DB0>) | London, United Kingdom |
 | 2026-12-22 13:18 | CPP Investments | [Analyst, Trading](<https://cppib.wd10.myworkdayjobs.com/cppinvestments/job/London/Analyst--Trading_JR00991>) | London |
 | 2026-12-22 13:18 | IRIS Software Group | [3rd Line Technical Support Analyst](<https://jobs.ashbyhq.com/irissoftwaregroup/99445dec-9792-46de-a392-356014921427>) | IRIS Remote, UK |
@@ -59,7 +128,6 @@
 | 2026-12-22 13:18 | Valsoft Corporation | [Junior System Administrator](<https://apply.workable.com/j/74F8788469>) | United Kingdom |
 | 2026-12-22 13:18 | Version 1 | [Onsite Deskside Support Analyst- SC Cleared](<https://jobs.smartrecruiters.com/Version1/744000168276655>) | London, Manchester, England, United Kingdom |
 | 2026-12-22 13:18 | Wise | [Sales Associate / Coordinator - French speaker](<https://jobs.smartrecruiters.com/Wise/744000168502894>) | London, United Kingdom |
-| 2026-12-21 13:56 | Cera Care | [Care Assistant - Northamptonshire](<https://jobs.smartrecruiters.com/CeraCare/744000168224650>) | Kettering, England, United Kingdom |
 | 2026-12-21 13:56 | Monzo | [Credit Analyst, Business Borrowing](<https://job-boards.greenhouse.io/monzo/jobs/8098919>) | London; Remote (UK) |
 | 2026-12-21 13:56 | Real Chemistry | [Account Associate - Medical Communications](<https://job-boards.greenhouse.io/realchemistry/jobs/5512382008>) | London - UK; Manchester - UK |
 | 2026-12-21 13:56 | Shawbrook | [Settlements &#38; Finance Assistant](<https://jobs.smartrecruiters.com/Shawbrook/744000168197158>) | London, England, United Kingdom |
@@ -84,10 +152,6 @@
 | 2026-12-18 11:52 | Options Technology | [Graduate Market Data Support Engineer](<https://jobs.ashbyhq.com/options-it/19b313f7-75f8-4b95-a1e0-6933a62444e6>) | Cambridge |
 | 2026-12-18 11:52 | Options Technology | [Options Graduate &#38; Placement Programme](<https://jobs.ashbyhq.com/options-it/586729a6-c240-4de4-8c40-8ff95113ae75>) | Belfast, Northern Ireland |
 | 2026-12-18 11:52 | ASOS | [Assistant Designer - Collusion](<https://jobs.smartrecruiters.com/ASOS/744000167851471>) | London, England, United Kingdom |
-| 2026-12-18 11:52 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167693724>) | Eastbourne, United Kingdom |
-| 2026-12-18 11:52 | Cera Care | [Female Care Assistant - Extra Care](<https://jobs.smartrecruiters.com/CeraCare/744000167725279>) | Rye, United Kingdom |
-| 2026-12-18 11:52 | Chatham Financial | [Analyst, Engagement Operations](<https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/London/Analyst--Engagement-Operations_R-100391>) | London |
-| 2026-12-18 11:52 | Chatham Financial | [Associate, Valuations Associate](<https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/London/Associate--Valuations-Associate_R-100368>) | London |
 | 2026-12-18 11:52 | Faculty | [Associate](<https://jobs.ashbyhq.com/faculty/1f8374d4-2523-448b-9900-76fe5b21080b>) | London |
 | 2026-12-18 11:52 | Foundational | [Orbital Analyst](<https://jobs.ashbyhq.com/foundational/057ed84b-6016-4b23-aa95-74c2ebc266e5>) | London |
 | 2026-12-18 11:52 | Foundational | [Founders Associate](<https://jobs.ashbyhq.com/foundational/3d493404-4d4b-4234-a2c4-4b8c766aadbe>) | London |
@@ -98,30 +162,9 @@
 | 2026-12-18 11:52 | Xero | [Workforce Analyst - Melio](<https://jobs.ashbyhq.com/xero/249a1dc0-3592-449d-86c5-3d9024d5784e>) | UK: Manchester (Landmark, St Peter's Square, 1 Oxford St) |
 | 2026-12-17 12:11 | Woozle Research | [Graduate Equity Research Analyst - 6-Month Programme](<https://apply.workable.com/j/E5F16B764D>) | London, United Kingdom |
 | 2026-12-17 12:11 | ASOS | [Business Planning Analyst - Partner Fulfils](<https://jobs.smartrecruiters.com/ASOS/744000167657350>) | London, England, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167640515>) | Milton Keynes, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167641687>) | Doncaster, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167641745>) | Norwich, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167642264>) | Cambridge, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167642771>) | Long Stratton, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167642884>) | Rotherham, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167643173>) | Chapel en le frith, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant - Waking Nights](<https://jobs.smartrecruiters.com/CeraCare/744000167643945>) | Rotherham, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167644075>) | Ramsey, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167644147>) | Diss, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167644680>) | Attleborough, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167644743>) | Manchester, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167645085>) | Halifax, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167645152>) | Stafford, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167645294>) | Upper Valley, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167645427>) | Bradford, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167645639>) | Manchester, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167645889>) | Barnsley, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167645979>) | Greasborough, United Kingdom |
-| 2026-12-17 12:11 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000167646049>) | Rotherham, United Kingdom |
 | 2026-12-17 12:11 | Financial Times | [Translator - News Analyst (Part-Time)](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5078411101>) | London |
 | 2026-12-17 12:11 | Jaded London | [Customer Care Assistant](<https://apply.workable.com/j/211DF633BF>) | London, United Kingdom |
 | 2026-12-17 12:11 | Jaded London | [Wholesale Account Assistant](<https://apply.workable.com/j/CE03E976B2>) | London, United Kingdom |
-| 2026-12-17 12:11 | Seccl (Octopus Group's API Custodian &#38; WealthTech) | [Customer success analyst](<https://jobs.ashbyhq.com/seccl/d318d4dd-eb26-4b41-a43e-42806dcffa39>) | London |
 | 2026-12-16 16:33 | AlixPartners | [Eight Week MBA Internship - London 2027](<https://job-boards.greenhouse.io/alixpartners/jobs/8226901003>) | London |
 | 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Trainee Logistics and Cost Estimation Engineer](<https://apply.workable.com/j/58249E1B55>) | Market Deeping, United Kingdom |
 | 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Air Traffic Control Simulator Operator (Trainee)](<https://apply.workable.com/j/FE33989527>) | Gloucester, United Kingdom |
@@ -198,8 +241,6 @@
 | 2026-12-15 14:09 | SetSales | [Leadership Program (MBA Graduate)](<https://job-boards.greenhouse.io/setsales/jobs/6500294003>) | London, United Kingdom |
 | 2026-12-15 14:09 | SetSales | [MBA Graduate](<https://job-boards.greenhouse.io/setsales/jobs/6500322003>) | London, United Kingdom |
 | 2026-12-15 14:09 | Financial Times | [Assistant Opinion Editor](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5079117101>) | London |
-| 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Chapter-London-Bridge-London-UK/Customer-Service-Associate_R1226_0208339>) | Chapter London Bridge, London, UK |
-| 2026-12-15 14:09 | Greystar | [Customer Service Associate](<https://greystar.wd1.myworkdayjobs.com/International_Career_Site/job/Colliers-Yard-Salford-UK/Customer-Service-Associate_R1226_0207855>) | Colliers Yard, Salford, UK |
 | 2026-12-15 14:09 | LTK UK | [Creator Success Assistant (German Speaking)](<https://job-boards.greenhouse.io/ltkuk/jobs/8191477003>) | London, England, United Kingdom |
 | 2026-12-15 14:09 | SetSales | [Conference Agenda Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417201003>) | London, United Kingdom |
 | 2026-12-15 14:09 | SetSales | [Content Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/5417239003>) | London, United Kingdom |
@@ -227,7 +268,6 @@
 | 2026-12-15 14:09 | SetSales | [Event Assistant (volunteer)](<https://job-boards.greenhouse.io/setsales/jobs/6498955003>) | London, United Kingdom |
 | 2026-12-15 14:09 | SetSales | [Founder Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/6500263003>) | London, United Kingdom |
 | 2026-12-15 14:09 | SetSales | [Management Associate at SetSales](<https://job-boards.greenhouse.io/setsales/jobs/6500306003>) | London, United Kingdom |
-| 2026-12-15 13:48 | AJ Bell | [Software Development Degree Apprenticeship](<https://jobs.smartrecruiters.com/AJBell1/744000165075561>) | Manchester, United Kingdom |
 | 2026-12-15 13:48 | AJ Bell | [Investment Operations Specialist Apprenticeship](<https://jobs.smartrecruiters.com/AJBell1/744000165075580>) | Manchester, United Kingdom |
 | 2026-12-15 13:48 | AJ Bell | [Cyber Security Degree Apprenticeship](<https://jobs.smartrecruiters.com/AJBell1/744000165075849>) | Manchester, United Kingdom |
 | 2026-12-15 13:48 | Blenheim Chalcot | [Graduate Customer Intelligence Executive](<https://job-boards.greenhouse.io/blenheimchalcot/jobs/8041407>) | London, United Kingdom |
@@ -239,7 +279,6 @@
 | 2026-12-15 13:48 | Canonical | [Graduate Sales Development Representative (UK)](<https://job-boards.greenhouse.io/canonical/jobs/7661586>) | Office Based - London, UK |
 | 2026-12-15 13:48 | Charles River Associates | [&#91;2027 Bachelor's graduates&#93; Analyst (European Competition practice)](<https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186465>) | London, United Kingdom |
 | 2026-12-15 13:48 | Charles River Associates | [&#91;2027 Master's graduates&#93; Consulting Associate (European Competition practice)](<https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186469>) | London, United Kingdom |
-| 2026-12-15 13:48 | Control Risks | [Intern-Control Risks ONE, GROC](<https://apply.workable.com/j/DC39F9D8DF>) | London, United Kingdom |
 | 2026-12-15 13:48 | Control Risks | [Control Risks Summer 2027 Consulting Internship Programme - Applications Open](<https://apply.workable.com/j/F459106615>) | London, United Kingdom |
 | 2026-12-15 13:48 | Deliveroo | [Software Engineer, New Grad](<https://job-boards.greenhouse.io/deliveroo/jobs/8202627>) | London, United Kingdom - Deliveroo |
 | 2026-12-15 13:48 | Deliveroo | [Graduate Product Designer 2027 (London)](<https://job-boards.greenhouse.io/deliveroo/jobs/8331619>) | London, United Kingdom - Deliveroo |
@@ -387,4 +426,4 @@
 | 2026-12-15 13:48 | Woozle Research | [Web Survey Associate, Equity Research](<https://apply.workable.com/j/58FAD156AC>) | Glasgow, United Kingdom |
 | 2026-12-15 13:48 | Zaizi | [Business Analyst](<https://apply.workable.com/j/6A66BCF91F>) | London, United Kingdom |
 
-[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 27 partial · 87 unavailable
+[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 21 partial · 91 unavailable
