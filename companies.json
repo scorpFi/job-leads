@@ -8288,5 +8288,38 @@
     "checked": "2026-12-30",
     "addedAt": "2026-12-30T13:29:23Z",
     "evidence": "https://job-boards.greenhouse.io/adfinternational/jobs/5513422008"
+  },
+  {
+    "id": "playstation-global",
+    "name": "PlayStation Global",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal",
+    "roles": "SAP S&O Functional Analyst",
+    "checked": "2026-12-31",
+    "addedAt": "2026-12-31T13:44:31Z",
+    "evidence": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6264128004"
+  },
+  {
+    "id": "bitterne-park-school",
+    "name": "Bitterne Park School",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/bitterne-park-school",
+    "roles": "Teaching Assistant",
+    "checked": "2026-12-31",
+    "addedAt": "2026-12-31T13:44:31Z",
+    "evidence": "https://apply.workable.com/j/89A042D295"
+  },
+  {
+    "id": "srs-acquiom",
+    "name": "SRS Acquiom",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://job-boards.greenhouse.io/srsacquiom",
+    "roles": "Information Security Analyst",
+    "checked": "2026-12-31",
+    "addedAt": "2026-12-31T13:44:31Z",
+    "evidence": "https://job-boards.greenhouse.io/srsacquiom/jobs/5330585007"
   }
 ]
