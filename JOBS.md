@@ -1,11 +1,18 @@
 # UK job leads
 
-**Updated 2026-12-31 13:45 UTC** · 430 leads · 271 of 349 configured employers reached
+**Updated 2027-01-01 14:18 UTC** · 431 leads · 271 of 352 configured employers reached
 
 > Leads may be wrong or expired. Check the employer’s website. Added shows when a lead entered this list.
 
 | Added (UTC) | Employer | Role | Location |
 | --- | --- | --- | --- |
+| 2027-01-01 14:18 | ChangeGroup UK | [Trainee Foreign Exchange Sales Consultant- Central London Full-time](<https://changegroupuk.teamtailor.com/jobs/8582513-trainee-foreign-exchange-sales-consultant-central-london-full-time>) | London Operation West End |
+| 2027-01-01 14:18 | Cera Care | [Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169536109>) | Runcorn, United Kingdom |
+| 2027-01-01 14:18 | Cera Care | [Female Care Assistant](<https://jobs.smartrecruiters.com/CeraCare/744000169536149>) | Barry, United Kingdom |
+| 2027-01-01 14:18 | ClaimSorted | [Strategy and Operations Analyst - London](<https://jobs.ashbyhq.com/claimsorted/7d9d515a-96fe-4c5c-86c4-e24777f2a92d>) | London |
+| 2027-01-01 14:18 | Company Shop Group | [Retail Assistant](<https://apply.workable.com/j/86ACCA662E>) | St. Helens, United Kingdom |
+| 2027-01-01 14:18 | Company Shop Group | [Retail Assistant](<https://apply.workable.com/j/A659EDE15A>) | Washington, United Kingdom |
+| 2027-01-01 14:18 | Company Shop Group | [Retail Assistant](<https://apply.workable.com/j/AC4744D128>) | Long Eaton, United Kingdom |
 | 2026-12-31 13:45 | ASOS | [Assistant Merchandiser (ADWW)](<https://jobs.smartrecruiters.com/ASOS/744000169408810>) | London, England, United Kingdom |
 | 2026-12-31 13:45 | Bitterne Park School | [Teaching Assistant - Autistic Resource Base (ARB)](<https://apply.workable.com/j/6ED913A8BE>) | Southampton, United Kingdom |
 | 2026-12-31 13:45 | Bitterne Park School | [Teaching Assistant](<https://apply.workable.com/j/89A042D295>) | Southampton, United Kingdom |
@@ -120,8 +127,6 @@
 | 2026-12-24 13:02 | Motorway | [Workforce Planning Analyst](<https://jobs.ashbyhq.com/motorway/21448504-787e-4f39-87b9-7d4e36d82cfe>) | Brighton |
 | 2026-12-24 13:02 | Shawbrook | [SME Policy and Credit Risk Analyst](<https://jobs.smartrecruiters.com/Shawbrook/744000168874614>) | London, England, United Kingdom |
 | 2026-12-24 13:02 | TP ICAP | [Accounts Receivable Analyst - 6 Month FTC](<https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Accounts-Receivable-Analyst---6-Month-FTC_R6161>) | Belfast |
-| 2026-12-23 12:57 | Houlihan Lokey | [Financial Analyst, Portfolio Valuation and Fund Advisory Services (Structured Products), 2027 Graduate - London](<https://hl.wd1.myworkdayjobs.com/Campus/job/London-UK/Financial-Analyst--Portfolio-Valuation-and-Fund-Advisory-Services--Structured-Products---2027-Graduate---London_R3864>) | London, UK |
-| 2026-12-23 12:57 | Houlihan Lokey | [Off-Cycle Intern, Financial and Valuation Advisory - London](<https://hl.wd1.myworkdayjobs.com/Campus/job/London-UK/Off-Cycle-Intern--Financial-and-Valuation-Advisory---London_R3577>) | London, UK |
 | 2026-12-23 12:57 | Roland Berger | [Junior Consultant Summer Internship 2027](<https://jobs.smartrecruiters.com/RolandBerger/744000154944720>) | London, England, United Kingdom |
 | 2026-12-23 12:57 | ABM UK | [Business Systems Analyst](<https://apply.workable.com/j/5B109BF563>) | Hounslow, United Kingdom |
 | 2026-12-23 12:57 | ABM UK | [Performance Data Analyst](<https://apply.workable.com/j/B6524A2B71>) | Glasgow, United Kingdom |
@@ -145,7 +150,6 @@
 | 2026-12-21 13:56 | Monzo | [Credit Analyst, Business Borrowing](<https://job-boards.greenhouse.io/monzo/jobs/8098919>) | London; Remote (UK) |
 | 2026-12-21 13:56 | Real Chemistry | [Account Associate - Medical Communications](<https://job-boards.greenhouse.io/realchemistry/jobs/5512382008>) | London - UK; Manchester - UK |
 | 2026-12-21 13:56 | Shawbrook | [Settlements &#38; Finance Assistant](<https://jobs.smartrecruiters.com/Shawbrook/744000168197158>) | London, England, United Kingdom |
-| 2026-12-20 11:28 | Blackstone | [2027 Blackstone Private Wealth Summer Analyst (London)](<https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Private-Wealth-Summer-Analyst--London-_43183>) | Berkeley Square House London |
 | 2026-12-20 11:28 | Hilo By Aktiia | [Junior Medical Scientific Writer (m/f/d)](<https://apply.workable.com/j/A6BFDE2333>) | United Kingdom |
 | 2026-12-20 11:28 | Laundryheap | [Operations Associate](<https://apply.workable.com/j/157914D1B5>) | London, United Kingdom |
 | 2026-12-20 11:28 | mthree | [Production Support Analyst](<https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4331550006>) | UK |
@@ -161,7 +165,6 @@
 | 2026-12-19 11:18 | FactSet | [Client Solutions Associate - London, February 2027](<https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/London-GBR/Client-Solutions-Associate---London--February-2027_R33329>) | London, GBR |
 | 2026-12-19 11:18 | Legora (formerly Leya) | [Legal Data Associate](<https://jobs.ashbyhq.com/legora/fb5454b3-cbba-4107-8af8-17c195f83df5>) | London |
 | 2026-12-19 11:18 | Logistics UK | [Associate Trainer](<https://apply.workable.com/j/8B6C7CE350>) | United Kingdom |
-| 2026-12-19 11:18 | Lucanet Group | [Commercial Financial Analyst](<https://job-boards.greenhouse.io/lucanetgroup/jobs/5010877101>) | Romania; Spain; United Kingdom |
 | 2026-12-19 11:18 | Version 1 | [Data Analyst](<https://jobs.smartrecruiters.com/Version1/744000167869659>) | Manchester, Edinburgh, United Kingdom |
 | 2026-12-18 11:52 | Foundational | [Apprentice Technician](<https://jobs.ashbyhq.com/foundational/1a418f42-4a6d-4948-99be-0dc25ab385cc>) | London |
 | 2026-12-18 11:52 | Options Technology | [Graduate Market Data Support Engineer](<https://jobs.ashbyhq.com/options-it/19b313f7-75f8-4b95-a1e0-6933a62444e6>) | Cambridge |
@@ -180,7 +183,6 @@
 | 2026-12-17 12:11 | Financial Times | [Translator - News Analyst (Part-Time)](<https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5078411101>) | London |
 | 2026-12-17 12:11 | Jaded London | [Customer Care Assistant](<https://apply.workable.com/j/211DF633BF>) | London, United Kingdom |
 | 2026-12-17 12:11 | Jaded London | [Wholesale Account Assistant](<https://apply.workable.com/j/CE03E976B2>) | London, United Kingdom |
-| 2026-12-17 12:11 | Patrizia | [Associate, Infrastructure - Credit team (m/f/d)](<https://patrizia.wd502.myworkdayjobs.com/PATRIZIA/job/London-United-Kingdom/Associate--Infrastructure---Credit-team--m-f-d-_R2378>) | London, United Kingdom |
 | 2026-12-16 16:33 | AlixPartners | [Eight Week MBA Internship - London 2027](<https://job-boards.greenhouse.io/alixpartners/jobs/8226901003>) | London |
 | 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Trainee Logistics and Cost Estimation Engineer](<https://apply.workable.com/j/58249E1B55>) | Market Deeping, United Kingdom |
 | 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Air Traffic Control Simulator Operator (Trainee)](<https://apply.workable.com/j/FE33989527>) | Gloucester, United Kingdom |
@@ -191,7 +193,6 @@
 | 2026-12-16 16:33 | Indra Group UK &#38; Ireland | [Junior Systems Engineer](<https://apply.workable.com/j/CDC5DD4425>) | Whiteley, United Kingdom |
 | 2026-12-16 16:33 | Investa | [Risk and Controls Operations Associate](<https://jobs.ashbyhq.com/investa/deeda3b9-567e-47cf-a884-7b7c3ef4c3e7>) | London |
 | 2026-12-16 16:33 | IRIS Software Group | [3rd Line Customer Services Analyst](<https://jobs.ashbyhq.com/irissoftwaregroup/5d7efd72-b2c2-436d-b540-d1fcd7dbcc0b>) | IRIS Remote, UK |
-| 2026-12-16 16:33 | LGT Capital Partners | [Business Analyst – Private Markets Platform](<https://lgtcp.wd502.myworkdayjobs.com/lgtcpcurrentvacancies/job/London-United-Kingdom/Junior-Business-Analyst---Private-Markets-Platform_JR2018>) | London, United Kingdom |
 | 2026-12-16 16:33 | Metaview | [Executive Assistant](<https://jobs.ashbyhq.com/metaview/360a815a-6878-4b0c-9ee6-44684b45311e>) | London |
 | 2026-12-16 16:33 | Metaview | [Sales Operations Analyst](<https://jobs.ashbyhq.com/metaview/56279202-dc5c-4332-b3fd-c9d97b752b01>) | London |
 | 2026-12-16 16:33 | Metaview | [Engagement Associate](<https://jobs.ashbyhq.com/metaview/8e857bb1-bc1b-4b55-b894-df07d273284f>) | London |
@@ -437,4 +438,4 @@
 | 2026-12-15 13:48 | Woozle Research | [Web Survey Associate, Equity Research](<https://apply.workable.com/j/58FAD156AC>) | Glasgow, United Kingdom |
 | 2026-12-15 13:48 | Zaizi | [Business Analyst](<https://apply.workable.com/j/6A66BCF91F>) | London, United Kingdom |
 
-[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 25 partial · 86 unavailable
+[Hiring teams](CONTACTS.md) · [Feed status](daily.json) · 21 partial · 91 unavailable

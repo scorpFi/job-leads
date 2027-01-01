@@ -8321,5 +8321,38 @@
     "checked": "2026-12-31",
     "addedAt": "2026-12-31T13:44:31Z",
     "evidence": "https://job-boards.greenhouse.io/srsacquiom/jobs/5330585007"
+  },
+  {
+    "id": "changegroup-uk",
+    "name": "ChangeGroup UK",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://changegroupuk.teamtailor.com",
+    "roles": "Trainee Foreign Exchange Sales Consultant- Central London Full-time",
+    "checked": "2027-01-01",
+    "addedAt": "2027-01-01T14:17:24Z",
+    "evidence": "https://changegroupuk.teamtailor.com/jobs/8582513-trainee-foreign-exchange-sales-consultant-central-london-full-time"
+  },
+  {
+    "id": "claimsorted",
+    "name": "ClaimSorted",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://jobs.ashbyhq.com/claimsorted",
+    "roles": "Strategy and Operations Analyst - London",
+    "checked": "2027-01-01",
+    "addedAt": "2027-01-01T14:17:24Z",
+    "evidence": "https://jobs.ashbyhq.com/claimsorted/7d9d515a-96fe-4c5c-86c4-e24777f2a92d"
+  },
+  {
+    "id": "company-shop-group",
+    "name": "Company Shop Group",
+    "sector": "Unclassified",
+    "source": "discovered",
+    "url": "https://apply.workable.com/company-shop-group",
+    "roles": "Retail Assistant",
+    "checked": "2027-01-01",
+    "addedAt": "2027-01-01T14:17:24Z",
+    "evidence": "https://apply.workable.com/j/A659EDE15A"
   }
 ]
